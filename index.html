@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 Freelancer Tax Calculator — US Self-Employment Tax &amp; Set-Aside | Newwave Pick</title>
+<meta name="description" content="Free 2027 US freelancer tax calculator: estimate self-employment tax, federal tax, state tax, monthly set-aside, and compare PayPal vs Stripe vs Wise invoice fees.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://superlaja50.github.io/freelance-tax-tool/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Newwave Pick">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="2027 Freelancer Tax Calculator — what to set aside, and who takes the biggest cut">
+<meta property="og:description" content="Estimate 2027 self-employment tax, federal and state tax, your monthly set-aside, and compare PayPal vs Stripe vs Wise fees on the same invoice. Free, no sign-up.">
+<meta property="og:url" content="https://superlaja50.github.io/freelance-tax-tool/">
+<meta property="og:image" content="https://superlaja50.github.io/freelance-tax-tool/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027 Freelancer Tax Calculator — US self-employment tax &amp; set-aside">
+<meta name="twitter:description" content="Free 2027 US freelancer tax calculator: self-employment tax, federal tax, state tax, monthly set-aside, and PayPal vs Stripe vs Wise invoice fees.">
+<meta name="twitter:image" content="https://superlaja50.github.io/freelance-tax-tool/assets/og-cover.png">
+<meta name="theme-color" content="#16423C">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://superlaja50.github.io/freelance-tax-tool/#app",
+      "name": "2027 Freelancer Tax Calculator & Invoice Fee Comparison",
+      "url": "https://superlaja50.github.io/freelance-tax-tool/",
+      "description": "Free 2027 US freelancer tax reserve calculator with 2027 IRS brackets, the $192,300 Social Security wage base, quarterly estimated tax deadlines (.ics download) and a PayPal vs Stripe vs Wise invoice fee comparison.",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any modern browser",
+      "browserRequirements": "Requires JavaScript. Works offline once loaded.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Newwave Pick",
+        "url": "https://payhip.com/newwavepick"
+      },
+      "featureList": [
+        "2027 US self-employment tax estimate",
+        "2027 federal income tax brackets and standard deduction",
+        "Monthly and per-paycheck tax set-aside",
+        "2027 quarterly estimated tax deadlines with .ics calendar download",
+        "PayPal vs Stripe vs Wise invoice fee comparison and gross-up calculator"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://superlaja50.github.io/freelance-tax-tool/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much should a freelancer set aside for taxes in 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most US freelancers set aside 25–30% of net profit. The exact number depends on your state, your deductions and whether you are married filing jointly. Enter your own numbers above and the calculator returns the effective rate and the amount to move to savings each month and each paycheck."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the 2027 self-employment tax rate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "15.3% of 92.35% of your net profit: 12.4% for Social Security on net earnings up to the 2027 wage base of $192,300, plus 2.9% for Medicare with no cap. An additional 0.9% Medicare tax applies above $200,000 single or $250,000 married filing jointly. Half of the self-employment tax is deductible against income tax."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When are the 2027 quarterly estimated taxes due?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "April 15, 2027 (Q1), June 15, 2027 (Q2), September 15, 2027 (Q3) and January 18, 2028 (Q4). The last date moves from January 15 because that day is a Saturday and January 17 is Martin Luther King Jr. Day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PayPal vs Stripe: which takes less on an invoice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On a $1,000 domestic card payment, Stripe takes $29.30 (2.9% + $0.30) and PayPal Invoice / Checkout takes $35.39 (3.49% + $0.49). Bank-based options cost far less: Stripe ACH Direct Debit is 0.8% capped at $5.00, and receiving a domestic USD bank transfer on Wise Business is free. Use the fee tab above for your exact invoice amount, including international clients and gross-up."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#tool">Skip to the calculators</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="Newwave Pick free tools">
+      <span class="brand-mark" aria-hidden="true">NW</span>
+      <span class="brand-text"><strong>Newwave Pick</strong><em>Free money tools · Seoul</em></span>
+    </a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="https://payhip.com/newwavepick" target="_blank" rel="noopener">Templates <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="kicker">Free tool · Tax year 2027</p>
+      <h1>The freelancer tax calculator that tells you <em>what to set aside.</em></h1>
+      <p class="lede">The two questions every US freelancer googles in January — <q>how much do I owe?</q> and <q>PayPal or Stripe?</q> — answered on one page. No sign-up, no server, nothing leaves your browser.</p>
+      <ul class="hero-facts">
+        <li>2027 IRS brackets &amp; standard deduction</li>
+        <li>$192,300 Social Security wage base</li>
+        <li>Quarterly deadlines as an .ics file</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="tool wrap" id="tool">
+    <div class="tabbar" role="tablist" aria-label="Calculators">
+      <button type="button" class="tab is-active" id="tab-tax" role="tab" aria-selected="true" aria-controls="panel-tax" data-tab="tax"><span class="tab-num">1 · </span>Tax Reserve Calculator</button>
+      <button type="button" class="tab" id="tab-fees" role="tab" aria-selected="false" aria-controls="panel-fees" data-tab="fees" tabindex="-1"><span class="tab-num">2 · </span>Invoice Fee Calculator <span class="tab-tag">PayPal vs Stripe vs Wise</span></button>
+    </div>
+
+    <!-- ============ TAB 1: TAX RESERVE ============ -->
+    <section class="panel" id="panel-tax" role="tabpanel" aria-labelledby="tab-tax" tabindex="0">
+      <div class="tool-grid">
+
+        <form class="card form-card" id="taxForm" novalidate autocomplete="off">
+          <p class="card-kicker">Step 1</p>
+          <h2 class="card-title">Your 2027 numbers</h2>
+
+          <fieldset class="field">
+            <legend class="label">Filing status</legend>
+            <div class="seg" id="filingSeg" role="group" aria-label="Filing status">
+              <button type="button" class="seg-btn is-active" data-value="single" aria-pressed="true">Single</button>
+              <button type="button" class="seg-btn" data-value="mfj" aria-pressed="false">Married filing jointly</button>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label class="label" for="grossInput">Gross freelance income</label>
+            <div class="money-input">
+              <span class="prefix" aria-hidden="true">$</span>
+              <input id="grossInput" name="gross" type="text" inputmode="decimal" value="60,000" spellcheck="false" aria-describedby="grossHint">
+            </div>
+            <div class="seg seg-sm" id="periodSeg" role="group" aria-label="Income period">
+              <button type="button" class="seg-btn is-active" data-value="annual" aria-pressed="true">Per year</button>
+              <button type="button" class="seg-btn" data-value="quarterly" aria-pressed="false">Per quarter</button>
+              <button type="button" class="seg-btn" data-value="monthly" aria-pressed="false">Per month</button>
+            </div>
+            <p class="hint" id="grossHint">Revenue before expenses. Pick the period that matches how you think about it.</p>
+          </div>
+
+          <div class="field">
+            <label class="label" for="expensesInput">Deductible business expenses <span class="label-soft">per year</span></label>
+            <div class="money-input">
+              <span class="prefix" aria-hidden="true">$</span>
+              <input id="expensesInput" name="expenses" type="text" inputmode="decimal" value="5,000" spellcheck="false" aria-describedby="expensesHint">
+            </div>
+            <p class="hint" id="expensesHint">Software, home office, mileage, contractor pay — what you would normally put on Schedule C.</p>
+          </div>
+
+          <div class="field">
+            <label class="label" for="stateInput">State income tax <span class="label-soft">flat estimate</span></label>
+            <div class="pct-input">
+              <input id="stateInput" name="stateRate" type="text" inputmode="decimal" value="5" spellcheck="false" aria-describedby="stateHint">
+              <span class="suffix" aria-hidden="true">%</span>
+            </div>
+            <p class="hint" id="stateHint">0–13%. Enter 0 if you live in a no-income-tax state (TX, FL, WA, NV, TN, SD, WY, NH, AK).</p>
+          </div>
+
+          <div class="field field-last">
+            <label class="label" for="customInput">Custom set-aside <span class="label-soft">optional %</span></label>
+            <div class="pct-input">
+              <input id="customInput" name="customSetAside" type="text" inputmode="decimal" value="" placeholder="e.g. 30" spellcheck="false" aria-describedby="customHint">
+              <span class="suffix" aria-hidden="true">%</span>
+            </div>
+            <p class="hint" id="customHint">Leave blank to use the calculated effective rate. Enter a percent to force your own transfer-to-savings rule.</p>
+          </div>
+        </form>
+
+        <div class="result-col">
+
+          <section class="result-card" aria-live="polite">
+            <div class="result-top">
+              <div>
+                <p class="result-kicker">Estimated 2027 tax bill</p>
+                <p class="result-total" id="totalTax" data-testid="totalTax">$14,406.97</p>
+                <p class="result-sub"><span class="pill" id="ratePill">24.0% effective rate</span></p>
+              </div>
+              <div class="donut-wrap" aria-hidden="true">
+                <svg class="donut" viewBox="0 0 120 120" width="120" height="120">
+                  <circle class="donut-track" cx="60" cy="60" r="50"></circle>
+                  <circle class="donut-arc" id="donutArc" cx="60" cy="60" r="50" stroke-dasharray="75.43 314.16"></circle>
+                </svg>
+                <span class="donut-label" id="donutLabel">24.0%</span>
+              </div>
+            </div>
+            <dl class="stat-row">
+              <div class="stat">
+                <dt>Monthly set-aside</dt>
+                <dd id="monthlySetAside">$1,200.58</dd>
+              </div>
+              <div class="stat">
+                <dt>Per paycheck <span class="soft">26/yr</span></dt>
+                <dd id="perPaycheck">$554.11</dd>
+              </div>
+              <div class="stat">
+                <dt>Take-home after tax</dt>
+                <dd id="takeHome">$40,593.03</dd>
+              </div>
+            </dl>
+            <p class="result-note" id="setAsideNote">Setting aside at your calculated 24.0% effective rate — 24 cents of every dollar you invoice.</p>
+          </section>
+
+          <aside class="card cta-card" id="taxCta" aria-label="Recommended template">
+            <p class="cta-kicker">From Newwave Pick</p>
+            <h2 class="cta-title" id="ctaHeadline">Tracking $60,000 in 2027 income? Stop recalculating by hand.</h2>
+            <p class="cta-copy">The <strong>2027 Freelancer Tax &amp; Invoice Tracker</strong> runs this math for you every month — income, deductions, quarterly set-aside, invoice log and cash flow in one Excel / Google Sheets file.</p>
+            <div class="cta-actions">
+              <a class="btn btn-accent" id="ctaPrimary" href="https://payhip.com/b/f4bN5" target="_blank" rel="noopener">Get the 2027 Freelancer Tax &amp; Invoice Tracker — $14.90</a>
+              <a class="btn btn-outline" id="ctaBundle" href="https://payhip.com/b/A7sYV" target="_blank" rel="noopener">Complete Money OS Bundle — $19.90 (Save $4.90)</a>
+              <a class="cta-quiet" id="ctaFree" href="https://payhip.com/b/UGOPL" target="_blank" rel="noopener">Just starting out? Grab the free budget starter ($0+)</a>
+            </div>
+          </aside>
+
+          <section class="card math-card">
+            <p class="card-kicker">Where the money goes</p>
+            <h2 class="card-title">The math, line by line</h2>
+
+            <div class="stack-wrap">
+              <div class="stack-bar" id="stackBar" role="img" aria-label="Breakdown of gross income into take-home pay, taxes and expenses">
+                <span class="stack-seg seg-take" id="barTake" style="width:67.66%"></span>
+                <span class="stack-seg seg-fed" id="barFed" style="width:6.48%"></span>
+                <span class="stack-seg seg-se" id="barSE" style="width:12.95%"></span>
+                <span class="stack-seg seg-state" id="barState" style="width:4.58%"></span>
+                <span class="stack-seg seg-exp" id="barExp" style="width:8.33%"></span>
+              </div>
+              <ul class="stack-legend">
+                <li><i class="dot dot-take" aria-hidden="true"></i>Take-home <b id="legTake">$40,593.03</b><span class="soft" id="legTakePct">68%</span></li>
+                <li><i class="dot dot-fed" aria-hidden="true"></i>Federal income tax <b id="legFed">$3,885.72</b><span class="soft" id="legFedPct">6%</span></li>
+                <li><i class="dot dot-se" aria-hidden="true"></i>Self-employment tax <b id="legSE">$7,771.25</b><span class="soft" id="legSEPct">13%</span></li>
+                <li><i class="dot dot-state" aria-hidden="true"></i>State tax <b id="legState">$2,750.00</b><span class="soft" id="legStatePct">5%</span></li>
+                <li><i class="dot dot-exp" aria-hidden="true"></i>Business expenses <b id="legExp">$5,000.00</b><span class="soft" id="legExpPct">8%</span></li>
+              </ul>
+            </div>
+
+            <table class="math-table">
+              <tbody>
+                <tr><th scope="row">Gross income <span class="soft">annual</span></th><td id="bdGross">$60,000.00</td></tr>
+                <tr><th scope="row">Business expenses</th><td id="bdExpenses">−$5,000.00</td></tr>
+                <tr class="row-strong"><th scope="row">Net profit</th><td id="bdNet">$55,000.00</td></tr>
+                <tr>
+                  <th scope="row">Self-employment tax <span class="soft">15.3% × 92.35%</span>
+                    <span class="sub" id="bdSEDetail">Social Security $6,298.27 + Medicare $1,472.98</span>
+                  </th>
+                  <td id="bdSE">$7,771.25</td>
+                </tr>
+                <tr id="rowAddlMedicare" hidden><th scope="row">Additional Medicare <span class="soft">0.9% over threshold</span></th><td id="bdAddlMedicare">$0.00</td></tr>
+                <tr><th scope="row">Half SE tax deduction</th><td id="bdHalfSE">−$3,885.63</td></tr>
+                <tr><th scope="row">Standard deduction <span class="soft" id="bdStdLabel">Single, 2027</span></th><td id="bdStd">−$16,600.00</td></tr>
+                <tr><th scope="row">Taxable income</th><td id="bdTaxable">$34,514.37</td></tr>
+                <tr><th scope="row">Federal income tax <span class="soft">2027 brackets</span></th><td id="bdFederal">$3,885.72</td></tr>
+                <tr><th scope="row" id="bdStateLabel">State tax <span class="soft">5% flat</span></th><td id="bdState">$2,750.00</td></tr>
+                <tr class="row-total"><th scope="row">Total estimated tax</th><td id="bdTotal">$14,406.97</td></tr>
+              </tbody>
+            </table>
+
+            <p class="hint notice" id="ssCapNote" hidden>Social Security tax stops at the 2027 wage base of $192,300 — the 12.4% part is capped there, while the 2.9% Medicare part keeps going.</p>
+            <p class="hint notice" id="seThresholdNote" hidden>Net earnings under $400 fall below the self-employment tax threshold, so no SE tax was added.</p>
+            <p class="hint notice" id="lossNote" hidden>Expenses are higher than income, so this is a net loss. No federal or self-employment tax is estimated on a loss.</p>
+          </section>
+
+          <section class="card deadline-card">
+            <p class="card-kicker">Stay out of the penalty</p>
+            <h2 class="card-title">2027 estimated tax deadlines</h2>
+            <p class="card-lede">The IRS wants four payments during the year, not one big check in April. Each date below carries a quarter of your estimate.</p>
+            <ol class="deadline-list">
+              <li><span class="dl-q">Q1</span><span class="dl-date">Thursday, April 15, 2027</span><span class="dl-amt" id="qAmt0">$3,601.74</span></li>
+              <li><span class="dl-q">Q2</span><span class="dl-date">Tuesday, June 15, 2027</span><span class="dl-amt" id="qAmt1">$3,601.74</span></li>
+              <li><span class="dl-q">Q3</span><span class="dl-date">Wednesday, September 15, 2027</span><span class="dl-amt" id="qAmt2">$3,601.74</span></li>
+              <li><span class="dl-q">Q4</span><span class="dl-date">Tuesday, January 18, 2028</span><span class="dl-amt" id="qAmt3">$3,601.75</span></li>
+            </ol>
+            <button type="button" class="btn btn-primary btn-block" id="icsBtn">
+              <span aria-hidden="true" class="btn-ico">▾</span> Add all four dates to your calendar (.ics)
+            </button>
+            <p class="hint">Opens in Apple Calendar, Google Calendar, Outlook and Samsung Calendar. Each event has a 7-day reminder and that quarter’s amount. Q4 lands on January 18, 2028 because January 15 is a Saturday and the 17th is MLK Day.</p>
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TAB 2: INVOICE FEES ============ -->
+    <section class="panel" id="panel-fees" role="tabpanel" aria-labelledby="tab-fees" tabindex="0" hidden>
+      <div class="tool-grid">
+
+        <form class="card form-card" id="feeForm" novalidate autocomplete="off">
+          <p class="card-kicker">Step 1</p>
+          <h2 class="card-title">Your invoice</h2>
+
+          <div class="field">
+            <label class="label" for="invoiceInput" id="invoiceLabel">Invoice amount</label>
+            <div class="money-input">
+              <span class="prefix" aria-hidden="true">$</span>
+              <input id="invoiceInput" name="invoiceAmount" type="text" inputmode="decimal" value="1,000" spellcheck="false" aria-describedby="invoiceHint">
+            </div>
+            <p class="hint" id="invoiceHint">What you bill the client for this invoice.</p>
+          </div>
+
+          <fieldset class="field">
+            <legend class="label">Client location</legend>
+            <div class="seg" id="paymentSeg" role="group" aria-label="Client location">
+              <button type="button" class="seg-btn is-active" data-value="domestic" aria-pressed="true">Domestic (US)</button>
+              <button type="button" class="seg-btn" data-value="international" aria-pressed="false">International</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="field field-last">
+            <legend class="label">Who eats the fee?</legend>
+            <div class="seg" id="feeModeSeg" role="group" aria-label="Who covers the fee">
+              <button type="button" class="seg-btn is-active" data-value="absorb" aria-pressed="true">I absorb the fee</button>
+              <button type="button" class="seg-btn" data-value="grossup" aria-pressed="false">Pass it to the client</button>
+            </div>
+            <p class="hint" id="modeHint">You invoice this amount and the processor takes its cut. We show what actually lands in your account.</p>
+          </fieldset>
+        </form>
+
+        <div class="result-col">
+
+          <section class="result-card" aria-live="polite">
+            <p class="result-kicker" id="feeKicker">Best net on a $1,000 domestic invoice</p>
+            <p class="result-total" id="feeBig">$1,000.00</p>
+            <p class="result-sub"><span class="pill" id="feeBestName">Wise · Bank / Wise transfer</span></p>
+            <p class="result-note" id="feeNote">Fee $0.00 — $35.39 more in your pocket than PayPal Invoice / Checkout on the same invoice.</p>
+          </section>
+
+          <section class="card fee-table-card">
+            <p class="card-kicker">Same invoice, five ways to get paid</p>
+            <h2 class="card-title">Side by side</h2>
+            <div class="fee-head" id="feeHead" aria-hidden="true">
+              <span>Processor</span><span>Rate</span><span>Fee</span><span>You receive</span>
+            </div>
+            <div class="fee-rows" id="feeRows"></div>
+            <p class="hint">Rates checked December 31, 2026 against PayPal’s US merchant fee page (updated Nov 4, 2026), Stripe’s US pricing and Wise Business pricing. Card and ACH rates change — confirm the rate in your own dashboard before you quote a client.</p>
+          </section>
+
+          <aside class="card cta-card" id="feeCta" aria-label="Recommended template">
+            <p class="cta-kicker">From Newwave Pick</p>
+            <h2 class="cta-title" id="feeCtaHeadline">Invoicing $1,000 at a time? Track the fee math on every one.</h2>
+            <p class="cta-copy">The <strong>2027 Freelancer Tax &amp; Invoice Tracker</strong> logs every invoice, deducts the processor fee, and keeps a running tax set-aside total for the quarter — in one Excel / Google Sheets file.</p>
+            <div class="cta-actions">
+              <a class="btn btn-accent" id="feeCtaPrimary" href="https://payhip.com/b/f4bN5" target="_blank" rel="noopener">Get the 2027 Freelancer Tax &amp; Invoice Tracker — $14.90</a>
+              <a class="btn btn-outline" id="feeCtaBundle" href="https://payhip.com/b/A7sYV" target="_blank" rel="noopener">Complete Money OS Bundle — $19.90 (Save $4.90)</a>
+              <a class="cta-quiet" id="feeCtaFree" href="https://payhip.com/b/UGOPL" target="_blank" rel="noopener">Just starting out? Grab the free budget starter ($0+)</a>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ============ EXPLAINER ============ -->
+  <section class="explainer wrap" aria-labelledby="how-title">
+    <p class="kicker">No black box</p>
+    <h2 class="section-title" id="how-title">How the 2027 estimate is built</h2>
+    <div class="explain-grid">
+      <article class="explain-item">
+        <span class="explain-num">01</span>
+        <h3>Start from net profit</h3>
+        <p>Gross freelance income minus ordinary business expenses — the number that lands on Schedule C. A loss means no self-employment tax and no income tax estimate here.</p>
+      </article>
+      <article class="explain-item">
+        <span class="explain-num">02</span>
+        <h3>Self-employment tax</h3>
+        <p><strong>92.35% × net profit × 15.3%.</strong> That is 12.4% Social Security on the first <strong>$192,300</strong> of 2027 net earnings (the SSA wage base) plus 2.9% Medicare with no cap. Above $200,000 single or $250,000 married filing jointly, another 0.9% Medicare applies.</p>
+      </article>
+      <article class="explain-item">
+        <span class="explain-num">03</span>
+        <h3>Federal income tax</h3>
+        <p>Subtract half the self-employment tax, then the 2027 standard deduction — <strong>$16,600</strong> single, <strong>$33,200</strong> married filing jointly — and run what is left through the IRS Rev. Proc. 2026-35 brackets (10% to 37%).</p>
+      </article>
+      <article class="explain-item">
+        <span class="explain-num">04</span>
+        <h3>State tax</h3>
+        <p>A flat percentage of net profit — 0% to 13%. Real state returns have their own brackets, credits and local add-ons, so treat this line as a ballpark and not a filing.</p>
+      </article>
+      <article class="explain-item">
+        <span class="explain-num">05</span>
+        <h3>What is not included</h3>
+        <p>QBI deduction, credits (child tax, education, EV), retirement contributions, other household income, W-2 wages, capital gains, underpayment penalties and interest. This is an educational estimate, not tax advice — check IRS.gov or a CPA.</p>
+      </article>
+      <article class="explain-item">
+        <span class="explain-num">06</span>
+        <h3>Privacy by architecture</h3>
+        <p>Every calculation runs in your browser with plain JavaScript. No account, no cookies, no analytics calls, no income figure ever sent anywhere. Download the page once and it works on a plane.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq wrap" aria-labelledby="faq-title">
+    <p class="kicker">Quick answers</p>
+    <h2 class="section-title" id="faq-title">Freelancer tax questions, answered plainly</h2>
+    <div class="faq-list">
+      <details open>
+        <summary>How much should a freelancer set aside for taxes in 2027?</summary>
+        <p>Most US freelancers set aside 25–30% of net profit. The exact number depends on your state, deductions and filing status. Enter your numbers above and the calculator returns the effective rate plus the amount to move to savings every month and every paycheck.</p>
+      </details>
+      <details>
+        <summary>What is the 2027 self-employment tax rate?</summary>
+        <p>15.3% of 92.35% of net profit: 12.4% Social Security on net earnings up to the 2027 wage base of $192,300, plus 2.9% Medicare on all of it. The additional 0.9% Medicare tax starts above $200,000 single or $250,000 married filing jointly. Half of the self-employment tax is deductible against income tax.</p>
+      </details>
+      <details>
+        <summary>When are the 2027 quarterly estimated taxes due?</summary>
+        <p>April 15, 2027 (Q1) · June 15, 2027 (Q2) · September 15, 2027 (Q3) · January 18, 2028 (Q4). The fourth date shifts from January 15 because that day is a Saturday and January 17 is Martin Luther King Jr. Day. Download the .ics in the tax tab and all four land in your calendar with reminders.</p>
+      </details>
+      <details>
+        <summary>PayPal vs Stripe: which takes less on an invoice?</summary>
+        <p>On a $1,000 domestic card payment Stripe takes $29.30 (2.9% + $0.30) and PayPal Invoice / Checkout takes $35.39 (3.49% + $0.49). Bank rails cost far less: Stripe ACH Direct Debit is 0.8% capped at $5.00, and a domestic USD bank transfer on Wise Business is free to receive. Switch to the fee tab for your exact invoice amount, international clients and gross-up.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============ SOURCES ============ -->
+  <section class="sources wrap" aria-labelledby="sources-title">
+    <p class="kicker">Receipts</p>
+    <h2 class="section-title" id="sources-title">Sources &amp; last checked</h2>
+    <ul class="source-list">
+      <li><a href="https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts" target="_blank" rel="noopener">IRS IR-2026-133 — 2027 inflation adjustments</a> <span class="soft">Nov 5, 2026</span></li>
+      <li><a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf" target="_blank" rel="noopener">IRS Rev. Proc. 2026-35 (PDF) — 2027 rate tables, standard deduction</a> <span class="soft">Nov 2026</span></li>
+      <li><a href="https://www.ssa.gov/cola/factsheets/2027.html" target="_blank" rel="noopener">SSA — 2027 COLA fact sheet ($192,300 wage base)</a> <span class="soft">Oct 14, 2026</span></li>
+      <li><a href="https://www.ssa.gov/OACT/cola/cbb.html" target="_blank" rel="noopener">SSA — Contribution and Benefit Base</a></li>
+      <li><a href="https://www.irs.gov/taxtopics/tc560" target="_blank" rel="noopener">IRS Topic no. 560 — Additional Medicare Tax</a></li>
+      <li><a href="https://www.irs.gov/pub/irs-pdf/p509.pdf" target="_blank" rel="noopener">IRS Publication 509 (2027) — Tax Calendars</a> <span class="soft">Nov 24, 2026</span></li>
+      <li><a href="https://www.paypal.com/us/business/paypal-business-fees" target="_blank" rel="noopener">PayPal — Merchant and Business Fees (US)</a> <span class="soft">updated Nov 4, 2026</span></li>
+      <li><a href="https://stripe.com/pricing" target="_blank" rel="noopener">Stripe — Pricing (US cards 2.9% + $0.30)</a> · <a href="https://stripe.com/payments/us-bank-payments" target="_blank" rel="noopener">ACH Direct Debit 0.8%, $5 cap</a></li>
+      <li><a href="https://wise.com/us/pricing/business/receive" target="_blank" rel="noopener">Wise Business — Receiving fees (free domestic, $6.11 USD wire)</a> · <a href="https://wise.com/help/articles/2ns36RddtM1kAb5vbWxGMx/getting-paid-to-your-wise-business-by-card-apple-pay-or-google-pay" target="_blank" rel="noopener">card payment fees</a></li>
+    </ul>
+    <p class="disclaimer">Educational estimate, not tax advice — check IRS.gov or a CPA. Fees and tax figures were verified on December 31, 2026 and can change.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="brand brand-footer">
+      <span class="brand-mark" aria-hidden="true">NW</span>
+      <span class="brand-text"><strong>Newwave Pick</strong><em>Free money tools · Seoul</em></span>
+    </div>
+    <p class="footer-note">Built for US freelancers and solo businesses. No sign-up, no tracking — the math runs in your browser.</p>
+  </div>
+</footer>
+
+<noscript>
+  <div class="wrap noscript-note">This calculator needs JavaScript to run. All of the math happens in your browser — nothing is sent to a server.</div>
+</noscript>
+
+<script src="assets/calc.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

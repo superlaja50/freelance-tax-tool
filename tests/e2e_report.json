@@ -1,0 +1,532 @@
+{
+  "passed": 105,
+  "failed": 0,
+  "total": 105,
+  "results": [
+    {
+      "name": "title",
+      "ok": true,
+      "detail": "2027 Freelancer Tax Calculator \u2014 US Self-Employment Tax & Set-Aside | Newwave Pick"
+    },
+    {
+      "name": "meta description present",
+      "ok": true,
+      "detail": "Free 2027 US freelancer tax calculator: estimate self-employment tax, federal tax, state tax, monthly set-aside, and compare PayPal vs Stripe vs Wise invoice fees."
+    },
+    {
+      "name": "canonical link",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "og:title + og:image",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON-LD WebApplication + FAQPage",
+      "ok": true,
+      "detail": "['WebApplication', 'FAQPage']"
+    },
+    {
+      "name": "default total tax $14,406.97",
+      "ok": true,
+      "detail": "$14,406.97"
+    },
+    {
+      "name": "default effective rate pill",
+      "ok": true,
+      "detail": "24.0% effective rate"
+    },
+    {
+      "name": "default monthly set-aside $1,200.58",
+      "ok": true,
+      "detail": "$1,200.58"
+    },
+    {
+      "name": "default per paycheck $554.11",
+      "ok": true,
+      "detail": "$554.11"
+    },
+    {
+      "name": "default take-home $40,593.03",
+      "ok": true,
+      "detail": "$40,593.03"
+    },
+    {
+      "name": "breakdown SE tax $7,771.25",
+      "ok": true,
+      "detail": "$7,771.25"
+    },
+    {
+      "name": "breakdown federal $3,885.72",
+      "ok": true,
+      "detail": "$3,885.72"
+    },
+    {
+      "name": "breakdown state $2,750.00",
+      "ok": true,
+      "detail": "$2,750.00"
+    },
+    {
+      "name": "breakdown standard deduction \u2212$16,600.00",
+      "ok": true,
+      "detail": "\u2212$16,600.00"
+    },
+    {
+      "name": "quarterly Q1 $3,601.74",
+      "ok": true,
+      "detail": "$3,601.74"
+    },
+    {
+      "name": "quarterly Q4 $3,601.75",
+      "ok": true,
+      "detail": "$3,601.75"
+    },
+    {
+      "name": "donut label 24.0%",
+      "ok": true,
+      "detail": "24.0%"
+    },
+    {
+      "name": "cta headline quotes $60,000",
+      "ok": true,
+      "detail": "Tracking $60,000 in 2027 income? Stop recalculating by hand."
+    },
+    {
+      "name": "primary CTA href",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "primary CTA label",
+      "ok": true,
+      "detail": "Get the 2027 Freelancer Tax & Invoice Tracker \u2014 $14.90"
+    },
+    {
+      "name": "bundle CTA href",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "bundle CTA label",
+      "ok": true,
+      "detail": "Complete Money OS Bundle \u2014 $19.90 (Save $4.90)"
+    },
+    {
+      "name": "free CTA href",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "free CTA label",
+      "ok": true,
+      "detail": "Just starting out? Grab the free budget starter ($0+)"
+    },
+    {
+      "name": "CTA links open in new tab safely",
+      "ok": true,
+      "detail": "(['_blank', '_blank', '_blank'], ['noopener', 'noopener', 'noopener'])"
+    },
+    {
+      "name": "$100k/$10k total $26,507.27",
+      "ok": true,
+      "detail": "$26,507.27"
+    },
+    {
+      "name": "$100k/$10k effective 26.5%",
+      "ok": true,
+      "detail": "26.5% effective rate"
+    },
+    {
+      "name": "$100k/$10k monthly $2,208.94",
+      "ok": true,
+      "detail": "$2,208.94"
+    },
+    {
+      "name": "$100k/$10k take-home $63,492.73",
+      "ok": true,
+      "detail": "$63,492.73"
+    },
+    {
+      "name": "cta quotes $100,000",
+      "ok": true,
+      "detail": "Tracking $100,000 in 2027 income? Stop recalculating by hand."
+    },
+    {
+      "name": "blur formats gross with commas",
+      "ok": true,
+      "detail": "100,000"
+    },
+    {
+      "name": "MFJ $100k/$10k total $22,757.60",
+      "ok": true,
+      "detail": "$22,757.60"
+    },
+    {
+      "name": "MFJ standard deduction \u2212$33,200.00",
+      "ok": true,
+      "detail": "\u2212$33,200.00"
+    },
+    {
+      "name": "back to single $26,507.27",
+      "ok": true,
+      "detail": "$26,507.27"
+    },
+    {
+      "name": "custom 30% monthly $2,500.00",
+      "ok": true,
+      "detail": "$2,500.00"
+    },
+    {
+      "name": "custom note mentions 30%",
+      "ok": true,
+      "detail": "Using your custom 30% rate: $30,000.00 a year ($2,500.00 a month) instead of the calculated 26.5%."
+    },
+    {
+      "name": "clearing custom restores $2,208.94",
+      "ok": true,
+      "detail": "$2,208.94"
+    },
+    {
+      "name": "monthly $8,000 -> total $28,881.78",
+      "ok": true,
+      "detail": "$28,881.78"
+    },
+    {
+      "name": "monthly $8,000 -> annual gross $96,000.00",
+      "ok": true,
+      "detail": "$96,000.00"
+    },
+    {
+      "name": "$250k single total $88,812.97",
+      "ok": true,
+      "detail": "$88,812.97"
+    },
+    {
+      "name": "SS cap note visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "additional Medicare row visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "additional Medicare $277.88",
+      "ok": true,
+      "detail": "$277.88"
+    },
+    {
+      "name": "loss -> total $0.00",
+      "ok": true,
+      "detail": "$0.00"
+    },
+    {
+      "name": "loss note visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "loss -> take-home $0.00",
+      "ok": true,
+      "detail": "$0.00"
+    },
+    {
+      "name": "reset default total $14,406.97",
+      "ok": true,
+      "detail": "$14,406.97"
+    },
+    {
+      "name": "ics suggested filename",
+      "ok": true,
+      "detail": "2027-estimated-tax-deadlines.ics"
+    },
+    {
+      "name": "ics CRLF line endings",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ics 4 VEVENT blocks",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "ics 2027 dates",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ics 4 alarms",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "ics carries quarter amount from current calc",
+      "ok": true,
+      "detail": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Newwave Pick//Freelancer Tax Tool 2027//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:2027 US Estimated Taxes (Freelancer)\r\nBEGIN:VEVENT\r\nUID:2027-q1-est"
+    },
+    {
+      "name": "ics Q4 carries last quarter",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ics lines <= 75 octets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "download feedback shown",
+      "ok": true,
+      "detail": "Saved \u2014 2027-estimated-tax-deadlines.ics is in your downloads"
+    },
+    {
+      "name": "fee panel visible after tab switch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hash updates to #fees",
+      "ok": true,
+      "detail": "#fees"
+    },
+    {
+      "name": "fee default best net $1,000.00",
+      "ok": true,
+      "detail": "$1,000.00"
+    },
+    {
+      "name": "fee default best = Wise bank transfer",
+      "ok": true,
+      "detail": "Wise \u00b7 Bank / Wise transfer"
+    },
+    {
+      "name": "fee table has 5 rows",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "domestic absorb paypal-invoice fee $35.39 / net $964.61",
+      "ok": true,
+      "detail": "('$35.39', '$964.61')"
+    },
+    {
+      "name": "domestic absorb stripe-card fee $29.30 / net $970.70",
+      "ok": true,
+      "detail": "('$29.30', '$970.70')"
+    },
+    {
+      "name": "domestic absorb stripe-ach fee $5.00 / net $995.00",
+      "ok": true,
+      "detail": "('$5.00', '$995.00')"
+    },
+    {
+      "name": "domestic absorb wise-card fee $29.30 / net $970.70",
+      "ok": true,
+      "detail": "('$29.30', '$970.70')"
+    },
+    {
+      "name": "domestic absorb wise-bank fee $0.00 / net $1,000.00",
+      "ok": true,
+      "detail": "('$0.00', '$1,000.00')"
+    },
+    {
+      "name": "fee note swing $35.39",
+      "ok": true,
+      "detail": "Fee $0.00 \u2014 $35.39 more in your pocket than PayPal Invoice / Checkout on the same invoice."
+    },
+    {
+      "name": "best badge on wise-bank",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fee CTA links",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fee CTA headline quotes invoice",
+      "ok": true,
+      "detail": "Invoicing $1,000 at a time? Track the fee math on every one."
+    },
+    {
+      "name": "intl ACH marked unavailable",
+      "ok": true,
+      "detail": "Not available"
+    },
+    {
+      "name": "intl best net $993.89",
+      "ok": true,
+      "detail": "$993.89"
+    },
+    {
+      "name": "intl paypal net $949.61",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "intl stripe card net $955.70",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "intl wise card net $957.70",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "intl note swing $44.28",
+      "ok": true,
+      "detail": "Fee $6.11 \u2014 $44.28 more in your pocket than PayPal Invoice / Checkout on the same invoice."
+    },
+    {
+      "name": "grossup intl best invoice $1,006.11",
+      "ok": true,
+      "detail": "$1,006.11"
+    },
+    {
+      "name": "grossup table header updates",
+      "ok": true,
+      "detail": "PROCESSOR\nRATE\nFEE YOU ADD\nINVOICE THIS"
+    },
+    {
+      "name": "grossup intl paypal-invoice invoice $1,053.04",
+      "ok": true,
+      "detail": "$1,053.04"
+    },
+    {
+      "name": "grossup intl stripe-card invoice $1,046.34",
+      "ok": true,
+      "detail": "$1,046.34"
+    },
+    {
+      "name": "grossup intl wise-card invoice $1,044.16",
+      "ok": true,
+      "detail": "$1,044.16"
+    },
+    {
+      "name": "grossup intl wise-bank invoice $1,006.11",
+      "ok": true,
+      "detail": "$1,006.11"
+    },
+    {
+      "name": "grossup note $46.93",
+      "ok": true,
+      "detail": "Add $6.11 to the invoice \u2014 $46.93 less than PayPal Invoice / Checkout ($1,053.04)."
+    },
+    {
+      "name": "grossup domestic best invoice $1,000.00",
+      "ok": true,
+      "detail": "$1,000.00"
+    },
+    {
+      "name": "grossup domestic ACH $1,005.00",
+      "ok": true,
+      "detail": "$1,005.00"
+    },
+    {
+      "name": "grossup domestic paypal $1,036.67",
+      "ok": true,
+      "detail": "$1,036.67"
+    },
+    {
+      "name": "grossup domestic note $36.67",
+      "ok": true,
+      "detail": "Add $0.00 to the invoice \u2014 $36.67 less than PayPal Invoice / Checkout ($1,036.67)."
+    },
+    {
+      "name": "domestic $500 ACH fee $4.00",
+      "ok": true,
+      "detail": "$4.00"
+    },
+    {
+      "name": "domestic $500 paypal net $482.06",
+      "ok": true,
+      "detail": "$482.06"
+    },
+    {
+      "name": "engine state exposed for tests",
+      "ok": true,
+      "detail": "{'taxOk': True, 'feesRows': 5, 'icsLen': 2438}"
+    },
+    {
+      "name": "desktop console errors = 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "desktop no failed http responses",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no external network requests (self-contained page)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "mobile no horizontal overflow (tax tab)",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "mobile total tax visible",
+      "ok": true,
+      "detail": "$14,406.97"
+    },
+    {
+      "name": "mobile fee panel visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile no horizontal overflow (fees tab)",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "mobile fee best $1,000.00",
+      "ok": true,
+      "detail": "$1,000.00"
+    },
+    {
+      "name": "mobile $2,000 stripe card net $1,941.70",
+      "ok": true,
+      "detail": "$1,941.70"
+    },
+    {
+      "name": "mobile $100k/$10k total $26,507.27",
+      "ok": true,
+      "detail": "$26,507.27"
+    },
+    {
+      "name": "mobile no overflow after edits",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "mobile console errors = 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "mobile no failed http responses",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "mobile no external requests",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "deep link #fees opens the fee tab",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}
