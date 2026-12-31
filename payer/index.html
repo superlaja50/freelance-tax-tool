@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 Form 1099-NEC Readiness Check — E-file Rule, IRIS TCC Timeline &amp; $2,000 Threshold | Newwave Pick</title>
+<meta name="description" content="Free 60-second check for businesses filing 2026 Form 1099-NEC in 2027: must you e-file (10+ returns)? Will your IRIS TCC arrive by the February 1, 2027 deadline (45 calendar days)? Do card or PayPal payments count? State thresholds inside. Runs in your browser — nothing is sent.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://superlaja50.github.io/freelance-tax-tool/payer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Newwave Pick">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="2027 Form 1099-NEC Readiness Check — e-file rule &amp; IRIS TCC timeline">
+<meta property="og:description" content="Four questions tell you whether you must e-file for 2026, whether an IRIS TCC can still arrive by February 1, 2027, and what card payments and state rules change.">
+<meta property="og:url" content="https://superlaja50.github.io/freelance-tax-tool/payer/">
+<meta property="og:image" content="https://superlaja50.github.io/freelance-tax-tool/payer/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027 Form 1099-NEC Readiness Check">
+<meta name="twitter:description" content="E-file rule, IRIS TCC 45-day timeline and the $2,000 threshold — checked in 60 seconds in your browser.">
+<meta name="twitter:image" content="https://superlaja50.github.io/freelance-tax-tool/payer/assets/og-cover.png">
+<meta name="theme-color" content="#16423C">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://superlaja50.github.io/freelance-tax-tool/payer/#app","name":"2027 Form 1099-NEC Readiness Check","url":"https://superlaja50.github.io/freelance-tax-tool/payer/","applicationCategory":"FinanceApplication","operatingSystem":"Any (browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free local checker: for 2026 payments filed in 2027, shows whether the 10-return rule requires e-filing, whether an IRIS TCC applied for today can arrive by February 1, 2027 (45 calendar days), which payments are excluded from 1099-NEC, and which states have a lower threshold.","publisher":{"@type":"Organization","name":"Newwave Pick","url":"https://payhip.com/newwavepick"}},
+{"@type":"FAQPage","@id":"https://superlaja50.github.io/freelance-tax-tool/payer/#faq","mainEntity":[
+{"@type":"Question","name":"Do card or PayPal payments count toward the $2,000 Form 1099-NEC threshold?","acceptedAnswer":{"@type":"Answer","text":"No. Payments made with a credit or debit card, or through a third-party network such as PayPal, Venmo, Stripe, Square or Cash App, are reported on Form 1099-K by the payment settlement entity and are not reported on Form 1099-NEC. Only the part you pay by check, ACH, bank transfer or cash counts toward $2,000."}},
+{"@type":"Question","name":"What is the Form 1099-NEC deadline for 2026 payments?","acceptedAnswer":{"@type":"Answer","text":"January 31 by statute. January 31, 2027 falls on a Sunday, so the 1099-NEC filing deadline is Monday, February 1, 2027 — for both the IRS copy and the recipient copy."}},
+{"@type":"Question","name":"How long does an IRIS TCC take?","acceptedAnswer":{"@type":"Answer","text":"IRS Publication 5717 (Rev. 9-2026) says to allow up to 45 calendar days for application processing; some TCCs are assigned within 48 hours. Counting 45 calendar days back from February 1, 2027, the last day to apply and still be inside the worst case was December 18, 2026."}},
+{"@type":"Question","name":"Does the 10-return rule count each form type separately?","acceptedAnswer":{"@type":"Answer","text":"No. The 10-or-more e-file requirement is calculated by aggregating all information returns — 1099-NEC, 1099-MISC, W-2s filed with the SSA and others together. Corrected returns do not count."}},
+{"@type":"Question","name":"Can I use my old FIRE TCC in IRIS?","acceptedAnswer":{"@type":"Answer","text":"No. The IRS retired FIRE on November 19, 2026, and a TCC issued for FIRE cannot be used in IRIS. You need a new IRIS TCC (five characters, starting with D), and an EIN is required to apply."}},
+{"@type":"Question","name":"Can I get an extension because my IRIS TCC is late?","acceptedAnswer":{"@type":"Answer","text":"Not automatically. Form 8809 gives Forms 1099-NEC only one 30-day nonautomatic extension, must be signed and filed by the due date, and only for five listed reasons: a federally declared disaster, fire or casualty, death or serious illness, first year in business, or missing payee data. A slow TCC is not one of them, and an approved extension does not extend the recipient-copy deadline."}}
+]}]}
+</script>
+<style>
+:root{
+  --forest:#16423C; --forest-2:#1F5A50; --forest-soft:#E8F0ED;
+  --paper:#F8F5EE; --card:#FFFDF9;
+  --ink:#1C1A16; --body:#47433B; --muted:#756D5F;
+  --line:#DDD3C0; --line-2:#ECE4D5;
+  --terra:#C45C3E; --terra-soft:#FBEDE7; --terra-line:#E9C4B4;
+  --ok:#1D6A4E; --ok-soft:#E7F1EC; --ok-line:#B9D2C6;
+  --warn:#9A3A1E; --warn-soft:#FBECE6; --warn-line:#E6BBAD;
+  --gold:#B88A2E; --gold-soft:#FAF2DD; --gold-line:#E7D3A2;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --serif:Georgia,"Times New Roman",serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.55;text-rendering:optimizeLegibility}
+a{color:var(--forest);text-underline-offset:2px}
+a:hover{color:var(--terra)}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px;top:0;background:var(--forest);color:#fff;padding:8px 12px;border-radius:0 0 8px 0;z-index:50}
+.skip:focus{left:0}
+
+/* header */
+.site-header{border-bottom:1px solid var(--line);background:rgba(248,245,238,.92);position:sticky;top:0;z-index:20;backdrop-filter:blur(6px)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
+.brand-mark{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:9px;background:var(--forest);color:#fff;font-weight:800;font-size:13px;letter-spacing:.04em}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-text strong{font-size:14.5px;color:var(--ink);letter-spacing:-.01em}
+.brand-text em{font-style:normal;font-size:11px;color:var(--muted);letter-spacing:.02em}
+.site-nav{display:flex;align-items:center;gap:16px;font-size:13.5px;font-weight:600;flex-wrap:wrap;justify-content:flex-end}
+.site-nav a{text-decoration:none;color:var(--body)}
+.site-nav a:hover{color:var(--terra)}
+.site-nav .nav-cta{background:var(--forest);color:#fff;padding:7px 12px;border-radius:8px}
+.site-nav .nav-cta:hover{background:var(--forest-2);color:#fff}
+@media (max-width:720px){ .site-nav .nav-opt{display:none} .brand-text em{display:none} }
+
+/* hero */
+.hero{padding-top:40px;padding-bottom:10px}
+.kicker{margin:0 0 10px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--terra)}
+.hero h1{margin:0 0 14px;font-family:var(--serif);font-weight:700;font-size:clamp(2rem,4.4vw,3.15rem);line-height:1.06;letter-spacing:-.015em;color:var(--forest);max-width:21ch}
+.hero h1 em{font-style:italic;color:var(--terra)}
+.lede{margin:0 0 18px;max-width:66ch;font-size:1.06rem;line-height:1.6;color:var(--body)}
+.facts{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 10px}
+.facts li{font-size:12.5px;font-weight:700;color:var(--forest);background:rgba(22,66,60,.07);border:1px solid rgba(22,66,60,.14);padding:6px 12px;border-radius:999px}
+.facts li.hot{background:var(--terra-soft);border-color:var(--terra-line);color:var(--warn)}
+
+/* layout */
+.checker{padding-top:26px;padding-bottom:8px}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px;align-items:start}
+@media (max-width:900px){ .grid{grid-template-columns:minmax(0,1fr)} }
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 1px 0 rgba(28,26,22,.03)}
+.panel h2{margin:0 0 4px;font-family:var(--serif);font-size:1.35rem;line-height:1.2;color:var(--forest);letter-spacing:-.01em}
+.panel .sub{margin:0 0 16px;font-size:13px;color:var(--muted)}
+
+/* form */
+.field{padding:14px 0;border-top:1px solid var(--line-2)}
+.field:first-of-type{border-top:0;padding-top:2px}
+.field > label.q, .field > .q{display:block;font-size:14px;font-weight:800;color:var(--ink);margin-bottom:3px;letter-spacing:-.005em}
+.hint{display:block;font-size:12.5px;line-height:1.45;color:var(--muted);margin-bottom:8px}
+.input-row{display:flex;align-items:center;gap:8px}
+.prefix{font-weight:800;color:var(--ink);font-size:15px}
+input[type=number], input[type=date], select{font:inherit;font-size:15px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 11px;width:100%;min-width:0}
+input[type=number]{max-width:170px}
+input[type=date]{max-width:190px}
+input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible{outline:3px solid rgba(196,92,62,.45);outline-offset:2px}
+select{max-width:100%}
+.seg{display:flex;flex-direction:column;gap:6px}
+.seg label{display:flex;align-items:flex-start;gap:9px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;font-size:13.5px;line-height:1.4;color:var(--body);font-weight:500}
+.seg label:hover{border-color:var(--forest-2)}
+.seg input{margin:2px 0 0;accent-color:var(--forest);flex:none}
+.seg label:has(input:checked){border-color:var(--forest);background:var(--forest-soft);color:var(--ink);font-weight:650}
+.seg label b{display:block;color:var(--ink);font-weight:750}
+.seg label span{display:block}
+.subfield{margin-top:8px;padding-left:2px}
+.subfield[hidden]{display:none}
+.subfield label{font-size:12.5px;font-weight:700;color:var(--body);display:block;margin-bottom:4px}
+
+/* result cards */
+.results{display:flex;flex-direction:column;gap:14px;min-width:0}
+.verdict{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;border-left:5px solid var(--line)}
+.verdict[data-tone="warn"]{border-left-color:var(--terra);background:linear-gradient(180deg,#FFFAF6 0%,var(--card) 70%)}
+.verdict[data-tone="ok"]{border-left-color:var(--ok)}
+.verdict[data-tone="neutral"]{border-left-color:var(--gold)}
+.v-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px;border:1px solid}
+.badge.warn{background:var(--warn-soft);border-color:var(--warn-line);color:var(--warn)}
+.badge.ok{background:var(--ok-soft);border-color:var(--ok-line);color:var(--ok)}
+.badge.neutral{background:var(--gold-soft);border-color:var(--gold-line);color:#7A5A12}
+.v-label{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.verdict h3{margin:0 0 6px;font-family:var(--serif);font-size:1.22rem;line-height:1.25;color:var(--ink);letter-spacing:-.01em}
+.verdict p{margin:0 0 8px;font-size:14px;line-height:1.55}
+.verdict p:last-child{margin-bottom:0}
+.verdict .fine{font-size:12.5px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 4px}
+.stat{background:var(--paper);border:1px solid var(--line-2);border-radius:10px;padding:8px 10px;min-width:0}
+.stat b{display:block;font-size:10.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.stat span{display:block;font-size:13.5px;font-weight:750;color:var(--ink);line-height:1.3}
+.stat span small{display:block;font-size:11.5px;font-weight:500;color:var(--muted)}
+@media (max-width:520px){ .stats{grid-template-columns:minmax(0,1fr)} }
+.planb{margin:10px 0 0;padding:10px 12px 10px 28px;background:var(--warn-soft);border:1px solid var(--warn-line);border-radius:10px;font-size:13.5px;line-height:1.5}
+.planb[hidden]{display:none}
+.planb li{margin-bottom:5px}
+.planb li:last-child{margin-bottom:0}
+.planb strong{color:var(--warn)}
+.actions{margin-top:2px}
+.actions-card{background:var(--forest);color:#EDE6D8;border-radius:16px;padding:18px 20px}
+.actions-card .v-label{color:#C9BFA8}
+.actions-card h3{margin:0 0 8px;font-family:var(--serif);font-size:1.2rem;color:#fff;letter-spacing:-.01em}
+.actions-card ol{margin:0;padding-left:20px;font-size:14px;line-height:1.55}
+.actions-card li{margin-bottom:6px}
+.actions-card li:last-child{margin-bottom:0}
+.actions-card strong{color:#fff}
+
+/* kit CTA */
+.kit{padding-top:30px;padding-bottom:6px}
+.kit-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;background:linear-gradient(135deg,#173F33 0%,#215C4F 100%);color:#EFE9DC;border-radius:18px;padding:24px 26px}
+.kit-card .kicker{color:#F0B79F}
+.kit-card h2{margin:0 0 8px;font-family:var(--serif);font-size:1.6rem;line-height:1.18;color:#fff;letter-spacing:-.01em}
+.kit-card p{margin:0 0 10px;font-size:14px;line-height:1.55;color:#DDD6C6;max-width:62ch}
+.kit-list{list-style:none;margin:0 0 4px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 14px;font-size:13px;color:#E9E3D3}
+.kit-list li::before{content:"✓";color:#F0B79F;font-weight:800;margin-right:6px}
+.kit-action{display:flex;flex-direction:column;gap:8px;align-items:stretch;min-width:220px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;font-weight:800;font-size:14.5px;padding:12px 16px;border-radius:11px;border:1px solid transparent;line-height:1.25;text-align:center}
+.btn-accent{background:var(--terra);color:#fff}
+.btn-accent:hover{background:#A94A2E;color:#fff}
+.btn-outline{border-color:rgba(255,255,255,.4);color:#fff}
+.btn-outline:hover{border-color:#fff;color:#fff}
+.btn-ghost{border-color:var(--line);color:var(--forest);background:var(--card)}
+.btn-ghost:hover{border-color:var(--terra);color:var(--terra)}
+.kit-note{font-size:11.5px;color:#BFB6A2;text-align:center;line-height:1.4}
+@media (max-width:820px){ .kit-card{grid-template-columns:minmax(0,1fr);padding:20px} .kit-list{grid-template-columns:minmax(0,1fr)} }
+
+/* sections */
+.section{padding-top:34px;padding-bottom:6px}
+.section-head{margin-bottom:14px}
+.section-head h2{margin:0 0 4px;font-family:var(--serif);font-size:1.7rem;line-height:1.15;color:var(--forest);letter-spacing:-.015em}
+.section-head p{margin:0;font-size:14px;color:var(--muted);max-width:70ch}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:760px){ .cards{grid-template-columns:minmax(0,1fr)} }
+.fact{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:15px 16px}
+.fact h3{margin:0 0 4px;font-size:14.5px;font-weight:800;color:var(--ink);letter-spacing:-.005em}
+.fact p{margin:0;font-size:13.5px;line-height:1.5;color:var(--body)}
+.fact .src{display:block;margin-top:6px;font-size:11.5px;color:var(--muted)}
+.state-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.state-chips span{font-size:12px;font-weight:700;color:var(--ink);background:var(--paper);border:1px solid var(--line-2);border-radius:8px;padding:3px 8px}
+.sources{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.sources ul{margin:0;padding-left:18px;font-size:13px;line-height:1.6}
+.sources li{margin-bottom:4px;overflow-wrap:anywhere}
+.sources .disclaim{margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line-2);font-size:12.5px;line-height:1.55;color:var(--muted)}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 16px;margin-bottom:8px}
+.faq summary{cursor:pointer;padding:13px 0;font-weight:750;font-size:14.5px;color:var(--ink);list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;font-weight:800;color:var(--terra);font-size:18px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 0 13px;font-size:13.8px;line-height:1.55}
+footer{border-top:1px solid var(--line);margin-top:36px;padding:22px 0 34px;font-size:12.5px;color:var(--muted)}
+.footer-inner{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between}
+.footer-inner nav{display:flex;flex-wrap:wrap;gap:6px 14px}
+.footer-inner a{color:var(--body)}
+</style>
+</head>
+<body>
+<a class="skip" href="#checker">Skip to the checker</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="Newwave Pick 1099 payer check">
+      <span class="brand-mark" aria-hidden="true">NW</span>
+      <span class="brand-text"><strong>Newwave Pick</strong><em>Free money tools · Seoul</em></span>
+    </a>
+    <nav class="site-nav" aria-label="Site">
+      <a class="nav-opt" href="#changed">What changed</a>
+      <a class="nav-opt" href="#sources">IRS sources</a>
+      <a class="nav-opt" href="#faq">FAQ</a>
+      <a class="nav-opt" href="../index.html">Freelancer tax tools</a>
+      <a class="nav-cta" href="#kit">$29 Plan-B Kit</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <p class="kicker">Free checker · 2026 payments filed in 2027 · nothing leaves your browser</p>
+    <h1>2027 Form 1099-NEC Readiness Check: <em>can you still file on time?</em></h1>
+    <p class="lede">Four questions, 60 seconds. Find out whether the 10-return rule forces you to e-file, whether an IRIS TCC can still arrive by <strong>Monday, February 1, 2027</strong>, and whether card payments or a state threshold change who gets a form.</p>
+    <ul class="facts">
+      <li class="hot">Deadline: Mon, Feb 1, 2027</li>
+      <li>Threshold: $2,000 per payee (2026 payments)</li>
+      <li>IRIS TCC: allow up to 45 calendar days</li>
+      <li>FIRE closed Nov 19, 2026 — IRIS only</li>
+    </ul>
+  </section>
+
+  <section class="checker wrap" id="checker">
+    <div class="grid">
+      <form class="panel" id="checkerForm" novalidate aria-label="Payer readiness inputs">
+        <h2>Your 2026 filing</h2>
+        <p class="sub">Nothing is sent anywhere. Change any answer and the verdict updates.</p>
+
+        <div class="field">
+          <label class="q" for="returnsCount">1 · How many information returns will you file for 2026?</label>
+          <span class="hint">Count every 1099-NEC and 1099-MISC, plus W-2s (filed with the SSA) and other information returns — one per recipient. Don’t count corrected returns.</span>
+          <div class="input-row">
+            <input type="number" id="returnsCount" name="returnsCount" inputmode="numeric" min="0" max="99999" step="1" value="12" aria-describedby="returnsCountHint">
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="q" id="tccLegend">2 · IRIS Transmitter Control Code (TCC)</span>
+          <span class="hint" id="tccHint">IRIS is the only e-file system for 2027. A TCC issued for FIRE does not work in IRIS, and applying requires an EIN.</span>
+          <div class="seg" role="radiogroup" aria-labelledby="tccLegend" aria-describedby="tccHint">
+            <label><input type="radio" name="tccStatus" id="tccHave" value="have"><span><b>I already have an IRIS TCC</b><span>Assigned by the IRS (starts with “D”)</span></span></label>
+            <label><input type="radio" name="tccStatus" id="tccApplied" value="applied"><span><b>I applied on a date</b><span>Application submitted, waiting for the TCC</span></span></label>
+            <label><input type="radio" name="tccStatus" id="tccNone" value="none" checked><span><b>Not applied yet</b><span>Count the worst case from today</span></span></label>
+          </div>
+          <div class="subfield" id="tccDateWrap" hidden>
+            <label for="tccDate">Date you submitted the IRIS Application for TCC</label>
+            <input type="date" id="tccDate" name="tccDate" value="2026-12-01" min="2026-01-01" max="2027-12-31">
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="q" id="payLegend">3 · How do you pay your contractors?</span>
+          <span class="hint" id="payHint">Card and payment-app payments are reported on Form 1099-K by the processor — not by you on 1099-NEC.</span>
+          <div class="seg" role="radiogroup" aria-labelledby="payLegend" aria-describedby="payHint">
+            <label><input type="radio" name="payMethod" id="payBank" value="bank" checked><span><b>Check, ACH, bank transfer or cash</b><span>You are the payer of record</span></span></label>
+            <label><input type="radio" name="payMethod" id="payCard" value="card"><span><b>Credit/debit card or payment app</b><span>PayPal, Venmo, Stripe, Square, Cash App…</span></span></label>
+            <label><input type="radio" name="payMethod" id="payMixed" value="mixed"><span><b>Mixed — some by card or app</b><span>Enter only the check/ACH/cash part below</span></span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="q" for="amount">4 · Most you paid one contractor in 2026 by check, ACH, bank transfer or cash</label>
+          <span class="hint">Leave out card and payment-app payments. Then pick the state where the work was done (or the contractor lives).</span>
+          <div class="input-row">
+            <span class="prefix" aria-hidden="true">$</span>
+            <input type="number" id="amount" name="amount" inputmode="decimal" min="0" max="100000000" step="1" value="8500" aria-describedby="amountHint">
+            <select id="state" name="state" aria-label="State">
+              <option value="OTHER" selected>Other state / not sure</option>
+              <option value="AL">Alabama — $1,500 threshold</option>
+              <option value="DC">District of Columbia — $600</option>
+              <option value="MS">Mississippi — $600</option>
+              <option value="MO">Missouri — $1,200</option>
+              <option value="MT">Montana — $600</option>
+              <option value="NJ">New Jersey — $1,000</option>
+              <option value="OK">Oklahoma — $750</option>
+              <option value="WI">Wisconsin — $600</option>
+            </select>
+          </div>
+          <span class="hint" id="amountHint" style="margin-top:6px;margin-bottom:0">The federal line is $2,000 or more for 2026 payments (it was $600 through 2025).</span>
+        </div>
+      </form>
+
+      <div class="results" id="results" aria-live="polite">
+        <article class="verdict" id="cardEfile" data-tone="neutral" data-verdict="paper">
+          <div class="v-head"><span class="badge neutral" id="efileBadge">Checking…</span><span class="v-label">1 · E-file or paper</span></div>
+          <h3 id="efileHeadline"></h3>
+          <p id="efileDetail"></p>
+        </article>
+
+        <article class="verdict" id="cardTcc" data-tone="neutral" data-verdict="on-track">
+          <div class="v-head"><span class="badge neutral" id="tccBadge">Checking…</span><span class="v-label">2 · IRIS TCC timeline</span></div>
+          <h3 id="tccHeadline"></h3>
+          <p id="tccDetail"></p>
+          <div class="stats">
+            <div class="stat"><b>Fast case · 48 hours</b><span id="tccEarliest">—</span></div>
+            <div class="stat"><b>Worst case · 45 calendar days</b><span id="tccLatest">—</span></div>
+            <div class="stat"><b>Deadline</b><span id="tccDeadline">Mon, Feb 1, 2027</span></div>
+          </div>
+          <ul class="planb" id="tccPlanB" hidden></ul>
+          <p class="fine" id="tccFine"></p>
+        </article>
+
+        <article class="verdict" id="cardPayments" data-tone="neutral" data-verdict="federal-required">
+          <div class="v-head"><span class="badge neutral" id="payBadge">Checking…</span><span class="v-label">3 · Who gets a 1099-NEC</span></div>
+          <h3 id="payHeadline"></h3>
+          <p id="payDetail"></p>
+          <p class="fine" id="payState"></p>
+        </article>
+
+        <div class="actions-card" id="actionsCard">
+          <span class="v-label">Do these 3 things today</span>
+          <h3 id="actionsTitle">Your next steps</h3>
+          <ol id="actionsList"></ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="kit wrap" id="kit" aria-labelledby="kitTitle">
+    <div class="kit-card">
+      <div>
+        <p class="kicker">If the TCC won’t make it · $29 one-time · instant download</p>
+        <h2 id="kitTitle">The IRIS Plan-B Kit — 2027 1099-NEC</h2>
+        <p>Your TCC may land after February 1. This is the paperwork you run instead: the payer decision pack, the TCC date-by-date Plan-B sheet, a vendor tracker that decides 1099-NEC vs 1099-MISC vs nothing, the W-9 emails to send today, and the 10-day rescue checklist.</p>
+        <ul class="kit-list">
+          <li>01 · Payer Decision Pack (PDF)</li>
+          <li>02 · IRIS TCC Plan-B Sheet (PDF)</li>
+          <li>03 · Vendor 1099 Tracker (XLSX, formulas)</li>
+          <li>04 · W-9 request + vendor emails (TXT)</li>
+          <li>05 · 2027 Payer Deadlines (.ics)</li>
+          <li>06 · 10-Day Rescue Checklist (PDF)</li>
+        </ul>
+      </div>
+      <div class="kit-action">
+        <a class="btn btn-accent" id="kitCta" data-kit-checkout="pending" data-kit-price="29" href="https://payhip.com/newwavepick" target="_blank" rel="noopener">Get the IRIS Plan-B Kit — $29 <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-outline" href="../index.html">Free 2027 freelancer tax tools</a>
+        <span class="kit-note">PayPal checkout on Payhip · one-time payment · no subscription</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="changed" aria-labelledby="changedTitle">
+    <div class="section-head">
+      <p class="kicker">Checked against IRS pages on January 1, 2027</p>
+      <h2 id="changedTitle">What changed for the 2027 filing season</h2>
+      <p>Seven things that make this January different from last year — each one linked to the IRS page it came from below.</p>
+    </div>
+    <div class="cards">
+      <div class="fact"><h3>$2,000, not $600</h3><p>For payments made in 2026, Form 1099-NEC is required when you pay a nonemployee $2,000 or more (previously $600). The IRS says the threshold may be adjusted for inflation for payments after 2026.</p><span class="src">Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)</span></div>
+      <div class="fact"><h3>FIRE is closed — IRIS only</h3><p>The IRS stopped accepting information returns through FIRE on November 19, 2026 at 3 p.m. ET. From January 1, 2027 every 1099, correction and prior-year return goes through IRIS — and a TCC issued for FIRE does not work there.</p><span class="src">IRS FIRE retirement page · IRIS Working Group (Oct 14, 2026)</span></div>
+      <div class="fact"><h3>A TCC can take up to 45 calendar days</h3><p>Publication 5717 (Rev. 9-2026) tells applicants to allow up to 45 calendar days for processing; some TCCs are assigned within 48 hours. Counting back from February 1, 2027, the last day to apply and still be inside the worst case was <strong>December 18, 2026</strong>.</p><span class="src">Pub. 5717 §2.2.1 · Pub. 5718 §1.3.2 · IRIS Working Group Q&amp;A (Jan 14, 2026)</span></div>
+      <div class="fact"><h3>10 returns means e-file</h3><p>If you must file 10 or more information returns in a calendar year — every type combined, including W-2s filed with the Social Security Administration — you must file electronically. Below 10, paper with Form 1096 is still allowed. Corrected returns don’t count.</p><span class="src">Publication 1099 (2026) · T.D. 9972 · Pub. 5717</span></div>
+      <div class="fact"><h3>No automatic extension for 1099-NEC</h3><p>W-2 and 1099-NEC get no automatic 30-day extension. Form 8809 gives one signed, nonautomatic 30-day extension only for five listed reasons — disaster, fire or casualty, death or serious illness, first year in business, or missing payee data. “My TCC is late” is not one of them, and it never extends the recipient-copy deadline.</p><span class="src">Publication 1099 (2026) · Instructions for Form 8809 (Rev. 12-2026) · Form 8809 line 7</span></div>
+      <div class="fact"><h3>Eight states kept a lower line</h3><p>These jurisdictions still ask for state 1099s below the new federal $2,000 threshold. Most other states follow the federal rule or only require a 1099 that shows state tax withheld.</p>
+        <div class="state-chips"><span>AL $1,500</span><span>DC $600</span><span>MS $600</span><span>MO $1,200</span><span>MT $600</span><span>NJ $1,000</span><span>OK $750</span><span>WI $600</span></div>
+        <span class="src">State revenue guidance compiled Nov 17, 2026 (StartBusinessByState) — confirm with your state</span></div>
+      <div class="fact"><h3>What late costs (returns due in 2027)</h3><p>$60 per return or statement if filed up to 30 days late · $130 for 31 days through August 1 · $340 after August 1 or not filed · $690 for intentional disregard. §6721 (IRS copy) and §6722 (payee copy) are separate penalties. Small-business annual caps: $244,500 / $698,500 / $1,397,000.</p><span class="src">IRS · Information return penalties (table: returns due in 2027)</span></div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="sources" aria-labelledby="sourcesTitle">
+    <div class="section-head">
+      <p class="kicker">Primary sources · checked January 1, 2027</p>
+      <h2 id="sourcesTitle">Where every number on this page comes from</h2>
+    </div>
+    <div class="sources">
+      <ul>
+        <li><a href="https://www.irs.gov/instructions/i1099mec" target="_blank" rel="noopener">Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)</a> — $2,000 threshold, January 31 due date, card/third-party and corporation exclusions, 10-return e-file rule.</li>
+        <li><a href="https://www.irs.gov/pub/irs-pdf/p5717.pdf" target="_blank" rel="noopener">Publication 5717 (Rev. 9-2026) — IRIS Taxpayer Portal User Guide</a> — up to 45 calendar days for TCC processing, TCC starts with “D”, FIRE TCCs cannot be used, EIN required, 100 forms per submission, no Form 1096 in IRIS.</li>
+        <li><a href="https://www.irs.gov/pub/irs-pdf/p5718.pdf" target="_blank" rel="noopener">Publication 5718 (Rev. 11-2026) — IRIS A2A Specifications</a> — 45 calendar days; contact the Help Desk if a TCC is not assigned after 45 days.</li>
+        <li><a href="https://www.irs.gov/e-file-providers/filing-information-returns-electronically-fire" target="_blank" rel="noopener">IRS — Filing Information Returns Electronically (FIRE) retirement</a> — IRIS only from January 1, 2027; FIRE TCCs invalid in IRIS.</li>
+        <li><a href="https://www.irs.gov/pub/irs-efile/iris-working-group-meeting-10142026.pdf" target="_blank" rel="noopener">IRIS Working Group meeting (October 14, 2026)</a> — FIRE closed November 19, 2026 at 3 p.m. ET.</li>
+        <li><a href="https://www.irs.gov/publications/p1099" target="_blank" rel="noopener">Publication 1099 (2026) — General Instructions for Certain Information Returns</a> — 10-or-more e-file rule, no automatic extension for 1099-NEC, Form 1096 with paper forms.</li>
+        <li><a href="https://www.irs.gov/pub/irs-prior/i8809--122026.pdf" target="_blank" rel="noopener">Instructions for Form 8809 (Rev. December 2026)</a> and <a href="https://www.irs.gov/pub/irs-pdf/f8809.pdf" target="_blank" rel="noopener">Form 8809</a> — one 30-day nonautomatic extension for 1099-NEC; line 7 reasons; recipient copy not extended.</li>
+        <li><a href="https://www.irs.gov/payments/information-return-penalties" target="_blank" rel="noopener">IRS — Information return penalties (returns due in 2027)</a> — $60 / $130 / $340 / $690 per return or statement and annual caps.</li>
+        <li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/am-i-required-to-file-a-form-1099-or-other-information-return" target="_blank" rel="noopener">IRS — Am I required to file a Form 1099 or other information return?</a> — 10 or more returns: e-file; TCC may take up to 45 days.</li>
+        <li><a href="https://startbusinessbystate.com/state-1099-thresholds-2026/" target="_blank" rel="noopener">State 1099 filing thresholds for 2026 (StartBusinessByState, Nov 17, 2026)</a> — the eight lower-threshold jurisdictions and their state sources.</li>
+      </ul>
+      <p class="disclaim"><strong>Disclaimer.</strong> This page is general information, not tax, legal or accounting advice, and it does not create a professional relationship. Figures were read from the IRS and state pages listed above on January 1, 2027; rules, dates and state guidance can change. Confirm on IRS.gov or with a qualified tax professional before you file. Your answers never leave your browser — this page makes no network request when it calculates.</p>
+    </div>
+  </section>
+
+  <section class="section wrap faq" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <p class="kicker">Quick answers</p>
+      <h2 id="faqTitle">Frequently asked questions</h2>
+    </div>
+    <details><summary>Do card or PayPal payments count toward the $2,000 Form 1099-NEC threshold?</summary>
+      <p>No. Payments made with a credit or debit card, or through a third-party network such as PayPal, Venmo, Stripe, Square or Cash App, are reported on Form 1099-K by the payment settlement entity. The IRS instructions say those payments are not subject to reporting on Form 1099-MISC or Form 1099-NEC — and they don’t count toward your $2,000. Only the part you pay by check, ACH, bank transfer or cash counts.</p></details>
+    <details><summary>I paid one contractor $9,000 by card and $1,500 by ACH. Do I file a 1099-NEC?</summary>
+      <p>Not for the federal form: the card portion is reported on Form 1099-K by the card processor, and the $1,500 ACH portion is under $2,000. The answer can change if you are in one of the eight lower-threshold states and the payment is state-reportable — run it through the checker above.</p></details>
+    <details><summary>What exactly is the 2026 Form 1099-NEC deadline?</summary>
+      <p>Section 6071(c) sets January 31. January 31, 2027 falls on a Sunday, so the deadline moves to <strong>Monday, February 1, 2027</strong> — for the IRS copy and the recipient copy alike. A postmark by that date counts for paper.</p></details>
+    <details><summary>Does the 10-return rule count each form type separately?</summary>
+      <p>No. The 10-or-more requirement is calculated by aggregating all information returns — 1099-NEC, 1099-MISC, W-2s filed with the SSA and others together. Corrected returns don’t count, but a corrected return for an originally e-filed return must also be e-filed.</p></details>
+    <details><summary>I have a FIRE TCC from last year. Can I use it in IRIS?</summary>
+      <p>No. FIRE closed on November 19, 2026 and a TCC issued for FIRE cannot be used in IRIS. You need a new IRIS TCC — five characters starting with “D”. The applicant needs an EIN (an SSN or ITIN is not accepted on the application).</p></details>
+    <details><summary>Can I get an extension because my IRIS TCC is late?</summary>
+      <p>Not automatically. Forms 1099-NEC get only one 30-day nonautomatic extension on Form 8809. It must be signed, filed by the due date, and check one of five listed reasons: a federally declared disaster, fire or casualty, death or serious illness, first year in business, or missing payee data such as a K-1. A slow TCC is not one of them — and an approved extension never moves the recipient-copy deadline.</p></details>
+    <details><summary>What about corporations and attorneys?</summary>
+      <p>Payments to C- and S-corporations (including LLCs taxed as corporations) are generally exempt from Form 1099-NEC. The main exception is attorneys’ fees, which are reportable even when the law firm is a corporation; medical and health care payments to corporations go on Form 1099-MISC instead. Payments for merchandise, freight and storage are excluded as well. Check the W-9 for each payee’s tax classification.</p></details>
+    <details><summary>Is this a tax advisor?</summary>
+      <p>No. This is a free calculator built from the IRS publications and state guidance linked above. It tells you which rules to look at and the dates they set; it does not file anything, and it is not tax advice.</p></details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>Newwave Pick · free 1099 &amp; freelancer tax tools · figures checked January 1, 2027</span>
+    <nav aria-label="Footer">
+      <a href="../index.html">Freelancer tax tools</a>
+      <a href="https://payhip.com/newwavepick" target="_blank" rel="noopener">Templates ↗</a>
+      <a href="#sources">IRS sources</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</footer>
+
+<script id="payer-engine">
+(function (root) {
+  'use strict';
+
+  var DEADLINE = '2027-02-01';
+  var FEDERAL_THRESHOLD = 2000;
+  var EFILE_MIN = 10;
+  var TCC_WORST_DAYS = 45;
+  var TCC_FAST_BUSINESS_DAYS = 2;
+  var HOLIDAYS = { '2026-12-25': true, '2027-01-01': true, '2027-01-18': true };
+  var LOW_STATES = {
+    AL: { name: 'Alabama', threshold: 1500 },
+    DC: { name: 'District of Columbia', threshold: 600 },
+    MS: { name: 'Mississippi', threshold: 600 },
+    MO: { name: 'Missouri', threshold: 1200 },
+    MT: { name: 'Montana', threshold: 600 },
+    NJ: { name: 'New Jersey', threshold: 1000 },
+    OK: { name: 'Oklahoma', threshold: 750 },
+    WI: { name: 'Wisconsin', threshold: 600 }
+  };
+  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+
+  function isValidISO(s) {
+    if (typeof s !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(s)) return false;
+    var p = s.split('-');
+    var y = +p[0], m = +p[1], d = +p[2];
+    if (m < 1 || m > 12 || d < 1 || d > 31) return false;
+    var dt = new Date(Date.UTC(y, m - 1, d));
+    return dt.getUTCFullYear() === y && dt.getUTCMonth() === m - 1 && dt.getUTCDate() === d;
+  }
+  function isoToUTC(iso) { var p = iso.split('-'); return Date.UTC(+p[0], +p[1] - 1, +p[2]); }
+  function utcToISO(ms) {
+    var d = new Date(ms);
+    return d.getUTCFullYear() + '-' + pad2(d.getUTCMonth() + 1) + '-' + pad2(d.getUTCDate());
+  }
+  function addDays(iso, n) { return utcToISO(isoToUTC(iso) + n * 86400000); }
+  function diffDays(fromISO, toISO) { return Math.round((isoToUTC(toISO) - isoToUTC(fromISO)) / 86400000); }
+  function dayOfWeek(iso) { return new Date(isoToUTC(iso)).getUTCDay(); }
+  function addBusinessDays(iso, n) {
+    var d = iso, added = 0, guard = 0;
+    while (added < n && guard < 400) {
+      d = addDays(d, 1);
+      var w = dayOfWeek(d);
+      if (w !== 0 && w !== 6 && !HOLIDAYS[d]) added++;
+      guard++;
+    }
+    return d;
+  }
+  function parts(iso) { var p = iso.split('-'); return { y: +p[0], m: +p[1], d: +p[2] }; }
+  function fmtLong(iso) {
+    if (!isValidISO(iso)) return '';
+    var p = parts(iso);
+    return DAYS[dayOfWeek(iso)] + ', ' + MONTHS[p.m - 1] + ' ' + p.d + ', ' + p.y;
+  }
+  function fmtShort(iso) {
+    if (!isValidISO(iso)) return '';
+    var p = parts(iso);
+    return MONTHS[p.m - 1].slice(0, 3) + ' ' + p.d + ', ' + p.y;
+  }
+  function money(n) {
+    var v = Math.round(Number(n) || 0);
+    return '$' + String(v).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
+  function plural(n, word) { return n + ' ' + word + (n === 1 ? '' : 's'); }
+
+  var GUARANTEE_BY = addDays(DEADLINE, -TCC_WORST_DAYS); // 2026-12-18
+
+  function evaluate(input, todayISO) {
+    input = input || {};
+    var today = isValidISO(todayISO) ? todayISO : '2027-01-01';
+
+    var count = Math.max(0, Math.floor(Number(input.count) || 0));
+    var tcc = (input.tcc === 'have' || input.tcc === 'applied') ? input.tcc : 'none';
+    var tccDate = isValidISO(input.tccDate) ? input.tccDate : null;
+    var payMethod = (input.payMethod === 'card' || input.payMethod === 'mixed') ? input.payMethod : 'bank';
+    var amount = Math.max(0, Number(input.amount) || 0);
+    var state = LOW_STATES[input.state] ? input.state : 'OTHER';
+
+    var daysToDeadline = diffDays(today, DEADLINE); // negative once the deadline has passed
+    var pastDeadline = daysToDeadline < 0;
+
+    // ---------- 1. e-file or paper ----------
+    var level = count >= EFILE_MIN ? 'efile' : (count === 0 ? 'none' : 'paper');
+    var efile = {
+      count: count,
+      level: level,
+      required: level === 'efile',
+      paperAllowed: level === 'paper',
+      form1096: level === 'paper'
+    };
+
+    // ---------- 2. IRIS TCC timeline ----------
+    var tccRes;
+    if (tcc === 'have') {
+      tccRes = {
+        status: 'ready', planB: false, applied: false, appliedDate: null,
+        earliest: null, latest: null, onTrack: true, overdue: false,
+        daysLateWorst: 0, daysEarlyWorst: null, guaranteeBy: GUARANTEE_BY,
+        deadline: DEADLINE, today: today, daysToDeadline: daysToDeadline, pastDeadline: pastDeadline
+      };
+    } else {
+      var appliedDate = tcc === 'applied' ? (tccDate || today) : today;
+      var earliest = addBusinessDays(appliedDate, TCC_FAST_BUSINESS_DAYS);
+      var latest = addDays(appliedDate, TCC_WORST_DAYS);
+      var lag = diffDays(DEADLINE, latest); // > 0 -> latest is after the deadline
+      var onTrack = lag <= 0;
+      var overdue = tcc === 'applied' && diffDays(latest, today) > 0; // today is after the worst-case date
+      tccRes = {
+        status: onTrack ? 'on-track' : 'plan-b',
+        planB: !onTrack,
+        applied: tcc === 'applied',
+        appliedDate: appliedDate,
+        earliest: earliest,
+        latest: latest,
+        onTrack: onTrack,
+        overdue: overdue,
+        daysLateWorst: lag > 0 ? lag : 0,
+        daysEarlyWorst: lag <= 0 ? -lag : null,
+        guaranteeBy: GUARANTEE_BY,
+        deadline: DEADLINE,
+        today: today,
+        daysToDeadline: daysToDeadline,
+        pastDeadline: pastDeadline
+      };
+    }
+
+    // ---------- 3. Who gets a 1099-NEC ----------
+    var cardExcluded = payMethod === 'card';
+    var reportableAmount = cardExcluded ? 0 : amount;
+    var federalRequired = !cardExcluded && amount >= FEDERAL_THRESHOLD;
+    var stateInfo = state !== 'OTHER' ? LOW_STATES[state] : null;
+    var stateMet = !!(stateInfo && !cardExcluded && amount >= stateInfo.threshold);
+    var stateOnly = stateMet && !federalRequired;
+    var payStatus = cardExcluded ? 'card-excluded'
+      : federalRequired ? 'federal-required'
+      : stateOnly ? 'state-only'
+      : 'below-threshold';
+    var payments = {
+      status: payStatus,
+      payMethod: payMethod,
+      cardExcluded: cardExcluded,
+      amount: amount,
+      reportableAmount: reportableAmount,
+      federalRequired: federalRequired,
+      federalThreshold: FEDERAL_THRESHOLD,
+      state: state,
+      stateName: stateInfo ? stateInfo.name : null,
+      stateThreshold: stateInfo ? stateInfo.threshold : null,
+      stateMet: stateMet,
+      stateOnly: stateOnly
+    };
+
+    var result = {
+      today: today,
+      deadline: DEADLINE,
+      daysToDeadline: daysToDeadline,
+      pastDeadline: pastDeadline,
+      guaranteeBy: GUARANTEE_BY,
+      efile: efile,
+      tcc: tccRes,
+      payments: payments,
+      actions: []
+    };
+    result.actions = buildActions(result);
+    return result;
+  }
+
+  function buildActions(r) {
+    var e = r.efile, t = r.tcc, p = r.payments;
+    var out = [];
+
+    if (e.level === 'none') {
+      out.push('<strong>Re-check your count.</strong> If you paid any contractor $2,000 or more by check, ACH, bank transfer or cash for services in 2026, each one is an information return.');
+      out.push('<strong>Keep W-9s on file</strong> for everyone you paid, even below $2,000 — you need the TIN if a payment crosses the line next year.');
+      out.push('<strong>Watch the calendar:</strong> the deadline for 2026 payments is Monday, February 1, 2027.');
+      return out;
+    }
+
+    // 1) TCC step
+    if (t.status === 'ready') {
+      out.push('<strong>You have an IRIS TCC (starts with “D”)</strong> — start entering or uploading your 2026 forms in the IRIS Taxpayer Portal now (up to 100 forms per submission, no Form 1096 needed).');
+    } else if (t.status === 'on-track') {
+      if (t.applied) {
+        out.push('<strong>Watch your IRIS Application Summary.</strong> Your worst case from ' + fmtShort(t.appliedDate) + ' is ' + fmtLong(t.latest) + ' — inside the deadline. If the status is still “Submitted Pending Review” after 45 days, contact the IRS Help Desk.');
+      } else {
+        out.push('<strong>Apply for your IRIS TCC today.</strong> Worst case from today is ' + fmtLong(t.latest) + ' — still before February 1, 2027. An EIN is required to apply.');
+      }
+    } else if (t.overdue) {
+      out.push('<strong>It has been more than 45 calendar days since you applied.</strong> Check your Application Summary page: if the status is still “Submitted Pending Review”, or “Completed” with no TCC, contact the IRS Help Desk — and move to Plan B now.');
+    } else if (t.applied) {
+      out.push('<strong>Your TCC may land too late.</strong> Applied ' + fmtShort(t.appliedDate) + ' + 45 calendar days = ' + fmtLong(t.latest) + ', ' + plural(t.daysLateWorst, 'day') + ' after the deadline. Keep checking the Application Summary — some TCCs are assigned within 48 hours.');
+    } else {
+      out.push('<strong>Apply for your IRIS TCC today</strong> (EIN required) — but don’t count on it: 45 calendar days from today is ' + fmtLong(t.latest) + ', ' + plural(t.daysLateWorst, 'day') + ' after February 1.');
+    }
+
+    // 2) Plan B step
+    if (t.planB) {
+      if (e.level === 'efile') {
+        out.push('<strong>Line up an authorized IRS e-file provider now.</strong> With ' + plural(e.count, 'information return') + ' you must file electronically, so paper is not an option — a tax pro, payroll service or online 1099 e-file service files under its own TCC. Form 8809 won’t fix a late TCC (not one of the five qualifying reasons).');
+      } else {
+        out.push('<strong>Paper is your legal Plan B:</strong> fewer than 10 returns means you can send official scannable Copy A of each 1099-NEC with Form 1096 postmarked by February 1, 2027 — no TCC needed. Or use an authorized e-file provider under its own TCC.');
+      }
+    } else {
+      out.push('<strong>Note your fallback:</strong> if the TCC slips past ' + fmtShort(t.latest) + ', ' + (e.level === 'efile' ? 'switch to an authorized e-file provider — paper is not allowed at 10+ returns.' : 'you can still paper-file with Form 1096 (fewer than 10 returns).'));
+    }
+
+    // 3) Data / payment step
+    if (p.status === 'card-excluded') {
+      out.push('<strong>Card and payment-app payments: nothing to file on 1099-NEC.</strong> Keep the processor statements with your records — the processor reports those dollars on Form 1099-K. Add only check, ACH or cash payments to your $2,000 count.');
+    } else if (p.status === 'state-only') {
+      out.push('<strong>Check ' + p.stateName + '’s state filing.</strong> The IRS does not need a 1099-NEC under $2,000, but ' + p.stateName + ' lists a ' + money(p.stateThreshold) + ' threshold — confirm the state copy format and due date before February 1.');
+    } else if (p.status === 'below-threshold') {
+      out.push('<strong>Collect W-9s and clean your vendor totals now.</strong> Confirm each TIN, separate card/app payments from check and ACH, and keep a W-9 for every contractor — including those under $2,000.');
+    } else {
+      out.push('<strong>Collect W-9s and clean your vendor totals today:</strong> confirm each TIN, split card or app payments out of the totals, and check the payee’s tax classification (corporations are exempt, except attorneys’ fees).');
+    }
+
+    return out.slice(0, 3);
+  }
+
+  root.PayerCheckEngine = {
+    DEADLINE: DEADLINE,
+    FEDERAL_THRESHOLD: FEDERAL_THRESHOLD,
+    EFILE_MIN: EFILE_MIN,
+    TCC_WORST_DAYS: TCC_WORST_DAYS,
+    TCC_FAST_BUSINESS_DAYS: TCC_FAST_BUSINESS_DAYS,
+    LOW_STATES: LOW_STATES,
+    GUARANTEE_BY: GUARANTEE_BY,
+    isValidISO: isValidISO,
+    addDays: addDays,
+    diffDays: diffDays,
+    addBusinessDays: addBusinessDays,
+    fmtLong: fmtLong,
+    fmtShort: fmtShort,
+    money: money,
+    plural: plural,
+    evaluate: evaluate
+  };
+})(typeof window !== 'undefined' ? window : this);
+</script>
+
+<script id="payer-ui">
+(function () {
+  'use strict';
+  var E = window.PayerCheckEngine;
+  function $(id) { return document.getElementById(id); }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function plural(n, word) { return n + ' ' + word + (n === 1 ? '' : 's'); }
+  function localTodayISO() {
+    var d = new Date();
+    return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+  }
+  var params = new URLSearchParams(window.location.search);
+  var todayParam = params.get('today');
+  var TODAY = (todayParam && E.isValidISO(todayParam)) ? todayParam : localTodayISO();
+
+  var form = $('checkerForm');
+
+  function radioValue(name) {
+    var el = form.querySelector('input[name="' + name + '"]:checked');
+    return el ? el.value : '';
+  }
+
+  function readInput() {
+    return {
+      count: $('returnsCount').value,
+      tcc: radioValue('tccStatus'),
+      tccDate: $('tccDate').value,
+      payMethod: radioValue('payMethod'),
+      amount: $('amount').value,
+      state: $('state').value
+    };
+  }
+
+  function setBadge(el, text, tone) {
+    el.textContent = text;
+    el.className = 'badge ' + tone;
+  }
+
+  function render() {
+    var tccStatus = radioValue('tccStatus');
+    $('tccDateWrap').hidden = (tccStatus !== 'applied');
+
+    var r = E.evaluate(readInput(), TODAY);
+
+    // ---- card 1: e-file ----
+    var c1 = $('cardEfile');
+    if (r.efile.level === 'efile') {
+      c1.setAttribute('data-verdict', 'efile');
+      c1.setAttribute('data-tone', 'warn');
+      setBadge($('efileBadge'), 'E-file required', 'warn');
+      $('efileHeadline').textContent = 'You’ll file ' + r.efile.count + ' information returns — 10 or more means e-file only.';
+      $('efileDetail').textContent = 'The 10-return test adds up every information return you file for 2026 — 1099-NEC, 1099-MISC and W-2s (filed with the SSA) together. Corrected returns don’t count. Paper is not an option at 10+: you file electronically through IRIS or through an authorized e-file provider.';
+    } else if (r.efile.level === 'paper') {
+      c1.setAttribute('data-verdict', 'paper');
+      c1.setAttribute('data-tone', 'ok');
+      setBadge($('efileBadge'), 'Paper allowed', 'ok');
+      $('efileHeadline').textContent = r.efile.count + (r.efile.count === 1 ? ' return' : ' returns') + ' — fewer than 10, so paper with Form 1096 is allowed.';
+      $('efileDetail').textContent = 'Send Copy A of each 1099-NEC with Form 1096 (Annual Summary and Transmittal) by February 1, 2027 — postmarked by that date. Use the official scannable Copy A, not a photocopy or a printout of the web PDF. E-filing in IRIS is still free if your TCC arrives in time.';
+    } else {
+      c1.setAttribute('data-verdict', 'none');
+      c1.setAttribute('data-tone', 'neutral');
+      setBadge($('efileBadge'), 'Nothing to file', 'neutral');
+      $('efileHeadline').textContent = '0 information returns — nothing to file for 2026.';
+      $('efileDetail').textContent = 'If you paid anyone $2,000 or more by check, ACH, bank transfer or cash for services in 2026, add them to your count and check again.';
+    }
+
+    // ---- card 2: TCC ----
+    var c2 = $('cardTcc');
+    var t = r.tcc;
+    $('tccDeadline').textContent = 'Mon, Feb 1, 2027';
+    if (t.status === 'ready') {
+      c2.setAttribute('data-verdict', 'ready');
+      c2.setAttribute('data-tone', 'ok');
+      setBadge($('tccBadge'), 'TCC on hand', 'ok');
+      $('tccHeadline').textContent = 'You already have an IRIS TCC — you can file as soon as your data is ready.';
+      $('tccDetail').textContent = 'Use the TCC that starts with “D”. A TCC issued for FIRE cannot be used in IRIS. IRIS accepts up to 100 forms per submission and needs no Form 1096.';
+      $('tccEarliest').textContent = '—';
+      $('tccLatest').textContent = '—';
+      $('tccPlanB').hidden = true;
+      $('tccFine').textContent = 'Last day to apply and still be inside the 45-day worst case was ' + E.fmtLong(E.GUARANTEE_BY) + '.';
+    } else if (t.overdue) {
+      c2.setAttribute('data-verdict', 'overdue');
+      c2.setAttribute('data-tone', 'warn');
+      setBadge($('tccBadge'), 'Check your application', 'warn');
+      $('tccHeadline').textContent = 'Your 45-day window has passed: the worst case was ' + E.fmtLong(t.latest) + '.';
+      $('tccDetail').textContent = 'You applied on ' + E.fmtLong(t.appliedDate) + ' — more than 45 calendar days ago. Open your IRIS Application Summary: if it still reads “Submitted Pending Review”, or “Completed” with no TCC, contact the IRS Help Desk. Your February 1 deadline is still ahead, so line up an authorized e-file provider as the fallback if the TCC doesn’t show.';
+      $('tccEarliest').textContent = E.fmtShort(t.earliest);
+      $('tccLatest').textContent = E.fmtShort(t.latest);
+      $('tccPlanB').hidden = true;
+      $('tccFine').textContent = 'Last day to apply and still be inside the 45-day worst case was ' + E.fmtLong(E.GUARANTEE_BY) + '.';
+    } else if (t.status === 'on-track') {
+      c2.setAttribute('data-verdict', 'on-track');
+      c2.setAttribute('data-tone', 'ok');
+      setBadge($('tccBadge'), 'On track', 'ok');
+      var ahead = t.daysEarlyWorst === 0 ? 'on the deadline itself' : plural(t.daysEarlyWorst, 'day') + ' before the deadline';
+      $('tccHeadline').textContent = 'Worst case: ' + E.fmtLong(t.latest) + ' — ' + ahead + '.';
+      $('tccDetail').textContent = t.applied
+        ? 'You applied on ' + E.fmtLong(t.appliedDate) + '. The IRS tells applicants to allow up to 45 calendar days for an IRIS TCC (Pub. 5717, Rev. 9-2026); some TCCs are assigned within 48 hours. Even the slow end lands by February 1, 2027.'
+        : 'Applying today, the slow end of the IRS window lands by February 1, 2027. Some TCCs are assigned within 48 hours — apply now so the clock starts.';
+      $('tccEarliest').textContent = E.fmtShort(t.earliest);
+      $('tccLatest').textContent = E.fmtShort(t.latest);
+      $('tccPlanB').hidden = true;
+      $('tccFine').textContent = 'Last day to apply and still be inside the 45-day worst case: ' + E.fmtLong(E.GUARANTEE_BY) + '. An IRIS TCC application requires an EIN.';
+    } else {
+      c2.setAttribute('data-verdict', 'plan-b');
+      c2.setAttribute('data-tone', 'warn');
+      setBadge($('tccBadge'), 'Plan B recommended', 'warn');
+      if (t.applied) {
+        $('tccHeadline').textContent = 'Worst case: ' + E.fmtLong(t.latest) + ' — ' + plural(t.daysLateWorst, 'day') + ' after the February 1 deadline.';
+        $('tccDetail').textContent = t.overdue
+          ? 'You applied on ' + E.fmtLong(t.appliedDate) + ', more than 45 calendar days ago. Check your Application Summary: if it still reads “Submitted Pending Review”, or “Completed” with no TCC, contact the IRS Help Desk — and put Plan B in motion now.'
+          : 'You applied on ' + E.fmtLong(t.appliedDate) + '. The IRS allows up to 45 calendar days for a TCC, so the slow end misses the deadline. Some TCCs arrive within 48 hours, but have a Plan B ready now.';
+      } else {
+        $('tccHeadline').textContent = 'Not applied yet: the worst case from today is ' + E.fmtLong(t.latest) + ' — ' + plural(t.daysLateWorst, 'day') + ' after the February 1 deadline.';
+        $('tccDetail').textContent = 'Pub. 5717 (Rev. 9-2026) says to allow up to 45 calendar days for an IRIS TCC. Applying today gives a worst case of ' + E.fmtLong(t.latest) + ', past February 1, 2027. Apply now anyway — some TCCs are assigned within 48 hours — and set up a Plan B today. The application requires an EIN.';
+      }
+      $('tccEarliest').textContent = E.fmtShort(t.earliest);
+      $('tccLatest').textContent = E.fmtShort(t.latest);
+      var ul = $('tccPlanB');
+      ul.innerHTML = '';
+      var items;
+      if (r.efile.level === 'efile') {
+        items = [
+          '<strong>Authorized IRS e-file provider:</strong> a tax pro, payroll service or online 1099 e-file service files under its own TCC — you don’t need one of your own.',
+          '<strong>Don’t mail paper:</strong> at 10 or more information returns, paper is not allowed.',
+          '<strong>Form 8809 is not a fix:</strong> a late TCC is not one of the five qualifying reasons, and the request must be signed and filed by the due date.'
+        ];
+      } else {
+        items = [
+          '<strong>Paper + Form 1096:</strong> with fewer than 10 returns you can send official Copy A of each 1099-NEC with Form 1096, postmarked by February 1, 2027 — no TCC needed.',
+          '<strong>Or an authorized e-file provider</strong> files under its own TCC.',
+          '<strong>Form 8809 won’t fix a late TCC:</strong> one signed, nonautomatic 30-day extension, only for five listed reasons — and it never moves the recipient-copy date.'
+        ];
+      }
+      for (var i = 0; i < items.length; i++) {
+        var li = document.createElement('li');
+        li.innerHTML = items[i];
+        ul.appendChild(li);
+      }
+      ul.hidden = false;
+      $('tccFine').textContent = 'Last day to apply and still be inside the 45-day worst case was ' + E.fmtLong(E.GUARANTEE_BY) + ' (45 calendar days before February 1, 2027).';
+    }
+
+    // ---- card 3: payments ----
+    var c3 = $('cardPayments');
+    var p = r.payments;
+    if (p.status === 'card-excluded') {
+      c3.setAttribute('data-verdict', 'card-excluded');
+      c3.setAttribute('data-tone', 'ok');
+      setBadge($('payBadge'), 'Card/app payments excluded', 'ok');
+      $('payHeadline').textContent = 'No 1099-NEC for card or payment-app payments.';
+      $('payDetail').textContent = 'Payments made with a credit or debit card, or through a third-party network (PayPal, Venmo, Stripe, Square, Cash App and similar), are reported on Form 1099-K by the payment settlement entity. They are not reported on Form 1099-NEC — and they don’t count toward the $2,000. If any part of a contractor’s pay was check, ACH, bank transfer or cash, switch “How do you pay” and enter that portion only.';
+    } else if (p.status === 'federal-required') {
+      c3.setAttribute('data-verdict', 'federal-required');
+      c3.setAttribute('data-tone', 'warn');
+      setBadge($('payBadge'), '1099-NEC required', 'warn');
+      $('payHeadline').textContent = E.money(p.amount) + ' to one contractor — at or above the $2,000 federal threshold.';
+      $('payDetail').textContent = 'File Form 1099-NEC by February 1, 2027 if the payee is an individual, partnership or LLC — not a corporation (attorneys’ fees are the exception: reportable even to a law-firm corporation). You must also file for a payee of any amount if you withheld federal income tax under backup withholding.';
+    } else if (p.status === 'state-only') {
+      c3.setAttribute('data-verdict', 'state-only');
+      c3.setAttribute('data-tone', 'warn');
+      setBadge($('payBadge'), 'State filing only', 'warn');
+      $('payHeadline').textContent = p.stateName + '’s threshold is ' + E.money(p.stateThreshold) + ' — a state 1099 may still be required below $2,000.';
+      $('payDetail').textContent = 'The IRS doesn’t need a 1099-NEC under $2,000, but ' + p.stateName + ' lists a ' + E.money(p.stateThreshold) + ' threshold for 2026 payments. Check ' + p.stateName + '’s guidance for the state copy format and due date before you file.';
+    } else {
+      c3.setAttribute('data-verdict', 'below-threshold');
+      c3.setAttribute('data-tone', 'ok');
+      setBadge($('payBadge'), 'No 1099-NEC', 'ok');
+      $('payHeadline').textContent = E.money(p.amount) + ' — below the $2,000 federal threshold.';
+      $('payDetail').textContent = (p.stateName && !p.stateMet)
+        ? 'Also below ' + p.stateName + '’s ' + E.money(p.stateThreshold) + ' state threshold. No 1099-NEC for this payee — the payment is still taxable income to the contractor, so keep the W-9 on file.'
+        : 'No 1099-NEC for this payee. The payment is still taxable income to the contractor, and you should keep the W-9 on file. Corporations (except attorneys’ fees) and merchandise purchases are excluded anyway.';
+    }
+    if (p.stateName) {
+      $('payState').textContent = 'State check — ' + p.stateName + ': ' + E.money(p.stateThreshold) + ' threshold ' + (p.stateMet ? 'met' : 'not met') + ' on ' + E.money(p.cardExcluded ? 0 : p.amount) + ' of check/ACH/cash pay.';
+    } else {
+      $('payState').textContent = 'State check — most states follow the federal $2,000 rule or only want a 1099 that shows state tax withheld. Eight jurisdictions keep a lower threshold, which is why the selector above lists them.';
+    }
+
+    // ---- actions ----
+    var ol = $('actionsList');
+    ol.innerHTML = '';
+    for (var j = 0; j < r.actions.length; j++) {
+      var item = document.createElement('li');
+      item.innerHTML = r.actions[j];
+      ol.appendChild(item);
+    }
+  }
+
+  form.addEventListener('input', render);
+  form.addEventListener('change', render);
+  render();
+})();
+</script>
+</body>
+</html>

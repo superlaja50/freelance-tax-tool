@@ -5876,7 +5876,7 @@
   {
    "name": "safeHarbor ics carries $2,475.00 per quarter",
    "ok": true,
-   "detail": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Newwave Pick//Freelancer Tax Tool 2027//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:2027 US Estimated Taxes (Freelancer)\r\nBEGIN:VEVENT\r\nUID:2027-q1-estimated-tax@newwavepick.github.io\r\nDTSTAMP:20261231T205706Z\r\nDTSTART;VALUE=DATE:20270415\r\nDTEND;VALUE"
+   "detail": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Newwave Pick//Freelancer Tax Tool 2027//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:2027 US Estimated Taxes (Freelancer)\r\nBEGIN:VEVENT\r\nUID:2027-q1-estimated-tax@newwavepick.github.io\r\nDTSTAMP:20261231T223843Z\r\nDTSTART;VALUE=DATE:20270415\r\nDTEND;VALUE"
   },
   {
    "name": "safeHarbor ics lines <= 75 octets",

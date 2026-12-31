@@ -719,6 +719,7 @@ def build_hub():
     <div class="hub-foot">
       <a class="btn btn-outline" href="../index.html#tool">Main 2027 tax reserve calculator &rarr;</a>
       <a class="btn btn-outline" href="../index.html#states">51 state 1099 tax guides &rarr;</a>
+      <a class="btn btn-outline" href="../payer/">1099-NEC payer check: e-file &amp; IRIS TCC timeline &rarr;</a>
     </div>
   </section>
 

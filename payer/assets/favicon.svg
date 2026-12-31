@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Newwave Pick">
+  <rect width="64" height="64" rx="14" fill="#16423C"/>
+  <path d="M14 40c6-14 12-20 18-20s12 6 18 20" fill="none" stroke="#E8DCC6" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="32" cy="21" r="4" fill="#C45C3E"/>
+  <path d="M20 46h24" stroke="#C45C3E" stroke-width="4" stroke-linecap="round"/>
+</svg>

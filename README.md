@@ -53,7 +53,7 @@ Supabase project `newwavepick` (`jlppjolcwvpmwcygbvoh`, Tokyo), table `public.ta
 | `lead_magnet` | `text` | default + check `'2027-1099-quick-checklist'` |
 | `created_at` | `timestamptz` | default `now()` |
 
-Unique `(email, lead_magnet)`. **RLS enabled:** the `anon` role has only `INSERT (email, source_page, lead_magnet)` and one `FOR INSERT` policy; `SELECT`, `UPDATE` and `DELETE` are revoked, so the publishable key cannot read the list. `service_role` has full access for admin work. **Never put a secret key (`sb_secret_…`) or the DB password in this repo** — the site ships only the publishable key.
+Unique `(email, lead_magnet)`. **RLS enabled:** the `anon` role has only `INSERT (email, source_page, lead_magnet)` and one `FOR INSERT` policy; `SELECT`, `UPDATE` and `DELETE` are revoked, so the publishable key cannot read the list. `service_role` has full access for admin work. **Never put a Supabase secret key or the DB password in this repo** — the site ships only the publishable key.
 
 ## Data files (verifiable planning numbers)
 
