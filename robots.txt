@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://superlaja50.github.io/freelance-tax-tool/sitemap.xml
+Sitemap: https://superlaja50.github.io/freelance-tax-tool/payer/sitemap.xml
