@@ -396,11 +396,7 @@ input::placeholder { color: #B3AA98; font-weight: 500; }
 .equiv-mark { margin: 4px 0 0; font-size: 13px; font-weight: 700; color: var(--terra); }
 .equiv-item .hint { margin-top: 8px; }
 
-/* ---------- pending checkout (honest, non-clickable) ---------- */
-.btn-pending {
-  background: rgba(22, 66, 60, .08); color: var(--forest); border: 1px dashed rgba(22, 66, 60, .45);
-  cursor: not-allowed; box-shadow: none; font-weight: 700;
-}
+/* ---------- Tax Season Pass card (live $19 checkout on Payhip) ---------- */
 .pass-card {
   background: linear-gradient(180deg, #FFF7EE 0%, #FAEEE1 100%);
   border: 1px solid #EBCDB8;
@@ -417,13 +413,9 @@ input::placeholder { color: #B3AA98; font-weight: 500; }
 .pass-list li { position: relative; padding-left: 20px; }
 .pass-list li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--terra); font-weight: 800; }
 .pass-actions { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
-.pass-status {
-  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  padding: 13px 18px; border-radius: 12px; font-size: 15px; font-weight: 800; text-align: center;
-  background: rgba(22, 66, 60, .08); color: var(--forest); border: 1px dashed rgba(22, 66, 60, .45);
-}
-.pass-status::before { content: "●"; color: var(--terra); font-size: 10px; }
+.pass-actions .btn-accent { font-weight: 800; }
 .pass-actions .hint { margin: 0; }
+.pass-actions .hint a { color: var(--forest); text-decoration: underline; text-underline-offset: 2px; }
 .pass-compact .btn { width: 100%; }
 
 /* ---------- hub grids (free tools + states) ---------- */

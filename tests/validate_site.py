@@ -9,8 +9,8 @@ HTTP server and a headless Chromium browser and checks:
   * the four new calculators: default numbers and live edits against tests/oracle_v2_expected.json
   * the .ics download on the safe harbor page (real download, 4 events, amounts inside)
   * every one of the 51 state pages: default + scenario-2 numbers against tests/state_expected.json
-  * index: Tax Season Pass card is visibly "checkout pending" with data-pro-checkout="pending" and
-    no $19 checkout link/anchor; tool and state grids link to all pages
+  * every page: the 2027 Tax Season Pass card is live with a $19 checkout link to https://payhip.com/b/z98Dc
+    (data-pro-checkout="live"); no page says "checkout pending"; tool and state grids link to all pages
   * mobile 390x844: no horizontal overflow on home, hubs, tools and sample state pages
   * screenshots saved into screenshots/
 
@@ -232,6 +232,15 @@ def main():
                 else:
                     check(f"[{rel}] JSON-LD parses with @graph", len(types) >= 1, types)
 
+                # live $19 Tax Season Pass checkout link on every one of the 57 pages
+                live_links = page.locator('a[data-pro-checkout="live"]')
+                live_hrefs = [live_links.nth(i).get_attribute("href") for i in range(live_links.count())]
+                check(f"[{rel}] live $19 Pass checkout link to payhip.com/b/z98Dc",
+                      live_links.count() >= 1 and all(h == "https://payhip.com/b/z98Dc" for h in live_hrefs), live_hrefs)
+                check(f"[{rel}] no 'checkout pending' / 'not on sale' left on page",
+                      "checkout pending" not in page.locator("body").inner_text().lower()
+                      and "not on sale" not in page.locator("body").inner_text().lower())
+
                 # on-page dynamic link check: every internal anchor href in DOM must resolve
                 if rel in ("index.html", "tools/index.html") or rel.startswith("tools/") or rel.startswith("states/"):
                     overflow = page.evaluate("document.documentElement.scrollWidth - window.innerWidth")
@@ -242,18 +251,23 @@ def main():
             page.wait_for_timeout(100)
             pass_card = page.locator("#pass .pass-card")
             check("index: Tax Season Pass section present with $19", pass_card.count() == 1 and "$19" in page.locator("#pass").inner_text())
-            check("index: pass card marked data-pro-checkout=pending", pass_card.get_attribute("data-pro-checkout") == "pending")
-            check("index: pending status text visible", "Checkout pending" in page.locator("#pass .pass-status").inner_text())
+            check("index: pass card marked data-pro-checkout=live", pass_card.get_attribute("data-pro-checkout") == "live")
+            pass_cta_link = page.locator("#pass a[data-pro-checkout='live']")
+            check("index: live $19 checkout link is an anchor to https://payhip.com/b/z98Dc",
+                  pass_cta_link.count() == 1 and pass_cta_link.get_attribute("href") == "https://payhip.com/b/z98Dc"
+                  and pass_cta_link.get_attribute("target") == "_blank", pass_cta_link.count())
+            check("index: checkout link text names the $19 Pass",
+                  "$19" in pass_cta_link.inner_text() and "Tax Season Pass" in pass_cta_link.inner_text(), pass_cta_link.inner_text())
             anchors_in_pass = page.locator("#pass a")
             hrefs_pass = [anchors_in_pass.nth(i).get_attribute("href") for i in range(anchors_in_pass.count())]
-            check("index: no $19 checkout link in Pass card (only existing products/store/what's-in)",
-                  all(h in ("https://payhip.com/b/f4bN5", "https://payhip.com/newwavepick", "index.html#pass") for h in hrefs_pass), hrefs_pass)
-            check("index: pass status control is a span, not a link or button",
-                  page.locator("#pass .pass-status").evaluate("e => e.tagName") == "SPAN"
-                  and page.locator("#pass button, #pass a[data-pro-checkout]").count() == 0)
-            check("index: pass card says not on sale / nothing charged", "not on sale" in page.locator("#pass").inner_text().lower() and "nothing is charged" in page.locator("#pass").inner_text().lower())
+            check("index: Pass card links only live products/store/what's-in",
+                  all(h in ("https://payhip.com/b/z98Dc", "https://payhip.com/b/f4bN5", "https://payhip.com/newwavepick", "index.html#pass") for h in hrefs_pass), hrefs_pass)
+            check("index: pass card has no pending span left",
+                  page.locator("#pass .pass-status").count() == 0
+                  and "pending" not in page.locator("#pass").inner_text().lower())
             check("index: 2027 Tax Season Pass copy mentions $19 and one-time", "$19" in page.locator("#pass").inner_text() and "one-time" in page.locator("#pass").inner_text().lower())
             check("index: copy mentions 30-day refund", "30-day refund" in page.locator("#pass").inner_text())
+            check("index: copy names the 1099 OS checklist and .ics", "1099" in page.locator("#pass").inner_text() and ".ics" in page.locator("#pass").inner_text())
             # tools grid links
             tool_links = page.locator("#tools a.hub-card").evaluate_all("els => els.map(e => e.getAttribute('href'))")
             for slug in ("tools/1099-vs-w2.html", "tools/s-corp-salary.html", "tools/late-fee-gross-up.html", "tools/safe-harbor.html"):

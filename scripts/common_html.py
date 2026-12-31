@@ -78,16 +78,19 @@ def breadcrumb(items):
     return ('<nav class="breadcrumb wrap" aria-label="Breadcrumb"><ol>' + "".join(lis) + "</ol></nav>\n")
 
 
+PASS_CHECKOUT_URL = "https://payhip.com/b/z98Dc"
+
+
 def pass_cta(prefix):
-    """Honest pending-state Pro card. No fake checkout link or button: the status is a <span>."""
-    return f"""<aside class="card pass-card pass-compact" data-pro-checkout="pending" aria-label="2027 Tax Season Pass">
-  <p class="cta-kicker">2027 Tax Season Pass · $19 one-time · checkout pending</p>
+    """Live 2027 Tax Season Pass card: $19 one-time checkout on Payhip (b/z98Dc)."""
+    return f"""<aside class="card pass-card pass-compact" data-pro-checkout="live" aria-label="2027 Tax Season Pass">
+  <p class="cta-kicker">2027 Tax Season Pass · $19 one-time · instant download</p>
   <h2 class="cta-title">You&rsquo;ve got your number. Keep the plan.</h2>
-  <p class="cta-copy">The <strong>2027 Tax Season Pass ($19)</strong> adds the Excel tax &amp; invoice tracker, a printable Tax Reserve Report for your bookkeeper, and all four quarterly deadlines in your calendar. <strong>Checkout is not live yet</strong> &mdash; the $19 Pass is being set up on Payhip and this card will switch to the live link once the product is listed. Nothing is charged today.</p>
+  <p class="cta-copy">The <strong>2027 Tax Season Pass ($19)</strong> adds the Excel tax &amp; invoice tracker, a printable Tax Reserve Report for your bookkeeper, the 1099 OS year-end checklist (1099-NEC, W-9, Schedule C, safe harbor) and all four 2027 quarterly deadlines in your calendar &mdash; one payment, no subscription, 30-day refund.</p>
   <div class="cta-actions">
-    <span class="btn btn-accent btn-pending" data-pro-checkout="pending" aria-disabled="true">Checkout pending &mdash; not on sale yet</span>
+    <a class="btn btn-accent" data-pro-checkout="live" href="{PASS_CHECKOUT_URL}" target="_blank" rel="noopener">Get the 2027 Tax Season Pass &mdash; $19 <span aria-hidden="true">↗</span></a>
     <a class="btn btn-outline" href="{prefix}index.html#pass">See what&rsquo;s in the Pass</a>
-    <a class="cta-quiet" href="https://payhip.com/b/f4bN5" target="_blank" rel="noopener">Available today: 2027 Freelancer Tax &amp; Invoice Tracker &mdash; $14.90</a>
+    <a class="cta-quiet" href="https://payhip.com/b/f4bN5" target="_blank" rel="noopener">Just the tracker: 2027 Freelancer Tax &amp; Invoice Tracker &mdash; $14.90</a>
   </div>
 </aside>
 """
