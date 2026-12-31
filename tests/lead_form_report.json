@@ -1,0 +1,472 @@
+{
+ "passed": 93,
+ "failed": 0,
+ "total": 93,
+ "results": [
+  {
+   "name": "[index.html] no Supabase request on page load",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[index.html] lead card visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[index.html] invalid email shows inline error, no request",
+   "ok": true,
+   "detail": "('Please enter a valid email address, like you@example.com.', 0)"
+  },
+  {
+   "name": "[index.html] exactly one POST on valid submit",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[index.html] POST url + method",
+   "ok": true,
+   "detail": "('https://jlppjolcwvpmwcygbvoh.supabase.co/rest/v1/tax_tool_leads', 'POST')"
+  },
+  {
+   "name": "[index.html] publishable apikey header (no secret)",
+   "ok": true,
+   "detail": "('sb_publishable_B50oz', 'Bearer sb_publishable_B50ozibg')"
+  },
+  {
+   "name": "[index.html] body email lowercased + trimmed",
+   "ok": true,
+   "detail": "test.user+lead@example.com"
+  },
+  {
+   "name": "[index.html] body source_page is the page path",
+   "ok": true,
+   "detail": "index.html"
+  },
+  {
+   "name": "[index.html] body lead_magnet",
+   "ok": true,
+   "detail": "2027-1099-quick-checklist"
+  },
+  {
+   "name": "[index.html] only email/source_page/lead_magnet sent",
+   "ok": true,
+   "detail": "dict_keys(['email', 'source_page', 'lead_magnet'])"
+  },
+  {
+   "name": "[index.html] success panel replaces form",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[index.html] checklist link visible with right href",
+   "ok": true,
+   "detail": "checklist-free.html"
+  },
+  {
+   "name": "[index.html] $19 upsell link visible to Payhip",
+   "ok": true,
+   "detail": "Upgrade to the Full 2027 Tax Season Pass \u2014 $19\n\u2197"
+  },
+  {
+   "name": "[index.html] 409 duplicate -> friendly success note",
+   "ok": true,
+   "detail": "You were already on the list \u2014 here is your checklist again."
+  },
+  {
+   "name": "[index.html] 500 -> friendly error with fallback checklist link",
+   "ok": true,
+   "detail": "(\"We couldn't save your email just now. Please try again in a moment \u2014 or Open the free checklist.\", 1)"
+  },
+  {
+   "name": "[index.html] 500 -> form stays usable (submit re-enabled)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[index.html] network failure -> friendly error, no crash",
+   "ok": true,
+   "detail": "We couldn't reach the server just now. Check your connection and try again \u2014 or Open the free checklist."
+  },
+  {
+   "name": "[index.html] honeypot filled -> success shown, 0 requests sent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[tools/index.html] no Supabase request on page load",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[tools/index.html] lead card visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[tools/index.html] invalid email shows inline error, no request",
+   "ok": true,
+   "detail": "('Please enter a valid email address, like you@example.com.', 0)"
+  },
+  {
+   "name": "[tools/index.html] exactly one POST on valid submit",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[tools/index.html] POST url + method",
+   "ok": true,
+   "detail": "('https://jlppjolcwvpmwcygbvoh.supabase.co/rest/v1/tax_tool_leads', 'POST')"
+  },
+  {
+   "name": "[tools/index.html] publishable apikey header (no secret)",
+   "ok": true,
+   "detail": "('sb_publishable_B50oz', 'Bearer sb_publishable_B50ozibg')"
+  },
+  {
+   "name": "[tools/index.html] body email lowercased + trimmed",
+   "ok": true,
+   "detail": "test.user+lead@example.com"
+  },
+  {
+   "name": "[tools/index.html] body source_page is the page path",
+   "ok": true,
+   "detail": "tools/index.html"
+  },
+  {
+   "name": "[tools/index.html] body lead_magnet",
+   "ok": true,
+   "detail": "2027-1099-quick-checklist"
+  },
+  {
+   "name": "[tools/index.html] only email/source_page/lead_magnet sent",
+   "ok": true,
+   "detail": "dict_keys(['email', 'source_page', 'lead_magnet'])"
+  },
+  {
+   "name": "[tools/index.html] success panel replaces form",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[tools/index.html] checklist link visible with right href",
+   "ok": true,
+   "detail": "../checklist-free.html"
+  },
+  {
+   "name": "[tools/index.html] $19 upsell link visible to Payhip",
+   "ok": true,
+   "detail": "Upgrade to the Full 2027 Tax Season Pass \u2014 $19\n\u2197"
+  },
+  {
+   "name": "[tools/index.html] 409 duplicate -> friendly success note",
+   "ok": true,
+   "detail": "You were already on the list \u2014 here is your checklist again."
+  },
+  {
+   "name": "[tools/index.html] 500 -> friendly error with fallback checklist link",
+   "ok": true,
+   "detail": "(\"We couldn't save your email just now. Please try again in a moment \u2014 or Open the free checklist.\", 1)"
+  },
+  {
+   "name": "[tools/index.html] 500 -> form stays usable (submit re-enabled)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[tools/index.html] network failure -> friendly error, no crash",
+   "ok": true,
+   "detail": "We couldn't reach the server just now. Check your connection and try again \u2014 or Open the free checklist."
+  },
+  {
+   "name": "[tools/index.html] honeypot filled -> success shown, 0 requests sent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[tools/safe-harbor.html] no Supabase request on page load",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[tools/safe-harbor.html] lead card visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[tools/safe-harbor.html] invalid email shows inline error, no request",
+   "ok": true,
+   "detail": "('Please enter a valid email address, like you@example.com.', 0)"
+  },
+  {
+   "name": "[tools/safe-harbor.html] exactly one POST on valid submit",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[tools/safe-harbor.html] POST url + method",
+   "ok": true,
+   "detail": "('https://jlppjolcwvpmwcygbvoh.supabase.co/rest/v1/tax_tool_leads', 'POST')"
+  },
+  {
+   "name": "[tools/safe-harbor.html] publishable apikey header (no secret)",
+   "ok": true,
+   "detail": "('sb_publishable_B50oz', 'Bearer sb_publishable_B50ozibg')"
+  },
+  {
+   "name": "[tools/safe-harbor.html] body email lowercased + trimmed",
+   "ok": true,
+   "detail": "test.user+lead@example.com"
+  },
+  {
+   "name": "[tools/safe-harbor.html] body source_page is the page path",
+   "ok": true,
+   "detail": "tools/safe-harbor.html"
+  },
+  {
+   "name": "[tools/safe-harbor.html] body lead_magnet",
+   "ok": true,
+   "detail": "2027-1099-quick-checklist"
+  },
+  {
+   "name": "[tools/safe-harbor.html] only email/source_page/lead_magnet sent",
+   "ok": true,
+   "detail": "dict_keys(['email', 'source_page', 'lead_magnet'])"
+  },
+  {
+   "name": "[tools/safe-harbor.html] success panel replaces form",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[tools/safe-harbor.html] checklist link visible with right href",
+   "ok": true,
+   "detail": "../checklist-free.html"
+  },
+  {
+   "name": "[tools/safe-harbor.html] $19 upsell link visible to Payhip",
+   "ok": true,
+   "detail": "Upgrade to the Full 2027 Tax Season Pass \u2014 $19\n\u2197"
+  },
+  {
+   "name": "[tools/safe-harbor.html] 409 duplicate -> friendly success note",
+   "ok": true,
+   "detail": "You were already on the list \u2014 here is your checklist again."
+  },
+  {
+   "name": "[tools/safe-harbor.html] 500 -> friendly error with fallback checklist link",
+   "ok": true,
+   "detail": "(\"We couldn't save your email just now. Please try again in a moment \u2014 or Open the free checklist.\", 1)"
+  },
+  {
+   "name": "[tools/safe-harbor.html] 500 -> form stays usable (submit re-enabled)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[tools/safe-harbor.html] network failure -> friendly error, no crash",
+   "ok": true,
+   "detail": "We couldn't reach the server just now. Check your connection and try again \u2014 or Open the free checklist."
+  },
+  {
+   "name": "[tools/safe-harbor.html] honeypot filled -> success shown, 0 requests sent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] no Supabase request on page load",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] lead card visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] invalid email shows inline error, no request",
+   "ok": true,
+   "detail": "('Please enter a valid email address, like you@example.com.', 0)"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] exactly one POST on valid submit",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] POST url + method",
+   "ok": true,
+   "detail": "('https://jlppjolcwvpmwcygbvoh.supabase.co/rest/v1/tax_tool_leads', 'POST')"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] publishable apikey header (no secret)",
+   "ok": true,
+   "detail": "('sb_publishable_B50oz', 'Bearer sb_publishable_B50ozibg')"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] body email lowercased + trimmed",
+   "ok": true,
+   "detail": "test.user+lead@example.com"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] body source_page is the page path",
+   "ok": true,
+   "detail": "states/california-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] body lead_magnet",
+   "ok": true,
+   "detail": "2027-1099-quick-checklist"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] only email/source_page/lead_magnet sent",
+   "ok": true,
+   "detail": "dict_keys(['email', 'source_page', 'lead_magnet'])"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] success panel replaces form",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] checklist link visible with right href",
+   "ok": true,
+   "detail": "../checklist-free.html"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] $19 upsell link visible to Payhip",
+   "ok": true,
+   "detail": "Upgrade to the Full 2027 Tax Season Pass \u2014 $19\n\u2197"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] 409 duplicate -> friendly success note",
+   "ok": true,
+   "detail": "You were already on the list \u2014 here is your checklist again."
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] 500 -> friendly error with fallback checklist link",
+   "ok": true,
+   "detail": "(\"We couldn't save your email just now. Please try again in a moment \u2014 or Open the free checklist.\", 1)"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] 500 -> form stays usable (submit re-enabled)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] network failure -> friendly error, no crash",
+   "ok": true,
+   "detail": "We couldn't reach the server just now. Check your connection and try again \u2014 or Open the free checklist."
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] honeypot filled -> success shown, 0 requests sent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] no Supabase request on page load",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] lead card visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] invalid email shows inline error, no request",
+   "ok": true,
+   "detail": "('Please enter a valid email address, like you@example.com.', 0)"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] exactly one POST on valid submit",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] POST url + method",
+   "ok": true,
+   "detail": "('https://jlppjolcwvpmwcygbvoh.supabase.co/rest/v1/tax_tool_leads', 'POST')"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] publishable apikey header (no secret)",
+   "ok": true,
+   "detail": "('sb_publishable_B50oz', 'Bearer sb_publishable_B50ozibg')"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] body email lowercased + trimmed",
+   "ok": true,
+   "detail": "test.user+lead@example.com"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] body source_page is the page path",
+   "ok": true,
+   "detail": "states/texas-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] body lead_magnet",
+   "ok": true,
+   "detail": "2027-1099-quick-checklist"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] only email/source_page/lead_magnet sent",
+   "ok": true,
+   "detail": "dict_keys(['email', 'source_page', 'lead_magnet'])"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] success panel replaces form",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] checklist link visible with right href",
+   "ok": true,
+   "detail": "../checklist-free.html"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] $19 upsell link visible to Payhip",
+   "ok": true,
+   "detail": "Upgrade to the Full 2027 Tax Season Pass \u2014 $19\n\u2197"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] 409 duplicate -> friendly success note",
+   "ok": true,
+   "detail": "You were already on the list \u2014 here is your checklist again."
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] 500 -> friendly error with fallback checklist link",
+   "ok": true,
+   "detail": "(\"We couldn't save your email just now. Please try again in a moment \u2014 or Open the free checklist.\", 1)"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] 500 -> form stays usable (submit re-enabled)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] network failure -> friendly error, no crash",
+   "ok": true,
+   "detail": "We couldn't reach the server just now. Check your connection and try again \u2014 or Open the free checklist."
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] honeypot filled -> success shown, 0 requests sent",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "57 pages carry exactly one unique data-lead-source",
+   "ok": true,
+   "detail": "(57, 57, 57)"
+  },
+  {
+   "name": "lead-form.js uses only REST INSERT (single POST, no table query string)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lead-form.js has no secret key literal",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

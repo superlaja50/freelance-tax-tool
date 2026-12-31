@@ -483,3 +483,73 @@ input::placeholder { color: #B3AA98; font-weight: 500; }
   .stat-row-2 .stat:first-child { grid-column: auto; }
   .breadcrumb { font-size: 11.5px; }
 }
+
+/* ---------- free 2027 1099 checklist email capture ---------- */
+.lead { padding-top: 40px; }
+.lead-card {
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 24px; align-items: center;
+  background: linear-gradient(180deg, #F4F8F3 0%, #E9F1EC 100%);
+  border: 1px solid #C7D8CE;
+  box-shadow: 0 16px 34px -30px rgba(22, 66, 60, .75);
+  padding: 26px 28px;
+  margin-bottom: 22px;
+}
+.lead-card .cta-title { margin-bottom: 8px; }
+.lead-lede { margin: 0; font-size: 14.5px; line-height: 1.6; color: #3E4A45; }
+.lead-form { min-width: 0; }
+.lead-label { display: block; margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .06em; color: var(--forest); text-transform: uppercase; }
+.lead-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.lead-input {
+  flex: 1 1 220px; min-width: 0; padding: 12px 14px; font-size: 15px; font-family: var(--sans);
+  border: 1px solid #B4C8BC; border-radius: 12px; background: #fff; color: var(--ink);
+}
+.lead-input::placeholder { color: #8A968F; }
+.lead-submit { flex: 0 0 auto; white-space: nowrap; font-weight: 800; }
+.lead-submit[disabled] { opacity: .65; cursor: progress; }
+.lead-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.lead-consent { margin: 8px 0 0; font-size: 12px; line-height: 1.5; color: var(--muted); }
+.lead-consent a { color: var(--forest); text-decoration: underline; text-underline-offset: 2px; }
+.lead-error { margin: 8px 0 0; font-size: 13px; font-weight: 600; color: #A23A1F; }
+.lead-error a { color: #A23A1F; text-decoration: underline; text-underline-offset: 2px; }
+.lead-success { min-width: 0; }
+.lead-success-title { margin: 0 0 4px; font-family: var(--serif); font-size: 1.3rem; font-weight: 700; color: var(--forest); }
+.lead-success-note { margin: 0 0 12px; font-size: 13.5px; color: var(--body); }
+.lead-success-note:empty { display: none; }
+.lead-success .hint { margin-top: 10px; }
+
+/* ---------- free checklist page ---------- */
+.check-head { padding: 36px 0 4px; }
+.check-head h1 { margin: 0 0 12px; max-width: 26ch; font-family: var(--serif); font-size: clamp(1.9rem, 4vw, 2.7rem); line-height: 1.08; letter-spacing: -.015em; color: var(--forest); }
+.check-head p { margin: 0; max-width: 68ch; font-size: 15.5px; line-height: 1.6; color: var(--body); }
+.check-card { margin-top: 18px; }
+.check-card h2 { margin: 0 0 12px; font-family: var(--serif); font-size: 1.4rem; letter-spacing: -.01em; color: var(--forest); }
+.check-dates { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.check-dates li { display: grid; grid-template-columns: 46px minmax(0, 1fr) auto; gap: 10px; align-items: baseline; padding: 10px 12px; border: 1px solid var(--hair); border-radius: 12px; background: #fff; }
+.check-dates .q { font-size: 12.5px; font-weight: 800; letter-spacing: .08em; color: var(--terra); }
+.check-dates .d { font-weight: 700; color: var(--forest); }
+.check-dates .p { font-size: 12.5px; color: var(--muted); }
+.check-list { margin: 0; padding-left: 20px; display: grid; gap: 7px; font-size: 14.5px; line-height: 1.55; color: var(--body); }
+.check-list strong { color: var(--forest); }
+.check-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.check-note { margin: 12px 0 0; font-size: 12.5px; line-height: 1.5; color: var(--muted); }
+.check-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.check-pass { padding: 0 0 12px; }
+.check-pass .pass-card { margin-top: 18px; }
+
+@media (max-width: 960px) {
+  .lead-card { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+}
+@media (max-width: 720px) {
+  .lead-card { padding: 20px 18px; }
+  .lead-consent { font-size: 11.5px; }
+  .lead-submit { width: 100%; }
+  .check-grid-2 { grid-template-columns: minmax(0, 1fr); }
+  .check-dates li { grid-template-columns: 40px minmax(0, 1fr); }
+  .check-dates .p { grid-column: 2; }
+}
+@media print {
+  .site-header, .site-footer, .breadcrumb, .skip-link, .no-print, .check-pass, .lead { display: none !important; }
+  body { background: #fff; }
+  .check-card { box-shadow: none; break-inside: avoid; }
+  .check-head { padding-top: 0; }
+}

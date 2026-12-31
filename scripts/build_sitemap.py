@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Regenerate sitemap.xml from the pages that actually exist on disk.
 
-Index (1) + tools hub (1) + 4 tool pages + 51 state pages = 57 URLs.
+Index (1) + tools hub (1) + 4 tool pages + 51 state pages + free checklist (1) = 58 URLs.
+(privacy.html is noindex and stays out of the sitemap.)
 Run: python3 scripts/build_sitemap.py [--date YYYY-MM-DD]
 """
 import json
@@ -26,6 +27,7 @@ def main():
     entries.append(("tools/index.html", "0.8", "weekly"))
     for t in TOOLS:
         entries.append((t, "0.9", "monthly"))
+    entries.append(("checklist-free.html", "0.8", "monthly"))
     for s in sorted(states, key=lambda x: x["name"]):
         entries.append((f"states/{s['slug']}-1099-tax-calculator-2027.html", "0.7", "monthly"))
 

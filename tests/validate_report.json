@@ -1,12 +1,12 @@
 {
- "passed": 872,
+ "passed": 1225,
  "failed": 0,
- "total": 872,
+ "total": 1225,
  "results": [
   {
-   "name": "sitemap has 57 URLs (home + tools hub + 4 tools + 51 states)",
+   "name": "sitemap has 58 URLs (home + tools hub + 4 tools + 51 states + free checklist)",
    "ok": true,
-   "detail": "57"
+   "detail": "58"
   },
   {
    "name": "sitemap: 51 state pages",
@@ -45,6 +45,11 @@
   },
   {
    "name": "file exists: tools/safe-harbor.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: checklist-free.html",
    "ok": true,
    "detail": ""
   },
@@ -321,7 +326,22 @@
   {
    "name": "static audit: external links are https only",
    "ok": true,
-   "detail": "573 external links"
+   "detail": "691 external links"
+  },
+  {
+   "name": "privacy scan: 0 server-secret occurrences in repo files",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "privacy scan: lead-form.js carries only the Supabase publishable key",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all 57 content pages embed the lead form in static HTML",
+   "ok": true,
+   "detail": "[]"
   },
   {
    "name": "[index.html] HTTP 200",
@@ -371,7 +391,7 @@
   {
    "name": "[index.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[index.html] no 'checkout pending' / 'not on sale' left on page",
@@ -431,12 +451,42 @@
   {
    "name": "[tools/index.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[tools/index.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[tools/index.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[tools/index.html] lead form source_page tag",
+   "ok": true,
+   "detail": "tools/index.html"
+  },
+  {
+   "name": "[tools/index.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[tools/index.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[tools/index.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[tools/index.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[tools/index.html] desktop horizontal overflow <= 0",
@@ -491,12 +541,42 @@
   {
    "name": "[tools/1099-vs-w2.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[tools/1099-vs-w2.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[tools/1099-vs-w2.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[tools/1099-vs-w2.html] lead form source_page tag",
+   "ok": true,
+   "detail": "tools/1099-vs-w2.html"
+  },
+  {
+   "name": "[tools/1099-vs-w2.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[tools/1099-vs-w2.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[tools/1099-vs-w2.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[tools/1099-vs-w2.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[tools/1099-vs-w2.html] desktop horizontal overflow <= 0",
@@ -551,12 +631,42 @@
   {
    "name": "[tools/s-corp-salary.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[tools/s-corp-salary.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[tools/s-corp-salary.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[tools/s-corp-salary.html] lead form source_page tag",
+   "ok": true,
+   "detail": "tools/s-corp-salary.html"
+  },
+  {
+   "name": "[tools/s-corp-salary.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[tools/s-corp-salary.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[tools/s-corp-salary.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[tools/s-corp-salary.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[tools/s-corp-salary.html] desktop horizontal overflow <= 0",
@@ -611,12 +721,42 @@
   {
    "name": "[tools/late-fee-gross-up.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[tools/late-fee-gross-up.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[tools/late-fee-gross-up.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[tools/late-fee-gross-up.html] lead form source_page tag",
+   "ok": true,
+   "detail": "tools/late-fee-gross-up.html"
+  },
+  {
+   "name": "[tools/late-fee-gross-up.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[tools/late-fee-gross-up.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[tools/late-fee-gross-up.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[tools/late-fee-gross-up.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[tools/late-fee-gross-up.html] desktop horizontal overflow <= 0",
@@ -671,7 +811,7 @@
   {
    "name": "[tools/safe-harbor.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[tools/safe-harbor.html] no 'checkout pending' / 'not on sale' left on page",
@@ -679,9 +819,104 @@
    "detail": ""
   },
   {
+   "name": "[tools/safe-harbor.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[tools/safe-harbor.html] lead form source_page tag",
+   "ok": true,
+   "detail": "tools/safe-harbor.html"
+  },
+  {
+   "name": "[tools/safe-harbor.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[tools/safe-harbor.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[tools/safe-harbor.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[tools/safe-harbor.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
+  },
+  {
    "name": "[tools/safe-harbor.html] desktop horizontal overflow <= 0",
    "ok": true,
    "detail": "0"
+  },
+  {
+   "name": "[checklist-free.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[checklist-free.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[checklist-free.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[checklist-free.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[checklist-free.html] title present",
+   "ok": true,
+   "detail": "Free 2027 1099 Quarterly Deadline Checklist \u2014 1-Page Printable | Newwave Pick"
+  },
+  {
+   "name": "[checklist-free.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "208"
+  },
+  {
+   "name": "[checklist-free.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/checklist-free.html"
+  },
+  {
+   "name": "[checklist-free.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[checklist-free.html] JSON-LD parses with @graph",
+   "ok": true,
+   "detail": "['WebPage', 'BreadcrumbList']"
+  },
+  {
+   "name": "[checklist-free.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
+   "ok": true,
+   "detail": "['https://payhip.com/b/z98Dc']"
+  },
+  {
+   "name": "[checklist-free.html] no 'checkout pending' / 'not on sale' left on page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[checklist-free.html] carries the four 2027 dates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[checklist-free.html] has a print button and $19 upsell",
+   "ok": true,
+   "detail": ""
   },
   {
    "name": "[states/alabama-1099-tax-calculator-2027.html] HTTP 200",
@@ -731,12 +966,42 @@
   {
    "name": "[states/alabama-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/alabama-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/alabama-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/alabama-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/alabama-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/alabama-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/alabama-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/alabama-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/alabama-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/alabama-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -791,12 +1056,42 @@
   {
    "name": "[states/alaska-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/alaska-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/alaska-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/alaska-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/alaska-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/alaska-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/alaska-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/alaska-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/alaska-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/alaska-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -851,12 +1146,42 @@
   {
    "name": "[states/arizona-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/arizona-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/arizona-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/arizona-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/arizona-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/arizona-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/arizona-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/arizona-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/arizona-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/arizona-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -911,12 +1236,42 @@
   {
    "name": "[states/arkansas-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/arkansas-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/arkansas-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/arkansas-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/arkansas-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/arkansas-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/arkansas-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/arkansas-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/arkansas-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/arkansas-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -971,12 +1326,42 @@
   {
    "name": "[states/california-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/california-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/california-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/california-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -1031,12 +1416,42 @@
   {
    "name": "[states/colorado-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/colorado-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/colorado-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/colorado-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/colorado-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/colorado-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/colorado-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/colorado-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/colorado-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/colorado-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -1091,12 +1506,42 @@
   {
    "name": "[states/connecticut-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/connecticut-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/connecticut-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/connecticut-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/connecticut-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/connecticut-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/connecticut-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/connecticut-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/connecticut-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/connecticut-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -1151,12 +1596,42 @@
   {
    "name": "[states/delaware-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/delaware-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/delaware-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/delaware-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/delaware-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/delaware-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/delaware-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/delaware-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/delaware-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/delaware-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -1211,12 +1686,42 @@
   {
    "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/district-of-columbia-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -1271,12 +1776,42 @@
   {
    "name": "[states/florida-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/florida-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/florida-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/florida-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/florida-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/florida-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/florida-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/florida-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/florida-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/florida-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -1331,12 +1866,42 @@
   {
    "name": "[states/georgia-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/georgia-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/georgia-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/georgia-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/georgia-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/georgia-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/georgia-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/georgia-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/georgia-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/georgia-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -1391,12 +1956,42 @@
   {
    "name": "[states/hawaii-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/hawaii-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/hawaii-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/hawaii-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/hawaii-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/hawaii-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/hawaii-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/hawaii-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/hawaii-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/hawaii-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -1451,12 +2046,42 @@
   {
    "name": "[states/idaho-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/idaho-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/idaho-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/idaho-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/idaho-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/idaho-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/idaho-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/idaho-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/idaho-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/idaho-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -1511,12 +2136,42 @@
   {
    "name": "[states/illinois-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/illinois-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/illinois-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/illinois-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/illinois-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/illinois-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/illinois-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/illinois-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/illinois-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/illinois-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -1571,12 +2226,42 @@
   {
    "name": "[states/indiana-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/indiana-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/indiana-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/indiana-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/indiana-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/indiana-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/indiana-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/indiana-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/indiana-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/indiana-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -1631,12 +2316,42 @@
   {
    "name": "[states/iowa-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/iowa-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/iowa-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/iowa-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/iowa-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/iowa-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/iowa-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/iowa-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/iowa-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/iowa-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -1691,12 +2406,42 @@
   {
    "name": "[states/kansas-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/kansas-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/kansas-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/kansas-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/kansas-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/kansas-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/kansas-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/kansas-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/kansas-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/kansas-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -1751,12 +2496,42 @@
   {
    "name": "[states/kentucky-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/kentucky-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/kentucky-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/kentucky-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/kentucky-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/kentucky-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/kentucky-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/kentucky-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/kentucky-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/kentucky-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -1811,12 +2586,42 @@
   {
    "name": "[states/louisiana-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/louisiana-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/louisiana-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/louisiana-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/louisiana-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/louisiana-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/louisiana-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/louisiana-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/louisiana-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/louisiana-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -1871,12 +2676,42 @@
   {
    "name": "[states/maine-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/maine-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/maine-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/maine-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/maine-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/maine-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/maine-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/maine-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/maine-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/maine-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -1931,12 +2766,42 @@
   {
    "name": "[states/maryland-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/maryland-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/maryland-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/maryland-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/maryland-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/maryland-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/maryland-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/maryland-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/maryland-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/maryland-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -1991,12 +2856,42 @@
   {
    "name": "[states/massachusetts-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/massachusetts-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/massachusetts-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/massachusetts-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/massachusetts-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/massachusetts-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/massachusetts-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/massachusetts-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/massachusetts-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/massachusetts-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -2051,12 +2946,42 @@
   {
    "name": "[states/michigan-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/michigan-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/michigan-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/michigan-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/michigan-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/michigan-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/michigan-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/michigan-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/michigan-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/michigan-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -2111,12 +3036,42 @@
   {
    "name": "[states/minnesota-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/minnesota-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/minnesota-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/minnesota-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/minnesota-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/minnesota-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/minnesota-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/minnesota-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/minnesota-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/minnesota-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -2171,12 +3126,42 @@
   {
    "name": "[states/mississippi-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/mississippi-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/mississippi-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/mississippi-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/mississippi-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/mississippi-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/mississippi-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/mississippi-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/mississippi-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/mississippi-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -2231,12 +3216,42 @@
   {
    "name": "[states/missouri-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/missouri-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/missouri-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/missouri-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/missouri-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/missouri-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/missouri-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/missouri-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/missouri-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/missouri-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -2291,12 +3306,42 @@
   {
    "name": "[states/montana-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/montana-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/montana-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/montana-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/montana-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/montana-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/montana-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/montana-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/montana-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/montana-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -2351,12 +3396,42 @@
   {
    "name": "[states/nebraska-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/nebraska-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/nebraska-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/nebraska-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/nebraska-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/nebraska-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/nebraska-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/nebraska-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/nebraska-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/nebraska-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -2411,12 +3486,42 @@
   {
    "name": "[states/nevada-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/nevada-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/nevada-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/nevada-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/nevada-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/nevada-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/nevada-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/nevada-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/nevada-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/nevada-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -2471,12 +3576,42 @@
   {
    "name": "[states/new-hampshire-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/new-hampshire-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/new-hampshire-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/new-hampshire-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/new-hampshire-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/new-hampshire-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/new-hampshire-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/new-hampshire-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/new-hampshire-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/new-hampshire-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -2531,12 +3666,42 @@
   {
    "name": "[states/new-jersey-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/new-jersey-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/new-jersey-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/new-jersey-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/new-jersey-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/new-jersey-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/new-jersey-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/new-jersey-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/new-jersey-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/new-jersey-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -2591,12 +3756,42 @@
   {
    "name": "[states/new-mexico-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/new-mexico-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/new-mexico-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/new-mexico-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/new-mexico-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/new-mexico-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/new-mexico-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/new-mexico-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/new-mexico-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/new-mexico-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -2651,12 +3846,42 @@
   {
    "name": "[states/new-york-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/new-york-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/new-york-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/new-york-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/new-york-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/new-york-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/new-york-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/new-york-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/new-york-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/new-york-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -2711,12 +3936,42 @@
   {
    "name": "[states/north-carolina-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/north-carolina-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/north-carolina-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/north-carolina-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/north-carolina-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/north-carolina-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/north-carolina-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/north-carolina-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/north-carolina-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/north-carolina-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -2771,12 +4026,42 @@
   {
    "name": "[states/north-dakota-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/north-dakota-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/north-dakota-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/north-dakota-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/north-dakota-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/north-dakota-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/north-dakota-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/north-dakota-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/north-dakota-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/north-dakota-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -2831,12 +4116,42 @@
   {
    "name": "[states/ohio-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/ohio-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/ohio-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/ohio-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/ohio-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/ohio-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/ohio-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/ohio-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/ohio-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/ohio-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -2891,12 +4206,42 @@
   {
    "name": "[states/oklahoma-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/oklahoma-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/oklahoma-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/oklahoma-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/oklahoma-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/oklahoma-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/oklahoma-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/oklahoma-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/oklahoma-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/oklahoma-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -2951,12 +4296,42 @@
   {
    "name": "[states/oregon-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/oregon-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/oregon-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/oregon-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/oregon-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/oregon-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/oregon-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/oregon-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/oregon-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/oregon-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -3011,12 +4386,42 @@
   {
    "name": "[states/pennsylvania-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/pennsylvania-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/pennsylvania-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/pennsylvania-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/pennsylvania-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/pennsylvania-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/pennsylvania-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/pennsylvania-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/pennsylvania-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/pennsylvania-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -3071,12 +4476,42 @@
   {
    "name": "[states/rhode-island-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/rhode-island-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/rhode-island-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/rhode-island-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/rhode-island-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/rhode-island-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/rhode-island-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/rhode-island-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/rhode-island-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/rhode-island-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -3131,12 +4566,42 @@
   {
    "name": "[states/south-carolina-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/south-carolina-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/south-carolina-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/south-carolina-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/south-carolina-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/south-carolina-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/south-carolina-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/south-carolina-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/south-carolina-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/south-carolina-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -3191,12 +4656,42 @@
   {
    "name": "[states/south-dakota-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/south-dakota-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/south-dakota-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/south-dakota-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/south-dakota-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/south-dakota-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/south-dakota-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/south-dakota-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/south-dakota-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/south-dakota-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -3251,12 +4746,42 @@
   {
    "name": "[states/tennessee-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/tennessee-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/tennessee-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/tennessee-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/tennessee-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/tennessee-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/tennessee-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/tennessee-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/tennessee-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/tennessee-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -3311,12 +4836,42 @@
   {
    "name": "[states/texas-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/texas-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/texas-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/texas-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -3371,12 +4926,42 @@
   {
    "name": "[states/utah-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/utah-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/utah-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/utah-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/utah-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/utah-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/utah-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/utah-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/utah-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/utah-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -3431,12 +5016,42 @@
   {
    "name": "[states/vermont-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/vermont-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/vermont-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/vermont-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/vermont-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/vermont-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/vermont-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/vermont-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/vermont-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/vermont-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -3491,12 +5106,42 @@
   {
    "name": "[states/virginia-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/virginia-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/virginia-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/virginia-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/virginia-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/virginia-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/virginia-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/virginia-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/virginia-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/virginia-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -3551,12 +5196,42 @@
   {
    "name": "[states/washington-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/washington-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/washington-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/washington-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/washington-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/washington-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/washington-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/washington-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/washington-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/washington-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -3611,12 +5286,42 @@
   {
    "name": "[states/west-virginia-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/west-virginia-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/west-virginia-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/west-virginia-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/west-virginia-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/west-virginia-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/west-virginia-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/west-virginia-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/west-virginia-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/west-virginia-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -3671,12 +5376,42 @@
   {
    "name": "[states/wisconsin-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/wisconsin-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/wisconsin-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/wisconsin-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/wisconsin-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/wisconsin-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/wisconsin-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/wisconsin-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/wisconsin-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/wisconsin-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -3731,12 +5466,42 @@
   {
    "name": "[states/wyoming-1099-tax-calculator-2027.html] live $19 Pass checkout link to payhip.com/b/z98Dc",
    "ok": true,
-   "detail": "['https://payhip.com/b/z98Dc']"
+   "detail": "['https://payhip.com/b/z98Dc', 'https://payhip.com/b/z98Dc']"
   },
   {
    "name": "[states/wyoming-1099-tax-calculator-2027.html] no 'checkout pending' / 'not on sale' left on page",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "[states/wyoming-1099-tax-calculator-2027.html] lead form card present once",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/wyoming-1099-tax-calculator-2027.html] lead form source_page tag",
+   "ok": true,
+   "detail": "states/wyoming-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/wyoming-1099-tax-calculator-2027.html] lead form email input + Send Free Checklist button",
+   "ok": true,
+   "detail": "Send Free Checklist"
+  },
+  {
+   "name": "[states/wyoming-1099-tax-calculator-2027.html] lead form honeypot + privacy link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/wyoming-1099-tax-calculator-2027.html] lead form success panel hidden until submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "[states/wyoming-1099-tax-calculator-2027.html] lead success links: free checklist + $19 Pass upsell",
+   "ok": true,
+   "detail": "('../checklist-free.html', 'https://payhip.com/b/z98Dc')"
   },
   {
    "name": "[states/wyoming-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
@@ -4111,7 +5876,7 @@
   {
    "name": "safeHarbor ics carries $2,475.00 per quarter",
    "ok": true,
-   "detail": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Newwave Pick//Freelancer Tax Tool 2027//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:2027 US Estimated Taxes (Freelancer)\r\nBEGIN:VEVENT\r\nUID:2027-q1-estimated-tax@newwavepick.github.io\r\nDTSTAMP:20261231T145654Z\r\nDTSTART;VALUE=DATE:20270415\r\nDTEND;VALUE"
+   "detail": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Newwave Pick//Freelancer Tax Tool 2027//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:2027 US Estimated Taxes (Freelancer)\r\nBEGIN:VEVENT\r\nUID:2027-q1-estimated-tax@newwavepick.github.io\r\nDTSTAMP:20261231T205706Z\r\nDTSTART;VALUE=DATE:20270415\r\nDTEND;VALUE"
   },
   {
    "name": "safeHarbor ics lines <= 75 octets",

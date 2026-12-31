@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Full-site validation for the expanded 2027 Freelance Tax Tool.
 
-Crawls every URL in sitemap.xml (57 pages: home, tools hub, 4 tools, 51 states) through a local
+Crawls every URL in sitemap.xml (58 pages: home, tools hub, 4 tools, 51 states, free checklist) through a local
 HTTP server and a headless Chromium browser and checks:
   * HTTP 200, title, meta description, canonical URL, valid JSON-LD (SoftwareApplication + FAQPage)
   * 0 console errors / page errors / failed responses / external requests on every page
@@ -11,6 +11,10 @@ HTTP server and a headless Chromium browser and checks:
   * every one of the 51 state pages: default + scenario-2 numbers against tests/state_expected.json
   * every page: the 2027 Tax Season Pass card is live with a $19 checkout link to https://payhip.com/b/z98Dc
     (data-pro-checkout="live"); no page says "checkout pending"; tool and state grids link to all pages
+  * every page: one free-checklist email capture card (data-lead-form) with email input, Send button,
+    honeypot, privacy link, and the hidden success panel linking to checklist-free.html + the $19 Pass
+  * static privacy scan: the repo holds only the Supabase publishable key (sb_publishable_...), never a
+    secret/service_role key or DB password pattern
   * mobile 390x844: no horizontal overflow on home, hubs, tools and sample state pages
   * screenshots saved into screenshots/
 
@@ -102,7 +106,7 @@ def main():
         SHOTS.mkdir(exist_ok=True)
 
         urls = read_sitemap()
-        check("sitemap has 57 URLs (home + tools hub + 4 tools + 51 states)", len(urls) == 57, len(urls))
+        check("sitemap has 58 URLs (home + tools hub + 4 tools + 51 states + free checklist)", len(urls) == 58, len(urls))
         check("sitemap: 51 state pages", sum(1 for u in urls if u.startswith("states/")) == 51)
         check("sitemap: 4 tool pages + hub", sum(1 for u in urls if u.startswith("tools/")) == 5)
         for u in urls:
@@ -159,6 +163,35 @@ def main():
         check("static audit: no insecure http links/assets in any page", len(insecure) == 0, insecure[:5])
         check("static audit: no duplicate element ids in any page", len(dup_ids) == 0, dup_ids[:5])
         check("static audit: external links are https only", external_links > 0, f"{external_links} external links")
+
+        # ---------- privacy scan: publishable key only, never a server secret ----------
+        scan_files = []
+        for p in ROOT.rglob("*"):
+            if not p.is_file() or ".git" in p.parts or p.suffix.lower() in (".png", ".jpg", ".jpeg", ".ico", ".zip", ".xlsx", ".pdf", ".ics", ".pyc"):
+                continue
+            if p.name == "validate_site.py":  # this scanner itself names the forbidden pattern
+                continue
+            scan_files.append(p)
+        leaked = []
+        secret_pat = re.compile("sb_" + "secret" + "_[A-Za-z0-9_-]{6,}")
+        for p in scan_files:
+            try:
+                txt = p.read_text(encoding="utf-8", errors="ignore")
+            except OSError:
+                continue
+            if secret_pat.search(txt) or ("service_" + "role" in txt and "sb_" + "secret" in txt):
+                leaked.append(str(p.relative_to(ROOT)))
+        check("privacy scan: 0 server-secret occurrences in repo files", len(leaked) == 0, leaked[:5])
+        leadjs = (ROOT / "assets" / "lead-form.js").read_text(encoding="utf-8")
+        check("privacy scan: lead-form.js carries only the Supabase publishable key",
+              "sb_publishable_" in leadjs and "https://jlppjolcwvpmwcygbvoh.supabase.co" in leadjs and "sb_secret_" not in leadjs)
+        html_leads = [u for u in urls if u != "checklist-free.html"]
+        missing_form = []
+        for u in html_leads:
+            rel = "index.html" if u == "" else u
+            if 'data-lead-form' not in (ROOT / rel).read_text(encoding="utf-8"):
+                missing_form.append(rel)
+        check("all 57 content pages embed the lead form in static HTML", len(missing_form) == 0, missing_form[:5])
 
         env = dict(os.environ)
         sysroot = "/workspace/tmp/sysroot/usr/lib/x86_64-linux-gnu:/workspace/tmp/sysroot/lib/x86_64-linux-gnu"
@@ -240,6 +273,33 @@ def main():
                 check(f"[{rel}] no 'checkout pending' / 'not on sale' left on page",
                       "checkout pending" not in page.locator("body").inner_text().lower()
                       and "not on sale" not in page.locator("body").inner_text().lower())
+
+                # free 2027 1099 checklist email capture card
+                if rel in html_leads:
+                    lead_card = page.locator("[data-lead-form]")
+                    check(f"[{rel}] lead form card present once", lead_card.count() == 1, lead_card.count())
+                    if lead_card.count() == 1:
+                        check(f"[{rel}] lead form source_page tag", lead_card.get_attribute("data-lead-source") == rel, lead_card.get_attribute("data-lead-source"))
+                        check(f"[{rel}] lead form email input + Send Free Checklist button",
+                              lead_card.locator('input[name="email"][type="email"]').count() == 1
+                              and "Send Free Checklist" in lead_card.locator('button[type="submit"]').inner_text(),
+                              lead_card.locator('button[type="submit"]').inner_text())
+                        check(f"[{rel}] lead form honeypot + privacy link",
+                              lead_card.locator('input[name="company_website"]').count() == 1
+                              and lead_card.locator('.lead-consent a[href$="privacy.html"]').count() == 1)
+                        prefix = "" if rel == "index.html" else "../"
+                        check(f"[{rel}] lead form success panel hidden until submit", not lead_card.locator(".lead-success").is_visible())
+                        check(f"[{rel}] lead success links: free checklist + $19 Pass upsell",
+                              lead_card.locator("[data-lead-checklist]").get_attribute("href") == prefix + "checklist-free.html"
+                              and lead_card.locator("[data-lead-upsell]").get_attribute("href") == "https://payhip.com/b/z98Dc"
+                              and lead_card.locator("[data-lead-upsell]").get_attribute("target") == "_blank",
+                              (lead_card.locator("[data-lead-checklist]").get_attribute("href"), lead_card.locator("[data-lead-upsell]").get_attribute("href")))
+                if rel == "checklist-free.html":
+                    check("[checklist-free.html] carries the four 2027 dates",
+                          all(d in page.locator("main").inner_text() for d in ("April 15, 2027", "June 15, 2027", "September 15, 2027", "January 18, 2028")))
+                    check("[checklist-free.html] has a print button and $19 upsell",
+                          page.locator("#printChecklist").count() == 1
+                          and page.locator('#pass a[data-pro-checkout="live"]').count() == 1)
 
                 # on-page dynamic link check: every internal anchor href in DOM must resolve
                 if rel in ("index.html", "tools/index.html") or rel.startswith("tools/") or rel.startswith("states/"):

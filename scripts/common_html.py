@@ -80,6 +80,47 @@ def breadcrumb(items):
 
 PASS_CHECKOUT_URL = "https://payhip.com/b/z98Dc"
 
+# Public Supabase project values only — safe to ship in the browser. The anon/publishable key can
+# INSERT one email into public.tax_tool_leads (row level security) and can never read the table.
+SUPABASE_URL = "https://jlppjolcwvpmwcygbvoh.supabase.co"
+SUPABASE_PUBLISHABLE_KEY = "sb_publishable_B50ozibgHYkZtTrzGnCK_g_9mI6vlVI"
+LEAD_MAGNET = "2027-1099-quick-checklist"
+
+
+def lead_form(prefix, source_page):
+    """Email capture card: free 1-page 2027 1099 quarterly deadline checklist -> $19 Pass upsell.
+
+    The form posts straight to Supabase REST (assets/lead-form.js) with the publishable key;
+    no request is made until the visitor submits.
+    """
+    return f"""<aside class="card lead-card" data-lead-form data-lead-source="{esc(source_page)}" aria-labelledby="leadTitle">
+  <div class="lead-copy">
+    <p class="cta-kicker">Free &middot; 1-page checklist &middot; no card required</p>
+    <h2 class="cta-title" id="leadTitle">Free 2027 1099 Quarterly Deadline Checklist</h2>
+    <p class="lead-lede">The four 2027 estimated tax dates, the receipts to keep, and the Schedule C checkpoints that cost freelancers the most money &mdash; one printable page.</p>
+  </div>
+  <form class="lead-form" novalidate>
+    <label class="lead-label" for="leadEmail">Email address</label>
+    <div class="lead-row">
+      <input class="lead-input" id="leadEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required aria-describedby="leadConsent">
+      <button class="btn btn-primary lead-submit" type="submit">Send Free Checklist</button>
+    </div>
+    <input class="lead-hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="lead-consent" id="leadConsent">By submitting you agree to receive the checklist and occasional 2027 tax-deadline emails from Newwave Pick. No spam, and you can ask us to delete your email at any time. <a href="{prefix}privacy.html">Privacy Policy</a>.</p>
+    <p class="lead-error" role="alert" hidden></p>
+  </form>
+  <div class="lead-success" hidden>
+    <p class="lead-success-title">Done &mdash; your free checklist is ready.</p>
+    <p class="lead-success-note" data-lead-note></p>
+    <div class="cta-actions">
+      <a class="btn btn-primary" data-lead-checklist href="{prefix}checklist-free.html">Open the free 2027 1099 Checklist &rarr;</a>
+      <a class="btn btn-accent" data-pro-checkout="live" data-lead-upsell href="{PASS_CHECKOUT_URL}" target="_blank" rel="noopener">Upgrade to the Full 2027 Tax Season Pass &mdash; $19 <span aria-hidden="true">↗</span></a>
+    </div>
+    <p class="hint">The free page is the quick version. The $19 Pass adds the Excel tax &amp; invoice tracker, the printable Tax Reserve Report, the full 1099-NEC / W-9 / Schedule C year-end checklist and all four 2027 deadlines in your calendar (.ics) &mdash; one-time payment, 30-day refund.</p>
+  </div>
+</aside>
+"""
+
 
 def pass_cta(prefix):
     """Live 2027 Tax Season Pass card: $19 one-time checkout on Payhip (b/z98Dc)."""
@@ -186,14 +227,14 @@ def related_tools(prefix, current):
 """
 
 
-def footer(prefix, note="Built for US freelancers and solo businesses. No sign-up, no tracking — the math runs in your browser."):
+def footer(prefix, note="Built for US freelancers and solo businesses. The calculators run in your browser — no account needed. Email is only collected through the optional free-checklist form."):
     return f"""<footer class="site-footer">
   <div class="wrap footer-inner">
     <div class="brand brand-footer">
       <span class="brand-mark" aria-hidden="true">NW</span>
       <span class="brand-text"><strong>Newwave Pick</strong><em>Free money tools · Seoul</em></span>
     </div>
-    <p class="footer-note">{note}</p>
+    <p class="footer-note">{note} <a href="{prefix}tools/index.html">Free tools</a> · <a href="{prefix}index.html#states">State guides</a> · <a href="{prefix}privacy.html">Privacy</a> · <a href="https://payhip.com/newwavepick" target="_blank" rel="noopener">Templates</a></p>
   </div>
 </footer>
 """

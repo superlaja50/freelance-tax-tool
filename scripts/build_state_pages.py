@@ -17,7 +17,7 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(ROOT / "tests"))
 
 from common_html import (SITE, app_ld, breadcrumb, esc, faq_ld, faq_section, footer, head, header,  # noqa: E402
-                         pass_cta, related_tools, source_section)
+                         lead_form, pass_cta, related_tools, source_section)
 import oracle_v2  # noqa: E402  (Decimal oracle: doubles as an independent check of the static default numbers)
 
 PREFIX = "../"
@@ -354,6 +354,7 @@ def build_state(s):
           <a class="btn btn-outline btn-block" href="{PREFIX}index.html#tool">Download the four 2027 dates (.ics) on the main calculator →</a>
         </section>
 
+{lead_form(PREFIX, "states/" + fname(slug))}
 {pass_cta(PREFIX)}
       </div>
     </div>
@@ -410,7 +411,7 @@ def build_state(s):
         + "</main>\n"
         + footer(PREFIX)
         + f'\n<script>window.NW_STATE = {json.dumps(s, ensure_ascii=False, separators=(",", ":"))};</script>\n'
-        + f'<script src="{PREFIX}assets/calc.js"></script>\n<script src="{PREFIX}assets/state-page.js"></script>\n</body>\n</html>\n'
+        + f'<script src="{PREFIX}assets/calc.js"></script>\n<script src="{PREFIX}assets/state-page.js"></script>\n<script src="{PREFIX}assets/lead-form.js" defer></script>\n</body>\n</html>\n'
     )
     (ROOT / "states" / fname(slug)).write_text(doc, encoding="utf-8")
     return path

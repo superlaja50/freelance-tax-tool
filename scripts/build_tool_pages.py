@@ -8,7 +8,7 @@ Outputs: tools/1099-vs-w2.html, tools/s-corp-salary.html, tools/late-fee-gross-u
 from pathlib import Path
 
 from common_html import (SITE, app_ld, breadcrumb, esc, faq_ld, faq_section, footer, head, header,
-                         pass_cta, related_tools, source_section)
+                         lead_form, pass_cta, related_tools, source_section)
 
 ROOT = Path(__file__).resolve().parent.parent
 PREFIX = "../"
@@ -63,7 +63,7 @@ def page(slug, title, desc, app_name, features, faq_items, body, sources, discla
         + "</main>\n"
         + footer(PREFIX)
         + '\n<noscript><div class="wrap noscript-note">This calculator needs JavaScript to run. All of the math happens in your browser — nothing is sent to a server.</div></noscript>\n'
-        + f'<script src="{PREFIX}assets/calc.js"></script>\n<script src="{PREFIX}assets/tools.js"></script>\n</body>\n</html>\n'
+        + f'<script src="{PREFIX}assets/calc.js"></script>\n<script src="{PREFIX}assets/tools.js"></script>\n<script src="{PREFIX}assets/lead-form.js" defer></script>\n</body>\n</html>\n'
     )
     (ROOT / "tools" / f"{slug}.html").write_text(html_doc, encoding="utf-8")
     return path
@@ -195,6 +195,7 @@ def build_1099_vs_w2():
           <p class="hint">Employee FICA is 6.2% Social Security up to $192,300 plus 1.45% Medicare (and 0.9% additional Medicare above $200,000 single / $250,000 married). The 1099 side pays 15.3% &times; 92.35% of net profit and deducts half of it. Not modeled: QBI, credits, health insurance, retirement match, paid leave, local taxes, other household income.</p>
         </section>
 
+{lead_form(PREFIX, "tools/1099-vs-w2.html")}
 {pass_cta(PREFIX)}
       </div>
     </div>
@@ -329,6 +330,7 @@ def build_s_corp():
           <div id="scorpNotice"></div>
         </section>
 
+{lead_form(PREFIX, "tools/s-corp-salary.html")}
 {pass_cta(PREFIX)}
       </div>
     </div>
@@ -502,6 +504,7 @@ def build_late_fee():
           </section>
         </div>
 
+{lead_form(PREFIX, "tools/late-fee-gross-up.html")}
 {pass_cta(PREFIX)}
       </div>
     </div>
@@ -654,6 +657,7 @@ def build_safe_harbor():
           <div id="shNotice"></div>
         </section>
 
+{lead_form(PREFIX, "tools/safe-harbor.html")}
 {pass_cta(PREFIX)}
       </div>
     </div>
@@ -718,6 +722,7 @@ def build_hub():
     </div>
   </section>
 
+{lead_form(PREFIX, "tools/index.html")}
 {pass_cta(PREFIX)}
 """
     nav = [("Home", PREFIX + "index.html"), ("Free tools", None)]
@@ -733,7 +738,7 @@ def build_hub():
         + body
         + "</main>\n"
         + footer(PREFIX)
-        + f'\n<script src="{PREFIX}assets/calc.js"></script>\n<script src="{PREFIX}assets/tools.js"></script>\n</body>\n</html>\n'
+        + f'\n<script src="{PREFIX}assets/calc.js"></script>\n<script src="{PREFIX}assets/tools.js"></script>\n<script src="{PREFIX}assets/lead-form.js" defer></script>\n</body>\n</html>\n'
     )
     (ROOT / "tools" / "index.html").write_text(doc, encoding="utf-8")
     return path
