@@ -1,100 +1,111 @@
-# 2027 Freelancer Tax Tool — free US tax reserve calculator + invoice fee comparison
+# 2027 Freelancer Tax & Invoice Fee OS — free US 1099 tax calculators
 
-A single-page, zero-dependency, zero-server web tool for US freelancers and solo businesses.
-It answers two January searches in one place and routes the reader to the Newwave Pick Payhip templates right under the result.
+Live: **https://superlaja50.github.io/freelance-tax-tool/** (GitHub Pages, repo `superlaja50/freelance-tax-tool`, branch `main` → `/`).
 
-- **Tab 1 — 2027 Tax Reserve Calculator:** 2027 IRS brackets and standard deduction, self-employment tax with the 2027 Social Security wage base ($192,300), additional Medicare, flat state estimate, monthly / per-paycheck set-aside, take-home, a line-by-line breakdown, a stacked-bar + donut chart, and a one-click **.ics download of the four 2027 estimated tax deadlines** (Apr 15 2027 · Jun 15 2027 · Sep 15 2027 · Jan 18 2028).
-- **Tab 2 — Invoice Fee Calculator:** PayPal vs Stripe (card) vs Stripe ACH vs Wise (card link) vs Wise (bank transfer), domestic or international, fee absorbed by you or **grossed up** to the client.
-- **Payhip CTAs:** context-aware headline that quotes the current income figure, then the three live products:
-  - 2027 Freelancer Tax & Invoice Tracker — $14.90 → https://payhip.com/b/f4bN5
-  - Complete Money OS Bundle — $19.90 (Save $4.90) → https://payhip.com/b/A7sYV
-  - Free Starter Budget Sheet ($0+) → https://payhip.com/b/UGOPL
+A zero-dependency, zero-server static site for US freelancers and solo businesses. Every calculation runs in the browser: no account, no cookies, no analytics, no external requests or webfonts.
 
-Everything runs in the browser. No cookies, no analytics, no external requests, no webfonts — system serif + sans-serif only, so it renders offline and loads in one round trip.
+## What is on the site (57 pages, all in `sitemap.xml`)
+
+| Page | Path | What it does |
+|---|---|---|
+| Home — Tax Reserve + Invoice Fee calculator | `index.html` | 2027 IRS brackets & standard deduction, 15.3% self-employment tax with the $192,300 wage base, flat state estimate, monthly / per-paycheck set-aside, PayPal vs Stripe vs Stripe ACH vs Wise card vs Wise bank fee comparison with gross-up, four 2027 quarterly deadlines with `.ics` download. Below the calculator: **$19 2027 Tax Season Pass** card (honest pending state, see below), the free-tools grid, and all 51 state guide links. |
+| Tools hub | `tools/index.html` | Links to the four new calculators. |
+| 1099 vs W-2 | `tools/1099-vs-w2.html` | Same-gross take-home comparison; W-2 salary that matches a 1099 contract and the 1099 contract that matches a salary. |
+| S-corp salary | `tools/s-corp-salary.html` | Reasonable salary vs sole proprietor: employer + employee FICA on salary only vs 15.3% SE tax on all profit, federal/state income tax, admin costs, net annual saving, reasonable-compensation flags. |
+| Late fee & gross-up | `tools/late-fee-gross-up.html` | Enter the amount you want to net → grossed-up base invoice → late fee (% per month, grace days, simple/compound) → total invoice → what lands after the fee. Processors: PayPal, Stripe card, Stripe ACH (with cap), Wise card, Wise bank, Upwork (0–15%, custom rate), Fiverr (20%). 30/60/90-day late-fee ladder. |
+| Safe harbor + .ics | `tools/safe-harbor.html` | 90% of 2027 tax vs 100%/110% of 2026 tax (110% over $150,000 AGI; $75,000 MFS), required annual payment, four equal installments for the 2027 due dates, `.ics` download with each quarter's amount. Flags prior-year-zero and under-$1,000 cases. |
+| State guides ×51 | `states/{slug}-1099-tax-calculator-2027.html` | Pre-filled 2027 1099 calculator for all 50 states + DC: federal tax + 15.3% SE tax + the state's published income tax brackets/standard deduction/personal exemption, state facts, bracket table, source footnotes, FAQ. |
+
+Each tool page carries JSON-LD `SoftwareApplication` + `FAQPage`; each state page does too. The home page keeps its `WebApplication` + `FAQPage` JSON-LD.
+
+## The $19 Tax Season Pass (checkout pending — honest state)
+
+The landing page (`index.html#pass`) and every tool/state page show the **2027 Tax Season Pass — $19** card with:
+
+- `data-pro-checkout="pending"` on the card and status element,
+- a non-clickable `<span class="pass-status">Checkout pending — not on sale yet</span>` (not a link, not a button — there is no fake checkout),
+- copy that says the $19 Pass is being set up on Payhip and that nothing is charged today,
+- working links only to the products that exist today: the $14.90 Tracker (`https://payhip.com/b/f4bN5`) and the Newwave Pick store.
+
+**To turn it on:** create the "2027 Tax Season Pass — $19" product on Payhip, then replace the pending span/status with the live Payhip link (and remove `data-pro-checkout="pending"`).
+
+## Data files (verifiable planning numbers)
+
+| File | Contents |
+|---|---|
+| `data/irs-2027.json` | 2027 federal figures (standard deduction, brackets, $192,300 SS wage base, SE tax parameters, deadlines, safe-harbor rule) with source URLs. Kept in sync with `assets/calc.js` by tests. |
+| `data/states-2027.json` | 51 jurisdictions (50 states + DC): type (none / flat / graduated / capital-gains-only), single & MFJ brackets, standard deduction, personal exemption, local-tax note, footnote refs, source URL. **Data tax year 2026** (Tax Foundation, published 2026-02-17, as of 2026-01-01) — no state had published a separate 2027 schedule on 2026-12-31, and the file says so in `meta.note`. 49 source footnotes are carried in `meta.footnotes`. |
+| `data/fees-2027.json` | The five processor fee schedules (PayPal, Stripe card, Stripe ACH, Wise card, Wise bank) + Upwork (0–15%, 10% shown) and Fiverr (20%) platform fees, checked 2026-12-31. |
+| `data/raw/taxfoundation-2026-sheet.txt` | Raw dump of the Tax Foundation 2026 spreadsheet sheet used to build the state file (provenance). |
 
 ## Files
 
 ```
-index.html                  the whole page (both tabs, explainer, FAQ, sources, JSON-LD)
-assets/style.css            editorial theme: forest #16423C · paper #F8F5EE · terracotta #C45C3E
-assets/calc.js              pure calculation engine (browser + Node): tax, fees, .ics builder
-assets/app.js               DOM wiring: tabs, inputs, live render, .ics Blob download
-assets/favicon.svg          NW monogram
-assets/og-cover.png         1200x630 social card (generated by build/make_og_cover.py)
-sitemap.xml, robots.txt, .nojekyll
-SOURCES.md                  every official figure used, with URLs and check dates
-tests/oracle.py             independent Decimal oracle (second implementation of the rules)
-tests/oracle_expected.json  oracle output
-tests/build_test_file.py    regenerates tests/calc.test.js from the oracle output
-tests/calc.test.js          Node test suite: 50 checks (18 tax cases, 19 fee cases, brackets, ICS)
-tests/e2e.py                headless Chromium suite: 105 checks, desktop 1280x900 + mobile 390x844
-tests/e2e_report.json       last e2e result (105 passed, 0 failed)
-tests/last_download.ics     the .ics file captured from the real download in e2e
-screenshots/desktop.png     required: 1280x900 tax tab
-screenshots/mobile.png      required: 390x844 tax tab
-screenshots/fees_tab.png    required: 1280x900 fee tab
-screenshots/*_full.png, mobile_fees.png   extra full-page captures
-build/make_og_cover.py      regenerates assets/og-cover.png
+index.html                      home page (calculators, Pass card, tool grid, 51 state links, FAQ, sources)
+tools/index.html                tools hub
+tools/1099-vs-w2.html           generated by scripts/build_tool_pages.py
+tools/s-corp-salary.html
+tools/late-fee-gross-up.html
+tools/safe-harbor.html
+states/*.html                   51 pages generated by scripts/build_state_pages.py
+assets/style.css                editorial theme: forest #16423C · paper #F8F5EE · terracotta #C45C3E
+assets/calc.js                  pure calculation engine (browser + Node): tax, fees, .ics, W-2, 1099-vs-W-2, S-corp, late fee + gross-up, safe harbor, state brackets
+assets/app.js                   DOM wiring for index.html
+assets/tools.js                 DOM wiring for the four tool pages (body[data-tool])
+assets/state-page.js            DOM wiring for the 51 state pages (reads embedded window.NW_STATE)
+assets/favicon.svg, og-cover.png
+scripts/parse_taxfoundation_states.py   raw sheet -> data/states-2027.json
+scripts/build_tool_pages.py             builds tools/*.html + tools/index.html
+scripts/build_state_pages.py            builds states/*.html (51)
+scripts/build_sitemap.py                rebuilds sitemap.xml from the pages on disk (57 URLs)
+scripts/common_html.py                  shared head/header/FAQ/sources/CTA fragments
+scripts/build_all.sh                    runs all builders in order
+sitemap.xml (57 URLs), robots.txt, .nojekyll
+SOURCES.md                      every official figure, URL, check date, and what is derived vs published
+tests/oracle.py                  Decimal oracle part 1 -> oracle_expected.json -> calc.test.js
+tests/oracle_v2.py               Decimal oracle part 2 -> oracle_v2_expected.json + state_expected.json
+tests/calc.test.js               50 checks (existing engine)
+tests/calc_v2.test.js            151 checks (new calculators + state pages + data files)
+tests/e2e.py                     105 checks (index page, desktop + mobile, .ics download, screenshots)
+tests/validate_site.py           757 checks across all 57 pages (crawl, links, JSON-LD, numbers, .ics, mobile)
+tests/e2e_report.json, validate_report.json   last results
+tests/last_download.ics, last_safe_harbor_download.ics   real downloads captured in the headless runs
+screenshots/                    desktop / mobile captures (index, Pass card, tools hub, 4 tools, state pages)
 ```
 
 ## Run the tests
 
 ```bash
-# 1) Engine + oracle cross-check (Node 18+)
-node tests/calc.test.js              # 50 passed, 0 failed
+export PATH=/workspace/.local/node/bin:$PATH   # Node 18+ (this workspace ships Node 24 here)
 
-# 2) Rebuild the expected values from the Decimal oracle (optional)
-python3 tests/oracle.py > tests/oracle_expected.json && python3 tests/build_test_file.py
+node tests/calc.test.js          #  50 passed, 0 failed
+node tests/calc_v2.test.js       # 151 passed, 0 failed
+python3 tests/e2e.py             # 105 passed, 0 failed
+python3 tests/validate_site.py   # 757 passed, 0 failed
 
-# 3) Browser check + screenshots (Playwright Chromium)
-python3 tests/e2e.py                 # 105 passed, 0 failed
+# regenerate oracle expectations (optional)
+python3 tests/oracle_v2.py --write
+# rebuild everything after editing data or templates
+sh scripts/build_all.sh
 ```
-
-The e2e script starts its own local server on a random port, checks inputs, tab switches, the real `.ics` download, CTA hrefs, console errors (must be 0), failed requests (0), external requests (0), mobile horizontal overflow (0) and writes the screenshots.
-
-To preview locally: `python3 -m http.server 8000` then open http://localhost:8000/
-
-## Deploy to GitHub Pages (not done yet — local only)
-
-The page uses the same Pages pattern as `k-money-calc`: repo `freelance-tax-tool` under `superlaja50`, published from the branch root at **https://superlaja50.github.io/freelance-tax-tool/**.
-That URL is already written into `index.html` (canonical, Open Graph, twitter), `sitemap.xml` and `robots.txt`. If the repo gets a different name, replace those four strings first:
-
-```bash
-grep -rl "superlaja50.github.io/freelance-tax-tool" --include="*.html" --include="*.xml" --include="*.txt" . | xargs sed -i 's|superlaja50.github.io/freelance-tax-tool|superlaja50.github.io/NEW-REPO|g'
-```
-
-Then, from this folder:
-
-```bash
-git init -b main
-git add -A
-git commit -m "Add 2027 Freelancer Tax Calculator and invoice fee comparison"
-gh repo create superlaja50/freelance-tax-tool --public --source=. --remote=origin --push
-gh api -X POST repos/superlaja50/freelance-tax-tool/pages \
-  -f "source[branch]=main" -f "source[path]=/"
-```
-
-If `gh` is unavailable, create the public repo in the GitHub web UI, then:
-
-```bash
-git remote add origin https://github.com/superlaja50/freelance-tax-tool.git
-git push -u origin main
-# repo → Settings → Pages → Source: Deploy from a branch → main → / (root) → Save
-```
-
-`.nojekyll` is included, so the files are served as-is. After Pages builds (about 1 minute), confirm
-https://superlaja50.github.io/freelance-tax-tool/ loads and submit `sitemap.xml` in Google Search Console if desired.
 
 ## Editing rates or figures
 
-All numbers live in `assets/calc.js` (`IRS_2027` and `FEE_SCHEDULES`). After changing a rate:
+- 2027 federal numbers live in `assets/calc.js` (`IRS_2027`) and are mirrored in `data/irs-2027.json` (a test fails if they drift).
+- Processor fees live in `FEE_SCHEDULES` / `PLATFORM_FEES` in `assets/calc.js` and are mirrored in `data/fees-2027.json`.
+- State rates: replace `data/raw/taxfoundation-2026-sheet.txt` with the new sheet dump, run `python3 scripts/parse_taxfoundation_states.py`, then `python3 tests/oracle_v2.py --write` and `sh scripts/build_all.sh`, then all four test suites.
+- After any figure change update `SOURCES.md` and the visible source lists.
 
-1. update `SOURCES.md` and the visible source list in `index.html`,
-2. re-run `python3 tests/oracle.py > tests/oracle_expected.json && python3 tests/build_test_file.py`,
-3. re-run both test suites.
+## Deploy
 
-`IRS_2027` also drives the dropdown-free deadline list and the `.ics` builder, so one edit updates everything.
+GitHub Pages serves branch `main` at the repo root (`superlaja50/freelance-tax-tool` → https://superlaja50.github.io/freelance-tax-tool/). `.nojekyll` is present, so every file is served as-is.
+
+```bash
+git add -A && git commit -m "..." && git push origin main
+# wait ~1 min for the Pages build, then check:
+curl -sI https://superlaja50.github.io/freelance-tax-tool/ | head -1
+```
 
 ## Disclaimer
 
-Educational estimate, not tax advice. Check IRS.gov or a CPA. Figures verified December 31, 2026.
+Educational estimate, not tax advice. Check IRS.gov or a CPA. Federal figures verified December 31, 2026. State schedules are the 2026 statutory schedules compiled by the Tax Foundation (published 2026-02-17) used for 2027 planning; fees checked December 31, 2026 and can change.

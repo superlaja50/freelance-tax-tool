@@ -1,0 +1,984 @@
+{
+ "cases": {
+  "w2": [
+   {
+    "name": "w2-80k-single-5pct",
+    "input": {
+     "salary": "80000",
+     "filingStatus": "single",
+     "stateRate": "5"
+    },
+    "expected": {
+     "salary": 80000.0,
+     "stateRate": 5.0,
+     "ssTax": 4960.0,
+     "medicareTax": 1160.0,
+     "addlMedicareTax": 0.0,
+     "fica": 6120.0,
+     "taxableIncome": 63400.0,
+     "federalIncomeTax": 8489.5,
+     "stateTax": 4000.0,
+     "totalTax": 18609.5,
+     "takeHome": 61390.5,
+     "employerFica": 6120.0,
+     "employerCost": 86120.0,
+     "effectiveRate": 0.23261875,
+     "ssWageBaseCapped": false
+    }
+   },
+   {
+    "name": "w2-18k-single-0pct",
+    "input": {
+     "salary": "18000",
+     "filingStatus": "single",
+     "stateRate": "0"
+    },
+    "expected": {
+     "salary": 18000.0,
+     "stateRate": 0.0,
+     "ssTax": 1116.0,
+     "medicareTax": 261.0,
+     "addlMedicareTax": 0.0,
+     "fica": 1377.0,
+     "taxableIncome": 1400.0,
+     "federalIncomeTax": 140.0,
+     "stateTax": 0.0,
+     "totalTax": 1517.0,
+     "takeHome": 16483.0,
+     "employerFica": 1377.0,
+     "employerCost": 19377.0,
+     "effectiveRate": 0.08427777777777777,
+     "ssWageBaseCapped": false
+    }
+   },
+   {
+    "name": "w2-250k-single-0pct-ss-cap-addl",
+    "input": {
+     "salary": "250000",
+     "filingStatus": "single",
+     "stateRate": "0"
+    },
+    "expected": {
+     "salary": 250000.0,
+     "stateRate": 0.0,
+     "ssTax": 11922.6,
+     "medicareTax": 3625.0,
+     "addlMedicareTax": 450.0,
+     "fica": 15997.6,
+     "taxableIncome": 233400.0,
+     "federalIncomeTax": 50381.0,
+     "stateTax": 0.0,
+     "totalTax": 66378.6,
+     "takeHome": 183621.4,
+     "employerFica": 15547.6,
+     "employerCost": 265547.6,
+     "effectiveRate": 0.2655144,
+     "ssWageBaseCapped": true
+    }
+   },
+   {
+    "name": "w2-400k-mfj-5pct-ss-cap",
+    "input": {
+     "salary": "400000",
+     "filingStatus": "mfj",
+     "stateRate": "5"
+    },
+    "expected": {
+     "salary": 400000.0,
+     "stateRate": 5.0,
+     "ssTax": 11922.6,
+     "medicareTax": 5800.0,
+     "addlMedicareTax": 1350.0,
+     "fica": 19072.6,
+     "taxableIncome": 366800.0,
+     "federalIncomeTax": 72750.0,
+     "stateTax": 20000.0,
+     "totalTax": 111822.6,
+     "takeHome": 288177.4,
+     "employerFica": 17722.6,
+     "employerCost": 417722.6,
+     "effectiveRate": 0.2795565,
+     "ssWageBaseCapped": true
+    }
+   },
+   {
+    "name": "w2-zero",
+    "input": {
+     "salary": "0",
+     "filingStatus": "single",
+     "stateRate": "5"
+    },
+    "expected": {
+     "salary": 0.0,
+     "stateRate": 5.0,
+     "ssTax": 0.0,
+     "medicareTax": 0.0,
+     "addlMedicareTax": 0.0,
+     "fica": 0.0,
+     "taxableIncome": 0.0,
+     "federalIncomeTax": 0.0,
+     "stateTax": 0.0,
+     "totalTax": 0.0,
+     "takeHome": 0.0,
+     "employerFica": 0.0,
+     "employerCost": 0.0,
+     "effectiveRate": 0.0,
+     "ssWageBaseCapped": false
+    }
+   }
+  ],
+  "compare": [
+   {
+    "name": "compare-80k-vs-80k-single-5pct",
+    "input": {
+     "contractGross": "80000",
+     "expenses": "0",
+     "salary": "80000",
+     "filingStatus": "single",
+     "stateRate": "5"
+    },
+    "expected": {
+     "takeHome1099": 57450.26,
+     "totalTax1099": 22549.74,
+     "takeHomeW2": 61390.5,
+     "totalTaxW2": 18609.5,
+     "takeHomeDiff": -3940.24,
+     "w2SalaryToMatch1099": 73970.55,
+     "contractGrossToMatchW2": 86520.89
+    }
+   },
+   {
+    "name": "compare-60k-5k-vs-80k-single-5pct",
+    "input": {
+     "contractGross": "60000",
+     "expenses": "5000",
+     "salary": "80000",
+     "filingStatus": "single",
+     "stateRate": "5"
+    },
+    "expected": {
+     "takeHome1099": 40593.03,
+     "totalTax1099": 14406.97,
+     "takeHomeW2": 61390.5,
+     "totalTaxW2": 18609.5,
+     "takeHomeDiff": -20797.47,
+     "w2SalaryToMatch1099": 50889.22,
+     "contractGrossToMatchW2": 91520.89
+    }
+   },
+   {
+    "name": "compare-120k-10k-vs-100k-mfj-0pct",
+    "input": {
+     "contractGross": "120000",
+     "expenses": "10000",
+     "salary": "100000",
+     "filingStatus": "mfj",
+     "stateRate": "0"
+    },
+    "expected": {
+     "takeHome1099": 86686.04,
+     "totalTax1099": 23313.96,
+     "takeHomeW2": 84846.0,
+     "totalTaxW2": 15154.0,
+     "takeHomeDiff": 1840.04,
+     "w2SalaryToMatch1099": 102290.03,
+     "contractGrossToMatchW2": 117537.35
+    }
+   },
+   {
+    "name": "compare-150k-vs-110k-single-9pct",
+    "input": {
+     "contractGross": "150000",
+     "expenses": "0",
+     "salary": "110000",
+     "filingStatus": "single",
+     "stateRate": "9"
+    },
+    "expected": {
+     "takeHome1099": 93473.99,
+     "totalTax1099": 56526.01,
+     "takeHomeW2": 76595.5,
+     "totalTaxW2": 33404.5,
+     "takeHomeDiff": 16878.49,
+     "w2SalaryToMatch1099": 137909.0,
+     "contractGrossToMatchW2": 119601.88
+    }
+   }
+  ],
+  "scorp": [
+   {
+    "name": "scorp-150k-salary80k-single-5pct",
+    "input": {
+     "profit": "150000",
+     "salary": "80000",
+     "stateRate": "5",
+     "adminCosts": "1500",
+     "filingStatus": "single"
+    },
+    "expected": {
+     "salary": 80000.0,
+     "salaryClamped": false,
+     "employerTax": 6120.0,
+     "employeeTax": 6120.0,
+     "payrollTax": 12240.0,
+     "distribution": 63880.0,
+     "ordinaryIncome": 143880.0,
+     "taxableIncome": 127280.0,
+     "federalIncomeTax": 22906.2,
+     "stateTax": 7194.0,
+     "scorpTotalTax": 42340.2,
+     "scorpTakeHome": 106159.8,
+     "soleSeTax": 21194.33,
+     "soleFederalIncomeTax": 21831.68,
+     "soleStateTax": 7500.0,
+     "soleTotalTax": 50526.01,
+     "soleTakeHome": 99473.99,
+     "taxSavings": 8185.81,
+     "netSavings": 6685.81,
+     "salaryRatio": 0.5333333333333333,
+     "risk": "ok"
+    }
+   },
+   {
+    "name": "scorp-150k-salary40k-single-5pct-lowcomp",
+    "input": {
+     "profit": "150000",
+     "salary": "40000",
+     "stateRate": "5",
+     "adminCosts": "1500",
+     "filingStatus": "single"
+    },
+    "expected": {
+     "salary": 40000.0,
+     "salaryClamped": false,
+     "employerTax": 3060.0,
+     "employeeTax": 3060.0,
+     "payrollTax": 6120.0,
+     "distribution": 106940.0,
+     "ordinaryIncome": 146940.0,
+     "taxableIncome": 130340.0,
+     "federalIncomeTax": 23640.6,
+     "stateTax": 7347.0,
+     "scorpTotalTax": 37107.6,
+     "scorpTakeHome": 111392.4,
+     "soleSeTax": 21194.33,
+     "soleFederalIncomeTax": 21831.68,
+     "soleStateTax": 7500.0,
+     "soleTotalTax": 50526.01,
+     "soleTakeHome": 99473.99,
+     "taxSavings": 13418.41,
+     "netSavings": 11918.41,
+     "salaryRatio": 0.26666666666666666,
+     "risk": "low-salary"
+    }
+   },
+   {
+    "name": "scorp-90k-salary90k-0pct-allwages",
+    "input": {
+     "profit": "90000",
+     "salary": "90000",
+     "stateRate": "0",
+     "adminCosts": "0",
+     "filingStatus": "single"
+    },
+    "expected": {
+     "salary": 83604.27,
+     "salaryClamped": true,
+     "employerTax": 6395.72,
+     "employeeTax": 6395.72,
+     "payrollTax": 12791.44,
+     "distribution": 0.01,
+     "ordinaryIncome": 83604.28,
+     "taxableIncome": 67004.28,
+     "federalIncomeTax": 9282.44,
+     "stateTax": 0.0,
+     "scorpTotalTax": 22073.88,
+     "scorpTakeHome": 67926.12,
+     "soleSeTax": 12716.6,
+     "soleFederalIncomeTax": 9290.67,
+     "soleStateTax": 0.0,
+     "soleTotalTax": 22007.27,
+     "soleTakeHome": 67992.73,
+     "taxSavings": -66.61,
+     "netSavings": -66.61,
+     "salaryRatio": 0.9289363333333334,
+     "risk": "ok"
+    }
+   },
+   {
+    "name": "scorp-300k-salary120k-mfj-5pct",
+    "input": {
+     "profit": "300000",
+     "salary": "120000",
+     "stateRate": "5",
+     "adminCosts": "2000",
+     "filingStatus": "mfj"
+    },
+    "expected": {
+     "salary": 120000.0,
+     "salaryClamped": false,
+     "employerTax": 9180.0,
+     "employeeTax": 9180.0,
+     "payrollTax": 18360.0,
+     "distribution": 170820.0,
+     "ordinaryIncome": 290820.0,
+     "taxableIncome": 257620.0,
+     "federalIncomeTax": 46546.8,
+     "stateTax": 14541.0,
+     "scorpTotalTax": 79447.8,
+     "scorpTakeHome": 218552.2,
+     "soleSeTax": 32123.1,
+     "soleFederalIncomeTax": 44924.44,
+     "soleStateTax": 15000.0,
+     "soleTotalTax": 92047.54,
+     "soleTakeHome": 207952.46,
+     "taxSavings": 12599.74,
+     "netSavings": 10599.74,
+     "salaryRatio": 0.4,
+     "risk": "check-comp"
+    }
+   },
+   {
+    "name": "scorp-60k-salary20k-0pct",
+    "input": {
+     "profit": "60000",
+     "salary": "20000",
+     "stateRate": "0",
+     "adminCosts": "1500",
+     "filingStatus": "single"
+    },
+    "expected": {
+     "salary": 20000.0,
+     "salaryClamped": false,
+     "employerTax": 1530.0,
+     "employeeTax": 1530.0,
+     "payrollTax": 3060.0,
+     "distribution": 38470.0,
+     "ordinaryIncome": 58470.0,
+     "taxableIncome": 41870.0,
+     "federalIncomeTax": 4768.4,
+     "stateTax": 0.0,
+     "scorpTotalTax": 7828.4,
+     "scorpTakeHome": 50671.6,
+     "soleSeTax": 8477.73,
+     "soleFederalIncomeTax": 4443.34,
+     "soleStateTax": 0.0,
+     "soleTotalTax": 12921.07,
+     "soleTakeHome": 47078.93,
+     "taxSavings": 5092.67,
+     "netSavings": 3592.67,
+     "salaryRatio": 0.3333333333333333,
+     "risk": "low-salary"
+    }
+   },
+   {
+    "name": "scorp-150k-salary200k-clamped",
+    "input": {
+     "profit": "150000",
+     "salary": "200000",
+     "stateRate": "5",
+     "adminCosts": "1500",
+     "filingStatus": "single"
+    },
+    "expected": {
+     "salary": 139340.45,
+     "salaryClamped": true,
+     "employerTax": 10659.55,
+     "employeeTax": 10659.55,
+     "payrollTax": 21319.1,
+     "distribution": 0.0,
+     "ordinaryIncome": 139340.45,
+     "taxableIncome": 122740.45,
+     "federalIncomeTax": 21816.71,
+     "stateTax": 6967.02,
+     "scorpTotalTax": 50102.83,
+     "scorpTakeHome": 98397.17,
+     "soleSeTax": 21194.33,
+     "soleFederalIncomeTax": 21831.68,
+     "soleStateTax": 7500.0,
+     "soleTotalTax": 50526.01,
+     "soleTakeHome": 99473.99,
+     "taxSavings": 423.18,
+     "netSavings": -1076.82,
+     "salaryRatio": 0.9289363333333334,
+     "risk": "all-wages"
+    }
+   },
+   {
+    "name": "scorp-500k-salary200k-single-0pct-sscap",
+    "input": {
+     "profit": "500000",
+     "salary": "200000",
+     "stateRate": "0",
+     "adminCosts": "2500",
+     "filingStatus": "single"
+    },
+    "expected": {
+     "salary": 200000.0,
+     "salaryClamped": false,
+     "employerTax": 14822.6,
+     "employeeTax": 14822.6,
+     "payrollTax": 29645.2,
+     "distribution": 285177.4,
+     "ordinaryIncome": 485177.4,
+     "taxableIncome": 468577.4,
+     "federalIncomeTax": 131758.59,
+     "stateTax": 0.0,
+     "scorpTotalTax": 161403.79,
+     "scorpTakeHome": 336096.21,
+     "soleSeTax": 39591.7,
+     "soleFederalIncomeTax": 130430.21,
+     "soleStateTax": 0.0,
+     "soleTotalTax": 170021.91,
+     "soleTakeHome": 329978.09,
+     "taxSavings": 8618.12,
+     "netSavings": 6118.12,
+     "salaryRatio": 0.4,
+     "risk": "check-comp"
+    }
+   }
+  ],
+  "late": [
+   {
+    "name": "late-1000-1.5pct-45d-grace5-simple",
+    "input": {
+     "principal": "1000",
+     "ratePctPerMonth": "1.5",
+     "daysLate": 45,
+     "graceDays": 5,
+     "compound": false
+    },
+    "expected": {
+     "fee": 20.0,
+     "total": 1020.0,
+     "billableDays": 40,
+     "months": 1.3333333333333333,
+     "dailyAccrual": 0.5
+    }
+   },
+   {
+    "name": "late-1000-1.5pct-60d-compound",
+    "input": {
+     "principal": "1000",
+     "ratePctPerMonth": "1.5",
+     "daysLate": 60,
+     "graceDays": 0,
+     "compound": true
+    },
+    "expected": {
+     "fee": 30.23,
+     "total": 1030.23,
+     "billableDays": 60,
+     "months": 2.0,
+     "dailyAccrual": 0.5
+    }
+   },
+   {
+    "name": "late-2500-2pct-15d-simple",
+    "input": {
+     "principal": "2500",
+     "ratePctPerMonth": "2",
+     "daysLate": 15,
+     "graceDays": 0,
+     "compound": false
+    },
+    "expected": {
+     "fee": 25.0,
+     "total": 2525.0,
+     "billableDays": 15,
+     "months": 0.5,
+     "dailyAccrual": 1.67
+    }
+   },
+   {
+    "name": "late-zero-days",
+    "input": {
+     "principal": "1000",
+     "ratePctPerMonth": "1.5",
+     "daysLate": 0,
+     "graceDays": 0,
+     "compound": false
+    },
+    "expected": {
+     "fee": 0.0,
+     "total": 1000.0,
+     "billableDays": 0,
+     "months": 0.0,
+     "dailyAccrual": 0.5
+    }
+   },
+   {
+    "name": "late-grace-covers-all",
+    "input": {
+     "principal": "1000",
+     "ratePctPerMonth": "1.5",
+     "daysLate": 10,
+     "graceDays": 15,
+     "compound": false
+    },
+    "expected": {
+     "fee": 0.0,
+     "total": 1000.0,
+     "billableDays": 0,
+     "months": 0.0,
+     "dailyAccrual": 0.5
+    }
+   }
+  ],
+  "lateGrossup": [
+   {
+    "name": "lg-paypal-domestic-1000-30d",
+    "input": {
+     "netTarget": "1000",
+     "scheduleId": "paypal-invoice",
+     "paymentType": "domestic",
+     "ratePctPerMonth": "1.5",
+     "daysLate": 30,
+     "graceDays": 0,
+     "compound": false,
+     "customPercent": null
+    },
+    "expected": {
+     "available": true,
+     "baseInvoice": 1036.67,
+     "lateFee": 15.55,
+     "totalInvoice": 1052.22,
+     "feeOnTotal": 37.21,
+     "received": 1015.01,
+     "lateFeeKept": 15.01
+    }
+   },
+   {
+    "name": "lg-stripe-card-intl-2500-45d",
+    "input": {
+     "netTarget": "2500",
+     "scheduleId": "stripe-card",
+     "paymentType": "international",
+     "ratePctPerMonth": "1.5",
+     "daysLate": 45,
+     "graceDays": 0,
+     "compound": false,
+     "customPercent": null
+    },
+    "expected": {
+     "available": true,
+     "baseInvoice": 2615.38,
+     "lateFee": 58.85,
+     "totalInvoice": 2674.23,
+     "feeOnTotal": 117.97,
+     "received": 2556.26,
+     "lateFeeKept": 56.26
+    }
+   },
+   {
+    "name": "lg-stripe-ach-domestic-2000-30d-cap",
+    "input": {
+     "netTarget": "2000",
+     "scheduleId": "stripe-ach",
+     "paymentType": "domestic",
+     "ratePctPerMonth": "1.5",
+     "daysLate": 30,
+     "graceDays": 0,
+     "compound": false,
+     "customPercent": null
+    },
+    "expected": {
+     "available": true,
+     "baseInvoice": 2005.0,
+     "lateFee": 30.08,
+     "totalInvoice": 2035.08,
+     "feeOnTotal": 5.0,
+     "received": 2030.08,
+     "lateFeeKept": 30.08
+    }
+   },
+   {
+    "name": "lg-wise-bank-intl-1000-30d",
+    "input": {
+     "netTarget": "1000",
+     "scheduleId": "wise-bank",
+     "paymentType": "international",
+     "ratePctPerMonth": "1.5",
+     "daysLate": 30,
+     "graceDays": 0,
+     "compound": false,
+     "customPercent": null
+    },
+    "expected": {
+     "available": true,
+     "baseInvoice": 1006.11,
+     "lateFee": 15.09,
+     "totalInvoice": 1021.2,
+     "feeOnTotal": 6.11,
+     "received": 1015.09,
+     "lateFeeKept": 15.09
+    }
+   },
+   {
+    "name": "lg-upwork-3000-10pct-30d",
+    "input": {
+     "netTarget": "3000",
+     "scheduleId": "upwork",
+     "paymentType": "domestic",
+     "ratePctPerMonth": "1.5",
+     "daysLate": 30,
+     "graceDays": 0,
+     "compound": false,
+     "customPercent": null
+    },
+    "expected": {
+     "available": true,
+     "baseInvoice": 3333.34,
+     "lateFee": 50.0,
+     "totalInvoice": 3383.34,
+     "feeOnTotal": 338.33,
+     "received": 3045.01,
+     "lateFeeKept": 45.01
+    }
+   },
+   {
+    "name": "lg-upwork-3000-custom12-60d-compound",
+    "input": {
+     "netTarget": "3000",
+     "scheduleId": "upwork",
+     "paymentType": "domestic",
+     "ratePctPerMonth": "1.5",
+     "daysLate": 60,
+     "graceDays": 0,
+     "compound": true,
+     "customPercent": "12"
+    },
+    "expected": {
+     "available": true,
+     "baseInvoice": 3409.1,
+     "lateFee": 103.04,
+     "totalInvoice": 3512.14,
+     "feeOnTotal": 421.46,
+     "received": 3090.68,
+     "lateFeeKept": 90.68
+    }
+   },
+   {
+    "name": "lg-fiverr-500-30d",
+    "input": {
+     "netTarget": "500",
+     "scheduleId": "fiverr",
+     "paymentType": "domestic",
+     "ratePctPerMonth": "1.5",
+     "daysLate": 30,
+     "graceDays": 0,
+     "compound": false,
+     "customPercent": null
+    },
+    "expected": {
+     "available": true,
+     "baseInvoice": 625.0,
+     "lateFee": 9.38,
+     "totalInvoice": 634.38,
+     "feeOnTotal": 126.88,
+     "received": 507.5,
+     "lateFeeKept": 7.5
+    }
+   },
+   {
+    "name": "lg-stripe-ach-intl-unavailable",
+    "input": {
+     "netTarget": "1000",
+     "scheduleId": "stripe-ach",
+     "paymentType": "international",
+     "ratePctPerMonth": "1.5",
+     "daysLate": 30,
+     "graceDays": 0,
+     "compound": false,
+     "customPercent": null
+    },
+    "expected": {
+     "available": false
+    }
+   }
+  ],
+  "safeHarbor": [
+   {
+    "name": "sh-prior-9k-agi120k-cy16k",
+    "input": {
+     "priorYearTax": "9000",
+     "priorYearAgi": "120000",
+     "currentYearTax": "16000",
+     "filingStatus": "single"
+    },
+    "expected": {
+     "highIncome": false,
+     "priorPct": 1.0,
+     "priorRequired": 9000.0,
+     "currentRequired": 14400.0,
+     "requiredAnnual": 9000.0,
+     "binding": "prior-year",
+     "perQuarter": 2250.0,
+     "lastQuarter": 2250.0,
+     "currentYearGap": 7000.0,
+     "underDeMinimis": false,
+     "safeHarborShareOfCurrent": 0.5625
+    }
+   },
+   {
+    "name": "sh-prior-9k-agi180k-cy16k-110pct",
+    "input": {
+     "priorYearTax": "9000",
+     "priorYearAgi": "180000",
+     "currentYearTax": "16000",
+     "filingStatus": "single"
+    },
+    "expected": {
+     "highIncome": true,
+     "priorPct": 1.1,
+     "priorRequired": 9900.0,
+     "currentRequired": 14400.0,
+     "requiredAnnual": 9900.0,
+     "binding": "prior-year",
+     "perQuarter": 2475.0,
+     "lastQuarter": 2475.0,
+     "currentYearGap": 6100.0,
+     "underDeMinimis": false,
+     "safeHarborShareOfCurrent": 0.61875
+    }
+   },
+   {
+    "name": "sh-cy-8k-prior-9k-current-binds",
+    "input": {
+     "priorYearTax": "9000",
+     "priorYearAgi": "120000",
+     "currentYearTax": "8000",
+     "filingStatus": "single"
+    },
+    "expected": {
+     "highIncome": false,
+     "priorPct": 1.0,
+     "priorRequired": 9000.0,
+     "currentRequired": 7200.0,
+     "requiredAnnual": 7200.0,
+     "binding": "current-year",
+     "perQuarter": 1800.0,
+     "lastQuarter": 1800.0,
+     "currentYearGap": 800.0,
+     "underDeMinimis": false,
+     "safeHarborShareOfCurrent": 0.9
+    }
+   },
+   {
+    "name": "sh-mfj-prior-12k-agi200k-cy20k",
+    "input": {
+     "priorYearTax": "12000",
+     "priorYearAgi": "200000",
+     "currentYearTax": "20000",
+     "filingStatus": "mfj"
+    },
+    "expected": {
+     "highIncome": true,
+     "priorPct": 1.1,
+     "priorRequired": 13200.0,
+     "currentRequired": 18000.0,
+     "requiredAnnual": 13200.0,
+     "binding": "prior-year",
+     "perQuarter": 3300.0,
+     "lastQuarter": 3300.0,
+     "currentYearGap": 6800.0,
+     "underDeMinimis": false,
+     "safeHarborShareOfCurrent": 0.66
+    }
+   },
+   {
+    "name": "sh-prior-zero",
+    "input": {
+     "priorYearTax": "0",
+     "priorYearAgi": "50000",
+     "currentYearTax": "15000",
+     "filingStatus": "single"
+    },
+    "expected": {
+     "highIncome": false,
+     "priorPct": 1.0,
+     "priorRequired": 0.0,
+     "currentRequired": 13500.0,
+     "requiredAnnual": 0.0,
+     "binding": "prior-zero",
+     "perQuarter": 0.0,
+     "lastQuarter": 0.0,
+     "currentYearGap": 15000.0,
+     "underDeMinimis": false,
+     "safeHarborShareOfCurrent": 0.0
+    }
+   },
+   {
+    "name": "sh-under-1000",
+    "input": {
+     "priorYearTax": "900",
+     "priorYearAgi": "40000",
+     "currentYearTax": "800",
+     "filingStatus": "single"
+    },
+    "expected": {
+     "highIncome": false,
+     "priorPct": 1.0,
+     "priorRequired": 900.0,
+     "currentRequired": 720.0,
+     "requiredAnnual": 720.0,
+     "binding": "current-year",
+     "perQuarter": 180.0,
+     "lastQuarter": 180.0,
+     "currentYearGap": 80.0,
+     "underDeMinimis": true,
+     "safeHarborShareOfCurrent": 0.9
+    }
+   },
+   {
+    "name": "sh-mfs-agi80k-110pct",
+    "input": {
+     "priorYearTax": "5000",
+     "priorYearAgi": "80000",
+     "currentYearTax": "12000",
+     "filingStatus": "mfs"
+    },
+    "expected": {
+     "highIncome": true,
+     "priorPct": 1.1,
+     "priorRequired": 5500.0,
+     "currentRequired": 10800.0,
+     "requiredAnnual": 5500.0,
+     "binding": "prior-year",
+     "perQuarter": 1375.0,
+     "lastQuarter": 1375.0,
+     "currentYearGap": 6500.0,
+     "underDeMinimis": false,
+     "safeHarborShareOfCurrent": 0.4583333333333333
+    }
+   },
+   {
+    "name": "sh-odd-cent-split",
+    "input": {
+     "priorYearTax": "9001.50",
+     "priorYearAgi": "100000",
+     "currentYearTax": "50000",
+     "filingStatus": "single"
+    },
+    "expected": {
+     "highIncome": false,
+     "priorPct": 1.0,
+     "priorRequired": 9001.5,
+     "currentRequired": 45000.0,
+     "requiredAnnual": 9001.5,
+     "binding": "prior-year",
+     "perQuarter": 2250.38,
+     "lastQuarter": 2250.36,
+     "currentYearGap": 40998.5,
+     "underDeMinimis": false,
+     "safeHarborShareOfCurrent": 0.18003
+    }
+   },
+   {
+    "name": "sh-agi-exactly-150k-not-high",
+    "input": {
+     "priorYearTax": "10000",
+     "priorYearAgi": "150000",
+     "currentYearTax": "11000",
+     "filingStatus": "single"
+    },
+    "expected": {
+     "highIncome": false,
+     "priorPct": 1.0,
+     "priorRequired": 10000.0,
+     "currentRequired": 9900.0,
+     "requiredAnnual": 9900.0,
+     "binding": "current-year",
+     "perQuarter": 2475.0,
+     "lastQuarter": 2475.0,
+     "currentYearGap": 1100.0,
+     "underDeMinimis": false,
+     "safeHarborShareOfCurrent": 0.9
+    }
+   }
+  ],
+  "brackets": [
+   {
+    "name": "brackets-CA-60000-single",
+    "abbr": "CA",
+    "income": "60000",
+    "filingStatus": "single",
+    "expected": {
+     "tax": 2184.05
+    }
+   },
+   {
+    "name": "brackets-CA-1500000-single",
+    "abbr": "CA",
+    "income": "1500000",
+    "filingStatus": "single",
+    "expected": {
+     "tax": 170336.61
+    }
+   },
+   {
+    "name": "brackets-AL-10000-single",
+    "abbr": "AL",
+    "income": "10000",
+    "filingStatus": "single",
+    "expected": {
+     "tax": 460.0
+    }
+   },
+   {
+    "name": "brackets-ND-30000-single",
+    "abbr": "ND",
+    "income": "30000",
+    "filingStatus": "single",
+    "expected": {
+     "tax": 0.0
+    }
+   },
+   {
+    "name": "brackets-ND-60000-single",
+    "abbr": "ND",
+    "income": "60000",
+    "filingStatus": "single",
+    "expected": {
+     "tax": 224.74
+    }
+   },
+   {
+    "name": "brackets-SC-10000-single",
+    "abbr": "SC",
+    "income": "10000",
+    "filingStatus": "single",
+    "expected": {
+     "tax": 190.8
+    }
+   },
+   {
+    "name": "brackets-NY-500000-mfj",
+    "abbr": "NY",
+    "income": "500000",
+    "filingStatus": "mfj",
+    "expected": {
+     "tax": 30039.35
+    }
+   },
+   {
+    "name": "brackets-DC-120000-single",
+    "abbr": "DC",
+    "income": "120000",
+    "filingStatus": "single",
+    "expected": {
+     "tax": 8600.0
+    }
+   }
+  ]
+ },
+ "counts": {
+  "w2": 5,
+  "compare": 4,
+  "scorp": 7,
+  "late": 5,
+  "lateGrossup": 8,
+  "safeHarbor": 9,
+  "brackets": 8
+ }
+}

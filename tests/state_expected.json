@@ -1,0 +1,1328 @@
+{
+ "alabama": {
+  "abbr": "AL",
+  "name": "Alabama",
+  "default": {
+   "stateRate": 4.164945454545455,
+   "stateTaxable": 46614.37,
+   "stateTaxEstimate": 2290.72,
+   "stateTax": 2290.72,
+   "totalTax": 13947.69,
+   "effectiveRate": 0.2324615,
+   "monthlySetAside": 1162.31,
+   "quarterlyPayment": 3486.92,
+   "takeHome": 41052.31
+  },
+  "scenario2": {
+   "stateRate": 4.405854545454545,
+   "stateTaxable": 97728.74,
+   "stateTaxEstimate": 4846.44,
+   "stateTax": 4846.44,
+   "totalTax": 33768.77,
+   "effectiveRate": 0.28140641666666666,
+   "monthlySetAside": 2814.06,
+   "quarterlyPayment": 8442.19,
+   "takeHome": 76231.23
+  }
+ },
+ "alaska": {
+  "abbr": "AK",
+  "name": "Alaska",
+  "default": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 11656.97,
+   "effectiveRate": 0.19428283333333332,
+   "monthlySetAside": 971.41,
+   "quarterlyPayment": 2914.24,
+   "takeHome": 43343.03
+  },
+  "scenario2": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 28922.33,
+   "effectiveRate": 0.24101941666666668,
+   "monthlySetAside": 2410.19,
+   "quarterlyPayment": 7230.58,
+   "takeHome": 81077.67
+  }
+ },
+ "arizona": {
+  "abbr": "AZ",
+  "name": "Arizona",
+  "default": {
+   "stateRate": 1.9438363636363636,
+   "stateTaxable": 42764.37,
+   "stateTaxEstimate": 1069.11,
+   "stateTax": 1069.11,
+   "totalTax": 12726.08,
+   "effectiveRate": 0.21210133333333334,
+   "monthlySetAside": 1060.51,
+   "quarterlyPayment": 3181.52,
+   "takeHome": 42273.92
+  },
+  "scenario2": {
+   "stateRate": 2.133609090909091,
+   "stateTaxable": 93878.74,
+   "stateTaxEstimate": 2346.97,
+   "stateTax": 2346.97,
+   "totalTax": 31269.3,
+   "effectiveRate": 0.2605775,
+   "monthlySetAside": 2605.78,
+   "quarterlyPayment": 7817.33,
+   "takeHome": 78730.7
+  }
+ },
+ "arkansas": {
+  "abbr": "AR",
+  "name": "Arkansas",
+  "default": {
+   "stateRate": 3.2904181818181817,
+   "stateTaxable": 48644.37,
+   "stateTaxEstimate": 1809.73,
+   "stateTax": 1809.73,
+   "totalTax": 13466.7,
+   "effectiveRate": 0.224445,
+   "monthlySetAside": 1122.23,
+   "quarterlyPayment": 3366.68,
+   "takeHome": 41533.3
+  },
+  "scenario2": {
+   "stateRate": 3.4574454545454545,
+   "stateTaxable": 99758.74,
+   "stateTaxEstimate": 3803.19,
+   "stateTax": 3803.19,
+   "totalTax": 32725.52,
+   "effectiveRate": 0.27271266666666666,
+   "monthlySetAside": 2727.13,
+   "quarterlyPayment": 8181.38,
+   "takeHome": 77274.48
+  }
+ },
+ "california": {
+  "abbr": "CA",
+  "name": "California",
+  "default": {
+   "stateRate": 2.307909090909091,
+   "stateTaxable": 45574.37,
+   "stateTaxEstimate": 1269.35,
+   "stateTax": 1269.35,
+   "totalTax": 12926.32,
+   "effectiveRate": 0.21543866666666667,
+   "monthlySetAside": 1077.19,
+   "quarterlyPayment": 3231.58,
+   "takeHome": 42073.68
+  },
+  "scenario2": {
+   "stateRate": 4.936990909090909,
+   "stateTaxable": 96688.74,
+   "stateTaxEstimate": 5430.69,
+   "stateTax": 5430.69,
+   "totalTax": 34353.02,
+   "effectiveRate": 0.2862751666666667,
+   "monthlySetAside": 2862.75,
+   "quarterlyPayment": 8588.26,
+   "takeHome": 75646.98
+  }
+ },
+ "colorado": {
+  "abbr": "CO",
+  "name": "Colorado",
+  "default": {
+   "stateRate": 2.8011454545454546,
+   "stateTaxable": 35014.37,
+   "stateTaxEstimate": 1540.63,
+   "stateTax": 1540.63,
+   "totalTax": 13197.6,
+   "effectiveRate": 0.21996,
+   "monthlySetAside": 1099.8,
+   "quarterlyPayment": 3299.4,
+   "takeHome": 41802.4
+  },
+  "scenario2": {
+   "stateRate": 3.4451454545454547,
+   "stateTaxable": 86128.74,
+   "stateTaxEstimate": 3789.66,
+   "stateTax": 3789.66,
+   "totalTax": 32711.99,
+   "effectiveRate": 0.27259991666666666,
+   "monthlySetAside": 2726.0,
+   "quarterlyPayment": 8178.0,
+   "takeHome": 77288.01
+  }
+ },
+ "connecticut": {
+  "abbr": "CT",
+  "name": "Connecticut",
+  "default": {
+   "stateRate": 2.500272727272727,
+   "stateTaxable": 36114.37,
+   "stateTaxEstimate": 1375.15,
+   "stateTax": 1375.15,
+   "totalTax": 13032.12,
+   "effectiveRate": 0.217202,
+   "monthlySetAside": 1086.01,
+   "quarterlyPayment": 3258.03,
+   "takeHome": 41967.88
+  },
+  "scenario2": {
+   "stateRate": 3.679618181818182,
+   "stateTaxable": 87228.74,
+   "stateTaxEstimate": 4047.58,
+   "stateTax": 4047.58,
+   "totalTax": 32969.91,
+   "effectiveRate": 0.27474925,
+   "monthlySetAside": 2747.49,
+   "quarterlyPayment": 8242.48,
+   "takeHome": 77030.09
+  }
+ },
+ "delaware": {
+  "abbr": "DE",
+  "name": "Delaware",
+  "default": {
+   "stateRate": 4.127218181818182,
+   "stateTaxable": 47864.37,
+   "stateTaxEstimate": 2269.97,
+   "stateTax": 2269.97,
+   "totalTax": 13926.94,
+   "effectiveRate": 0.23211566666666666,
+   "monthlySetAside": 1160.58,
+   "quarterlyPayment": 3481.74,
+   "takeHome": 41073.06
+  },
+  "scenario2": {
+   "stateRate": 5.014636363636364,
+   "stateTaxable": 98978.74,
+   "stateTaxEstimate": 5516.1,
+   "stateTax": 5516.1,
+   "totalTax": 34438.43,
+   "effectiveRate": 0.28698691666666665,
+   "monthlySetAside": 2869.87,
+   "quarterlyPayment": 8609.61,
+   "takeHome": 75561.57
+  }
+ },
+ "florida": {
+  "abbr": "FL",
+  "name": "Florida",
+  "default": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 11656.97,
+   "effectiveRate": 0.19428283333333332,
+   "monthlySetAside": 971.41,
+   "quarterlyPayment": 2914.24,
+   "takeHome": 43343.03
+  },
+  "scenario2": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 28922.33,
+   "effectiveRate": 0.24101941666666668,
+   "monthlySetAside": 2410.19,
+   "quarterlyPayment": 7230.58,
+   "takeHome": 81077.67
+  }
+ },
+ "georgia": {
+  "abbr": "GA",
+  "name": "Georgia",
+  "default": {
+   "stateRate": 3.690981818181818,
+   "stateTaxable": 39114.37,
+   "stateTaxEstimate": 2030.04,
+   "stateTax": 2030.04,
+   "totalTax": 13687.01,
+   "effectiveRate": 0.22811683333333332,
+   "monthlySetAside": 1140.58,
+   "quarterlyPayment": 3421.75,
+   "takeHome": 41312.99
+  },
+  "scenario2": {
+   "stateRate": 4.257154545454545,
+   "stateTaxable": 90228.74,
+   "stateTaxEstimate": 4682.87,
+   "stateTax": 4682.87,
+   "totalTax": 33605.2,
+   "effectiveRate": 0.2800433333333333,
+   "monthlySetAside": 2800.43,
+   "quarterlyPayment": 8401.3,
+   "takeHome": 76394.8
+  }
+ },
+ "hawaii": {
+  "abbr": "HI",
+  "name": "Hawaii",
+  "default": {
+   "stateRate": 4.298672727272727,
+   "stateTaxable": 45570.37,
+   "stateTaxEstimate": 2364.27,
+   "stateTax": 2364.27,
+   "totalTax": 14021.24,
+   "effectiveRate": 0.23368733333333333,
+   "monthlySetAside": 1168.44,
+   "quarterlyPayment": 3505.31,
+   "takeHome": 40978.76
+  },
+  "scenario2": {
+   "stateRate": 5.672036363636364,
+   "stateTaxable": 96684.74,
+   "stateTaxEstimate": 6239.24,
+   "stateTax": 6239.24,
+   "totalTax": 35161.57,
+   "effectiveRate": 0.2930130833333333,
+   "monthlySetAside": 2930.13,
+   "quarterlyPayment": 8790.39,
+   "takeHome": 74838.43
+  }
+ },
+ "idaho": {
+  "abbr": "ID",
+  "name": "Idaho",
+  "default": {
+   "stateRate": 2.9105090909090907,
+   "stateTaxable": 35014.37,
+   "stateTaxEstimate": 1600.78,
+   "stateTax": 1600.78,
+   "totalTax": 13257.75,
+   "effectiveRate": 0.2209625,
+   "monthlySetAside": 1104.81,
+   "quarterlyPayment": 3314.44,
+   "takeHome": 41742.25
+  },
+  "scenario2": {
+   "stateRate": 3.9180363636363635,
+   "stateTaxable": 86128.74,
+   "stateTaxEstimate": 4309.84,
+   "stateTax": 4309.84,
+   "totalTax": 33232.17,
+   "effectiveRate": 0.27693475,
+   "monthlySetAside": 2769.35,
+   "quarterlyPayment": 8308.04,
+   "takeHome": 76767.83
+  }
+ },
+ "illinois": {
+  "abbr": "IL",
+  "name": "Illinois",
+  "default": {
+   "stateRate": 4.337036363636364,
+   "stateTaxable": 48189.37,
+   "stateTaxEstimate": 2385.37,
+   "stateTax": 2385.37,
+   "totalTax": 14042.34,
+   "effectiveRate": 0.234039,
+   "monthlySetAside": 1170.2,
+   "quarterlyPayment": 3510.59,
+   "takeHome": 40957.66
+  },
+  "scenario2": {
+   "stateRate": 4.468672727272727,
+   "stateTaxable": 99303.74,
+   "stateTaxEstimate": 4915.54,
+   "stateTax": 4915.54,
+   "totalTax": 33837.87,
+   "effectiveRate": 0.28198225,
+   "monthlySetAside": 2819.82,
+   "quarterlyPayment": 8459.47,
+   "takeHome": 76162.13
+  }
+ },
+ "indiana": {
+  "abbr": "IN",
+  "name": "Indiana",
+  "default": {
+   "stateRate": 2.6879454545454546,
+   "stateTaxable": 50114.37,
+   "stateTaxEstimate": 1478.37,
+   "stateTax": 1478.37,
+   "totalTax": 13135.34,
+   "effectiveRate": 0.21892233333333333,
+   "monthlySetAside": 1094.61,
+   "quarterlyPayment": 3283.84,
+   "takeHome": 41864.66
+  },
+  "scenario2": {
+   "stateRate": 2.7147727272727273,
+   "stateTaxable": 101228.74,
+   "stateTaxEstimate": 2986.25,
+   "stateTax": 2986.25,
+   "totalTax": 31908.58,
+   "effectiveRate": 0.2659048333333333,
+   "monthlySetAside": 2659.05,
+   "quarterlyPayment": 7977.15,
+   "takeHome": 78091.42
+  }
+ },
+ "iowa": {
+  "abbr": "IA",
+  "name": "Iowa",
+  "default": {
+   "stateRate": 2.4191818181818183,
+   "stateTaxable": 35014.37,
+   "stateTaxEstimate": 1330.55,
+   "stateTax": 1330.55,
+   "totalTax": 12987.52,
+   "effectiveRate": 0.21645866666666666,
+   "monthlySetAside": 1082.29,
+   "quarterlyPayment": 3246.88,
+   "takeHome": 42012.48
+  },
+  "scenario2": {
+   "stateRate": 2.9753545454545454,
+   "stateTaxable": 86128.74,
+   "stateTaxEstimate": 3272.89,
+   "stateTax": 3272.89,
+   "totalTax": 32195.22,
+   "effectiveRate": 0.2682935,
+   "monthlySetAside": 2682.94,
+   "quarterlyPayment": 8048.81,
+   "takeHome": 77804.78
+  }
+ },
+ "kansas": {
+  "abbr": "KS",
+  "name": "Kansas",
+  "default": {
+   "stateRate": 3.7318,
+   "stateTaxable": 38349.37,
+   "stateTaxEstimate": 2052.49,
+   "stateTax": 2052.49,
+   "totalTax": 13709.46,
+   "effectiveRate": 0.228491,
+   "monthlySetAside": 1142.46,
+   "quarterlyPayment": 3427.37,
+   "takeHome": 41290.54
+  },
+  "scenario2": {
+   "stateRate": 4.4588,
+   "stateTaxable": 89463.74,
+   "stateTaxEstimate": 4904.68,
+   "stateTax": 4904.68,
+   "totalTax": 33827.01,
+   "effectiveRate": 0.28189175,
+   "monthlySetAside": 2818.92,
+   "quarterlyPayment": 8456.75,
+   "takeHome": 76172.99
+  }
+ },
+ "kentucky": {
+  "abbr": "KY",
+  "name": "Kentucky",
+  "default": {
+   "stateRate": 3.038909090909091,
+   "stateTaxable": 47754.37,
+   "stateTaxEstimate": 1671.4,
+   "stateTax": 1671.4,
+   "totalTax": 13328.37,
+   "effectiveRate": 0.2221395,
+   "monthlySetAside": 1110.7,
+   "quarterlyPayment": 3332.09,
+   "takeHome": 41671.63
+  },
+  "scenario2": {
+   "stateRate": 3.145827272727273,
+   "stateTaxable": 98868.74,
+   "stateTaxEstimate": 3460.41,
+   "stateTax": 3460.41,
+   "totalTax": 32382.74,
+   "effectiveRate": 0.2698561666666667,
+   "monthlySetAside": 2698.56,
+   "quarterlyPayment": 8095.69,
+   "takeHome": 77617.26
+  }
+ },
+ "louisiana": {
+  "abbr": "LA",
+  "name": "Louisiana",
+  "default": {
+   "stateRate": 2.085781818181818,
+   "stateTaxable": 38239.37,
+   "stateTaxEstimate": 1147.18,
+   "stateTax": 1147.18,
+   "totalTax": 12804.15,
+   "effectiveRate": 0.2134025,
+   "monthlySetAside": 1067.01,
+   "quarterlyPayment": 3201.04,
+   "takeHome": 42195.85
+  },
+  "scenario2": {
+   "stateRate": 2.4369181818181818,
+   "stateTaxable": 89353.74,
+   "stateTaxEstimate": 2680.61,
+   "stateTax": 2680.61,
+   "totalTax": 31602.94,
+   "effectiveRate": 0.26335783333333335,
+   "monthlySetAside": 2633.58,
+   "quarterlyPayment": 7900.74,
+   "takeHome": 78397.06
+  }
+ },
+ "maine": {
+  "abbr": "ME",
+  "name": "Maine",
+  "default": {
+   "stateRate": 4.124636363636363,
+   "stateTaxable": 37464.37,
+   "stateTaxEstimate": 2268.55,
+   "stateTax": 2268.55,
+   "totalTax": 13925.52,
+   "effectiveRate": 0.232092,
+   "monthlySetAside": 1160.46,
+   "quarterlyPayment": 3481.38,
+   "takeHome": 41074.48
+  },
+  "scenario2": {
+   "stateRate": 5.285172727272728,
+   "stateTaxable": 88578.74,
+   "stateTaxEstimate": 5813.69,
+   "stateTax": 5813.69,
+   "totalTax": 34736.02,
+   "effectiveRate": 0.28946683333333334,
+   "monthlySetAside": 2894.67,
+   "quarterlyPayment": 8684.01,
+   "takeHome": 75263.98
+  }
+ },
+ "maryland": {
+  "abbr": "MD",
+  "name": "Maryland",
+  "default": {
+   "stateRate": 3.753290909090909,
+   "stateTaxable": 44564.37,
+   "stateTaxEstimate": 2064.31,
+   "stateTax": 2064.31,
+   "totalTax": 13721.28,
+   "effectiveRate": 0.228688,
+   "monthlySetAside": 1143.44,
+   "quarterlyPayment": 3430.32,
+   "takeHome": 41278.72
+  },
+  "scenario2": {
+   "stateRate": 4.083854545454545,
+   "stateTaxable": 95678.74,
+   "stateTaxEstimate": 4492.24,
+   "stateTax": 4492.24,
+   "totalTax": 33414.57,
+   "effectiveRate": 0.27845475,
+   "monthlySetAside": 2784.55,
+   "quarterlyPayment": 8353.64,
+   "takeHome": 76585.43
+  }
+ },
+ "massachusetts": {
+  "abbr": "MA",
+  "name": "Massachusetts",
+  "default": {
+   "stateRate": 4.246763636363636,
+   "stateTaxable": 46714.37,
+   "stateTaxEstimate": 2335.72,
+   "stateTax": 2335.72,
+   "totalTax": 13992.69,
+   "effectiveRate": 0.2332115,
+   "monthlySetAside": 1166.06,
+   "quarterlyPayment": 3498.17,
+   "takeHome": 41007.31
+  },
+  "scenario2": {
+   "stateRate": 4.446763636363636,
+   "stateTaxable": 97828.74,
+   "stateTaxEstimate": 4891.44,
+   "stateTax": 4891.44,
+   "totalTax": 33813.77,
+   "effectiveRate": 0.2817814166666667,
+   "monthlySetAside": 2817.81,
+   "quarterlyPayment": 8453.44,
+   "takeHome": 76186.23
+  }
+ },
+ "michigan": {
+  "abbr": "MI",
+  "name": "Michigan",
+  "default": {
+   "stateRate": 3.4938363636363636,
+   "stateTaxable": 45214.37,
+   "stateTaxEstimate": 1921.61,
+   "stateTax": 1921.61,
+   "totalTax": 13578.58,
+   "effectiveRate": 0.22630966666666666,
+   "monthlySetAside": 1131.55,
+   "quarterlyPayment": 3394.65,
+   "takeHome": 41421.42
+  },
+  "scenario2": {
+   "stateRate": 3.721790909090909,
+   "stateTaxable": 96328.74,
+   "stateTaxEstimate": 4093.97,
+   "stateTax": 4093.97,
+   "totalTax": 33016.3,
+   "effectiveRate": 0.27513583333333336,
+   "monthlySetAside": 2751.36,
+   "quarterlyPayment": 8254.08,
+   "takeHome": 76983.7
+  }
+ },
+ "minnesota": {
+  "abbr": "MN",
+  "name": "Minnesota",
+  "default": {
+   "stateRate": 3.549781818181818,
+   "stateTaxable": 35814.37,
+   "stateTaxEstimate": 1952.38,
+   "stateTax": 1952.38,
+   "totalTax": 13609.35,
+   "effectiveRate": 0.2268225,
+   "monthlySetAside": 1134.11,
+   "quarterlyPayment": 3402.34,
+   "takeHome": 41390.65
+  },
+  "scenario2": {
+   "stateRate": 4.934690909090909,
+   "stateTaxable": 86928.74,
+   "stateTaxEstimate": 5428.16,
+   "stateTax": 5428.16,
+   "totalTax": 34350.49,
+   "effectiveRate": 0.28625408333333335,
+   "monthlySetAside": 2862.54,
+   "quarterlyPayment": 8587.62,
+   "takeHome": 75649.51
+  }
+ },
+ "mississippi": {
+  "abbr": "MS",
+  "name": "Mississippi",
+  "default": {
+   "stateRate": 2.386490909090909,
+   "stateTaxable": 42814.37,
+   "stateTaxEstimate": 1312.57,
+   "stateTax": 1312.57,
+   "totalTax": 12969.54,
+   "effectiveRate": 0.216159,
+   "monthlySetAside": 1080.8,
+   "quarterlyPayment": 3242.39,
+   "takeHome": 42030.46
+  },
+  "scenario2": {
+   "stateRate": 3.0519545454545454,
+   "stateTaxable": 93928.74,
+   "stateTaxEstimate": 3357.15,
+   "stateTax": 3357.15,
+   "totalTax": 32279.48,
+   "effectiveRate": 0.2689956666666667,
+   "monthlySetAside": 2689.96,
+   "quarterlyPayment": 8069.87,
+   "takeHome": 77720.52
+  }
+ },
+ "missouri": {
+  "abbr": "MO",
+  "name": "Missouri",
+  "default": {
+   "stateRate": 2.663709090909091,
+   "stateTaxable": 35014.37,
+   "stateTaxEstimate": 1465.04,
+   "stateTax": 1465.04,
+   "totalTax": 13122.01,
+   "effectiveRate": 0.21870016666666667,
+   "monthlySetAside": 1093.5,
+   "quarterlyPayment": 3280.5,
+   "takeHome": 41877.99
+  },
+  "scenario2": {
+   "stateRate": 3.5158363636363634,
+   "stateTaxable": 86128.74,
+   "stateTaxEstimate": 3867.42,
+   "stateTax": 3867.42,
+   "totalTax": 32789.75,
+   "effectiveRate": 0.27324791666666665,
+   "monthlySetAside": 2732.48,
+   "quarterlyPayment": 8197.44,
+   "takeHome": 77210.25
+  }
+ },
+ "montana": {
+  "abbr": "MT",
+  "name": "Montana",
+  "default": {
+   "stateRate": 2.9921454545454544,
+   "stateTaxable": 35014.37,
+   "stateTaxEstimate": 1645.68,
+   "stateTax": 1645.68,
+   "totalTax": 13302.65,
+   "effectiveRate": 0.22171083333333333,
+   "monthlySetAside": 1108.55,
+   "quarterlyPayment": 3325.66,
+   "takeHome": 41697.35
+  },
+  "scenario2": {
+   "stateRate": 4.013654545454545,
+   "stateTaxable": 86128.74,
+   "stateTaxEstimate": 4415.02,
+   "stateTax": 4415.02,
+   "totalTax": 33337.35,
+   "effectiveRate": 0.27781125,
+   "monthlySetAside": 2778.11,
+   "quarterlyPayment": 8334.34,
+   "takeHome": 76662.65
+  }
+ },
+ "nebraska": {
+  "abbr": "NE",
+  "name": "Nebraska",
+  "default": {
+   "stateRate": 2.949381818181818,
+   "stateTaxable": 42264.37,
+   "stateTaxEstimate": 1622.16,
+   "stateTax": 1622.16,
+   "totalTax": 13279.13,
+   "effectiveRate": 0.22131883333333333,
+   "monthlySetAside": 1106.59,
+   "quarterlyPayment": 3319.78,
+   "takeHome": 41720.87
+  },
+  "scenario2": {
+   "stateRate": 3.5889636363636366,
+   "stateTaxable": 93378.74,
+   "stateTaxEstimate": 3947.86,
+   "stateTax": 3947.86,
+   "totalTax": 32870.19,
+   "effectiveRate": 0.27391825,
+   "monthlySetAside": 2739.18,
+   "quarterlyPayment": 8217.55,
+   "takeHome": 77129.81
+  }
+ },
+ "nevada": {
+  "abbr": "NV",
+  "name": "Nevada",
+  "default": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 11656.97,
+   "effectiveRate": 0.19428283333333332,
+   "monthlySetAside": 971.41,
+   "quarterlyPayment": 2914.24,
+   "takeHome": 43343.03
+  },
+  "scenario2": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 28922.33,
+   "effectiveRate": 0.24101941666666668,
+   "monthlySetAside": 2410.19,
+   "quarterlyPayment": 7230.58,
+   "takeHome": 81077.67
+  }
+ },
+ "new-hampshire": {
+  "abbr": "NH",
+  "name": "New Hampshire",
+  "default": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 11656.97,
+   "effectiveRate": 0.19428283333333332,
+   "monthlySetAside": 971.41,
+   "quarterlyPayment": 2914.24,
+   "takeHome": 43343.03
+  },
+  "scenario2": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 28922.33,
+   "effectiveRate": 0.24101941666666668,
+   "monthlySetAside": 2410.19,
+   "quarterlyPayment": 7230.58,
+   "takeHome": 81077.67
+  }
+ },
+ "new-jersey": {
+  "abbr": "NJ",
+  "name": "New Jersey",
+  "default": {
+   "stateRate": 2.320581818181818,
+   "stateTaxable": 50114.37,
+   "stateTaxEstimate": 1276.32,
+   "stateTax": 1276.32,
+   "totalTax": 12933.29,
+   "effectiveRate": 0.21555483333333333,
+   "monthlySetAside": 1077.77,
+   "quarterlyPayment": 3233.32,
+   "takeHome": 42066.71
+  },
+  "scenario2": {
+   "stateRate": 3.929109090909091,
+   "stateTaxable": 101228.74,
+   "stateTaxEstimate": 4322.02,
+   "stateTax": 4322.02,
+   "totalTax": 33244.35,
+   "effectiveRate": 0.27703625,
+   "monthlySetAside": 2770.36,
+   "quarterlyPayment": 8311.09,
+   "takeHome": 76755.65
+  }
+ },
+ "new-mexico": {
+  "abbr": "NM",
+  "name": "New Mexico",
+  "default": {
+   "stateRate": 2.248509090909091,
+   "stateTaxable": 35014.37,
+   "stateTaxEstimate": 1236.68,
+   "stateTax": 1236.68,
+   "totalTax": 12893.65,
+   "effectiveRate": 0.21489416666666666,
+   "monthlySetAside": 1074.47,
+   "quarterlyPayment": 3223.41,
+   "takeHome": 42106.35
+  },
+  "scenario2": {
+   "stateRate": 3.343918181818182,
+   "stateTaxable": 86128.74,
+   "stateTaxEstimate": 3678.31,
+   "stateTax": 3678.31,
+   "totalTax": 32600.64,
+   "effectiveRate": 0.271672,
+   "monthlySetAside": 2716.72,
+   "quarterlyPayment": 8150.16,
+   "takeHome": 77399.36
+  }
+ },
+ "new-york": {
+  "abbr": "NY",
+  "name": "New York",
+  "default": {
+   "stateRate": 3.9330545454545454,
+   "stateTaxable": 43114.37,
+   "stateTaxEstimate": 2163.18,
+   "stateTax": 2163.18,
+   "totalTax": 13820.15,
+   "effectiveRate": 0.23033583333333332,
+   "monthlySetAside": 1151.68,
+   "quarterlyPayment": 3455.04,
+   "takeHome": 41179.85
+  },
+  "scenario2": {
+   "stateRate": 4.5375,
+   "stateTaxable": 94228.74,
+   "stateTaxEstimate": 4991.25,
+   "stateTax": 4991.25,
+   "totalTax": 33913.58,
+   "effectiveRate": 0.2826131666666667,
+   "monthlySetAside": 2826.13,
+   "quarterlyPayment": 8478.4,
+   "takeHome": 76086.42
+  }
+ },
+ "north-carolina": {
+  "abbr": "NC",
+  "name": "North Carolina",
+  "default": {
+   "stateRate": 2.7831636363636365,
+   "stateTaxable": 38364.37,
+   "stateTaxEstimate": 1530.74,
+   "stateTax": 1530.74,
+   "totalTax": 13187.71,
+   "effectiveRate": 0.21979516666666668,
+   "monthlySetAside": 1098.98,
+   "quarterlyPayment": 3296.93,
+   "takeHome": 41812.29
+  },
+  "scenario2": {
+   "stateRate": 3.2456363636363634,
+   "stateTaxable": 89478.74,
+   "stateTaxEstimate": 3570.2,
+   "stateTax": 3570.2,
+   "totalTax": 32492.53,
+   "effectiveRate": 0.27077108333333333,
+   "monthlySetAside": 2707.71,
+   "quarterlyPayment": 8123.13,
+   "takeHome": 77507.47
+  }
+ },
+ "north-dakota": {
+  "abbr": "ND",
+  "name": "North Dakota",
+  "default": {
+   "stateRate": 0.0,
+   "stateTaxable": 35014.37,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 11656.97,
+   "effectiveRate": 0.19428283333333332,
+   "monthlySetAside": 971.41,
+   "quarterlyPayment": 2914.24,
+   "takeHome": 43343.03
+  },
+  "scenario2": {
+   "stateRate": 0.6675,
+   "stateTaxable": 86128.74,
+   "stateTaxEstimate": 734.25,
+   "stateTax": 734.25,
+   "totalTax": 29656.58,
+   "effectiveRate": 0.24713816666666666,
+   "monthlySetAside": 2471.38,
+   "quarterlyPayment": 7414.15,
+   "takeHome": 80343.42
+  }
+ },
+ "ohio": {
+  "abbr": "OH",
+  "name": "Ohio",
+  "default": {
+   "stateRate": 1.133218181818182,
+   "stateTaxable": 48714.37,
+   "stateTaxEstimate": 623.27,
+   "stateTax": 623.27,
+   "totalTax": 12280.24,
+   "effectiveRate": 0.20467066666666667,
+   "monthlySetAside": 1023.35,
+   "quarterlyPayment": 3070.06,
+   "takeHome": 42719.76
+  },
+  "scenario2": {
+   "stateRate": 1.8444727272727273,
+   "stateTaxable": 99828.74,
+   "stateTaxEstimate": 2028.92,
+   "stateTax": 2028.92,
+   "totalTax": 30951.25,
+   "effectiveRate": 0.2579270833333333,
+   "monthlySetAside": 2579.27,
+   "quarterlyPayment": 7737.81,
+   "takeHome": 79048.75
+  }
+ },
+ "oklahoma": {
+  "abbr": "OK",
+  "name": "Oklahoma",
+  "default": {
+   "stateRate": 3.190272727272727,
+   "stateTaxable": 43764.37,
+   "stateTaxEstimate": 1754.65,
+   "stateTax": 1754.65,
+   "totalTax": 13411.62,
+   "effectiveRate": 0.223527,
+   "monthlySetAside": 1117.64,
+   "quarterlyPayment": 3352.91,
+   "takeHome": 41588.38
+  },
+  "scenario2": {
+   "stateRate": 3.6861727272727274,
+   "stateTaxable": 94878.74,
+   "stateTaxEstimate": 4054.79,
+   "stateTax": 4054.79,
+   "totalTax": 32977.12,
+   "effectiveRate": 0.27480933333333335,
+   "monthlySetAside": 2748.09,
+   "quarterlyPayment": 8244.28,
+   "takeHome": 77022.88
+  }
+ },
+ "oregon": {
+  "abbr": "OR",
+  "name": "Oregon",
+  "default": {
+   "stateRate": 7.088872727272728,
+   "stateTaxable": 48204.37,
+   "stateTaxEstimate": 3898.88,
+   "stateTax": 3898.88,
+   "totalTax": 15555.85,
+   "effectiveRate": 0.2592641666666667,
+   "monthlySetAside": 1296.32,
+   "quarterlyPayment": 3888.96,
+   "takeHome": 39444.15
+  },
+  "scenario2": {
+   "stateRate": 7.610354545454546,
+   "stateTaxable": 99318.74,
+   "stateTaxEstimate": 8371.39,
+   "stateTax": 8371.39,
+   "totalTax": 37293.72,
+   "effectiveRate": 0.310781,
+   "monthlySetAside": 3107.81,
+   "quarterlyPayment": 9323.43,
+   "takeHome": 72706.28
+  }
+ },
+ "pennsylvania": {
+  "abbr": "PA",
+  "name": "Pennsylvania",
+  "default": {
+   "stateRate": 2.853109090909091,
+   "stateTaxable": 51114.37,
+   "stateTaxEstimate": 1569.21,
+   "stateTax": 1569.21,
+   "totalTax": 13226.18,
+   "effectiveRate": 0.22043633333333335,
+   "monthlySetAside": 1102.18,
+   "quarterlyPayment": 3306.55,
+   "takeHome": 41773.82
+  },
+  "scenario2": {
+   "stateRate": 2.853109090909091,
+   "stateTaxable": 102228.74,
+   "stateTaxEstimate": 3138.42,
+   "stateTax": 3138.42,
+   "totalTax": 32060.75,
+   "effectiveRate": 0.26717291666666665,
+   "monthlySetAside": 2671.73,
+   "quarterlyPayment": 8015.19,
+   "takeHome": 77939.25
+  }
+ },
+ "rhode-island": {
+  "abbr": "RI",
+  "name": "Rhode Island",
+  "default": {
+   "stateRate": 2.363472727272727,
+   "stateTaxable": 34664.37,
+   "stateTaxEstimate": 1299.91,
+   "stateTax": 1299.91,
+   "totalTax": 12956.88,
+   "effectiveRate": 0.215948,
+   "monthlySetAside": 1079.74,
+   "quarterlyPayment": 3239.22,
+   "takeHome": 42043.12
+  },
+  "scenario2": {
+   "stateRate": 2.958172727272727,
+   "stateTaxable": 85778.74,
+   "stateTaxEstimate": 3253.99,
+   "stateTax": 3253.99,
+   "totalTax": 32176.32,
+   "effectiveRate": 0.268136,
+   "monthlySetAside": 2681.36,
+   "quarterlyPayment": 8044.08,
+   "takeHome": 77823.68
+  }
+ },
+ "south-carolina": {
+  "abbr": "SC",
+  "name": "South Carolina",
+  "default": {
+   "stateRate": 3.472290909090909,
+   "stateTaxable": 42764.37,
+   "stateTaxEstimate": 1909.76,
+   "stateTax": 1909.76,
+   "totalTax": 13566.73,
+   "effectiveRate": 0.22611216666666667,
+   "monthlySetAside": 1130.56,
+   "quarterlyPayment": 3391.68,
+   "takeHome": 41433.27
+  },
+  "scenario2": {
+   "stateRate": 4.5242,
+   "stateTaxable": 93878.74,
+   "stateTaxEstimate": 4976.62,
+   "stateTax": 4976.62,
+   "totalTax": 33898.95,
+   "effectiveRate": 0.28249125,
+   "monthlySetAside": 2824.91,
+   "quarterlyPayment": 8474.74,
+   "takeHome": 76101.05
+  }
+ },
+ "south-dakota": {
+  "abbr": "SD",
+  "name": "South Dakota",
+  "default": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 11656.97,
+   "effectiveRate": 0.19428283333333332,
+   "monthlySetAside": 971.41,
+   "quarterlyPayment": 2914.24,
+   "takeHome": 43343.03
+  },
+  "scenario2": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 28922.33,
+   "effectiveRate": 0.24101941666666668,
+   "monthlySetAside": 2410.19,
+   "quarterlyPayment": 7230.58,
+   "takeHome": 81077.67
+  }
+ },
+ "tennessee": {
+  "abbr": "TN",
+  "name": "Tennessee",
+  "default": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 11656.97,
+   "effectiveRate": 0.19428283333333332,
+   "monthlySetAside": 971.41,
+   "quarterlyPayment": 2914.24,
+   "takeHome": 43343.03
+  },
+  "scenario2": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 28922.33,
+   "effectiveRate": 0.24101941666666668,
+   "monthlySetAside": 2410.19,
+   "quarterlyPayment": 7230.58,
+   "takeHome": 81077.67
+  }
+ },
+ "texas": {
+  "abbr": "TX",
+  "name": "Texas",
+  "default": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 11656.97,
+   "effectiveRate": 0.19428283333333332,
+   "monthlySetAside": 971.41,
+   "quarterlyPayment": 2914.24,
+   "takeHome": 43343.03
+  },
+  "scenario2": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 28922.33,
+   "effectiveRate": 0.24101941666666668,
+   "monthlySetAside": 2410.19,
+   "quarterlyPayment": 7230.58,
+   "takeHome": 81077.67
+  }
+ },
+ "utah": {
+  "abbr": "UT",
+  "name": "Utah",
+  "default": {
+   "stateRate": 4.182090909090909,
+   "stateTaxable": 51114.37,
+   "stateTaxEstimate": 2300.15,
+   "stateTax": 2300.15,
+   "totalTax": 13957.12,
+   "effectiveRate": 0.23261866666666667,
+   "monthlySetAside": 1163.09,
+   "quarterlyPayment": 3489.28,
+   "takeHome": 41042.88
+  },
+  "scenario2": {
+   "stateRate": 4.1820818181818185,
+   "stateTaxable": 102228.74,
+   "stateTaxEstimate": 4600.29,
+   "stateTax": 4600.29,
+   "totalTax": 33522.62,
+   "effectiveRate": 0.27935516666666665,
+   "monthlySetAside": 2793.55,
+   "quarterlyPayment": 8380.66,
+   "takeHome": 76477.38
+  }
+ },
+ "vermont": {
+  "abbr": "VT",
+  "name": "Vermont",
+  "default": {
+   "stateRate": 2.3245636363636364,
+   "stateTaxable": 38164.37,
+   "stateTaxEstimate": 1278.51,
+   "stateTax": 1278.51,
+   "totalTax": 12935.48,
+   "effectiveRate": 0.21559133333333333,
+   "monthlySetAside": 1077.96,
+   "quarterlyPayment": 3233.87,
+   "takeHome": 42064.52
+  },
+  "scenario2": {
+   "stateRate": 3.897181818181818,
+   "stateTaxable": 89278.74,
+   "stateTaxEstimate": 4286.9,
+   "stateTax": 4286.9,
+   "totalTax": 33209.23,
+   "effectiveRate": 0.2767435833333333,
+   "monthlySetAside": 2767.44,
+   "quarterlyPayment": 8302.31,
+   "takeHome": 76790.77
+  }
+ },
+ "virginia": {
+  "abbr": "VA",
+  "name": "Virginia",
+  "default": {
+   "stateRate": 3.8636,
+   "stateTaxable": 41434.37,
+   "stateTaxEstimate": 2124.98,
+   "stateTax": 2124.98,
+   "totalTax": 13781.95,
+   "effectiveRate": 0.22969916666666668,
+   "monthlySetAside": 1148.5,
+   "quarterlyPayment": 3445.49,
+   "takeHome": 41218.05
+  },
+  "scenario2": {
+   "stateRate": 4.603681818181818,
+   "stateTaxable": 92548.74,
+   "stateTaxEstimate": 5064.05,
+   "stateTax": 5064.05,
+   "totalTax": 33986.38,
+   "effectiveRate": 0.28321983333333334,
+   "monthlySetAside": 2832.2,
+   "quarterlyPayment": 8496.6,
+   "takeHome": 76013.62
+  }
+ },
+ "washington": {
+  "abbr": "WA",
+  "name": "Washington",
+  "default": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 11656.97,
+   "effectiveRate": 0.19428283333333332,
+   "monthlySetAside": 971.41,
+   "quarterlyPayment": 2914.24,
+   "takeHome": 43343.03
+  },
+  "scenario2": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 28922.33,
+   "effectiveRate": 0.24101941666666668,
+   "monthlySetAside": 2410.19,
+   "quarterlyPayment": 7230.58,
+   "takeHome": 81077.67
+  }
+ },
+ "west-virginia": {
+  "abbr": "WV",
+  "name": "West Virginia",
+  "default": {
+   "stateRate": 2.8548727272727272,
+   "stateTaxable": 49114.37,
+   "stateTaxEstimate": 1570.18,
+   "stateTax": 1570.18,
+   "totalTax": 13227.15,
+   "effectiveRate": 0.2204525,
+   "monthlySetAside": 1102.26,
+   "quarterlyPayment": 3306.79,
+   "takeHome": 41772.85
+  },
+  "scenario2": {
+   "stateRate": 3.6295727272727274,
+   "stateTaxable": 100228.74,
+   "stateTaxEstimate": 3992.53,
+   "stateTax": 3992.53,
+   "totalTax": 32914.86,
+   "effectiveRate": 0.2742905,
+   "monthlySetAside": 2742.91,
+   "quarterlyPayment": 8228.72,
+   "takeHome": 77085.14
+  }
+ },
+ "wisconsin": {
+  "abbr": "WI",
+  "name": "Wisconsin",
+  "default": {
+   "stateRate": 2.669090909090909,
+   "stateTaxable": 36454.37,
+   "stateTaxEstimate": 1468.0,
+   "stateTax": 1468.0,
+   "totalTax": 13124.97,
+   "effectiveRate": 0.2187495,
+   "monthlySetAside": 1093.75,
+   "quarterlyPayment": 3281.24,
+   "takeHome": 41875.03
+  },
+  "scenario2": {
+   "stateRate": 3.6705454545454543,
+   "stateTaxable": 87568.74,
+   "stateTaxEstimate": 4037.6,
+   "stateTax": 4037.6,
+   "totalTax": 32959.93,
+   "effectiveRate": 0.2746660833333333,
+   "monthlySetAside": 2746.66,
+   "quarterlyPayment": 8239.98,
+   "takeHome": 77040.07
+  }
+ },
+ "wyoming": {
+  "abbr": "WY",
+  "name": "Wyoming",
+  "default": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 11656.97,
+   "effectiveRate": 0.19428283333333332,
+   "monthlySetAside": 971.41,
+   "quarterlyPayment": 2914.24,
+   "takeHome": 43343.03
+  },
+  "scenario2": {
+   "stateRate": 0.0,
+   "stateTaxable": 0.0,
+   "stateTaxEstimate": 0.0,
+   "stateTax": 0.0,
+   "totalTax": 28922.33,
+   "effectiveRate": 0.24101941666666668,
+   "monthlySetAside": 2410.19,
+   "quarterlyPayment": 7230.58,
+   "takeHome": 81077.67
+  }
+ },
+ "district-of-columbia": {
+  "abbr": "DC",
+  "name": "District of Columbia",
+  "default": {
+   "stateRate": 3.456109090909091,
+   "stateTaxable": 35014.37,
+   "stateTaxEstimate": 1900.86,
+   "stateTax": 1900.86,
+   "totalTax": 13557.83,
+   "effectiveRate": 0.22596383333333334,
+   "monthlySetAside": 1129.82,
+   "quarterlyPayment": 3389.46,
+   "takeHome": 41442.17
+  },
+  "scenario2": {
+   "stateRate": 5.200854545454545,
+   "stateTaxable": 86128.74,
+   "stateTaxEstimate": 5720.94,
+   "stateTax": 5720.94,
+   "totalTax": 34643.27,
+   "effectiveRate": 0.28869391666666666,
+   "monthlySetAside": 2886.94,
+   "quarterlyPayment": 8660.82,
+   "takeHome": 75356.73
+  }
+ }
+}

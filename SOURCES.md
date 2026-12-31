@@ -107,3 +107,59 @@ https://wise.com/us/pricing/business/receive · https://wise.com/help/articles/2
 - `tests/oracle.py` — independent Decimal implementation of sections 1–4; its output (`tests/oracle_expected.json`) feeds `tests/calc.test.js`.
 - `node tests/calc.test.js` → **50 passed, 0 failed** (18 tax scenarios incl. low income, $60k, $100k, $250k above the SS cap, MFJ $400k, $700k top bracket, loss, $400 SE threshold edge, state 13%, monthly/quarterly periods, custom set-aside; 19 fee scenarios incl. ACH cap and six gross-up cases; bracket boundary checks; .ics structure checks).
 - `python3 tests/e2e.py` → **105 passed, 0 failed** (headless Chromium 1280×900 and 390×844, real `.ics` download validated, CTA hrefs, 0 console errors, 0 failed responses, 0 external requests, no horizontal overflow; screenshots in `screenshots/`).
+- `tests/oracle_v2.py` → independent Decimal oracle for sections 6–9 (`tests/oracle_v2_expected.json`, `tests/state_expected.json`).
+- `node tests/calc_v2.test.js` → **151 passed, 0 failed** (5 W-2 cases, 4 1099-vs-W-2 equivalences, 7 S-corp cases, 5 late-fee cases incl. compound, 8 late-fee + gross-up cases incl. Upwork custom rate and ACH cap, 9 safe-harbor cases incl. 110% and odd-cent split, 8 bracket checks, 51×2 state-page default/scenario-2 checks, planning-file consistency checks).
+- `python3 tests/validate_site.py` → **757 passed, 0 failed** across all 57 sitemap URLs: HTTP 200, title/description/canonical, JSON-LD (SoftwareApplication + FAQPage on every tool and state page), 0 console errors / failed responses / external requests, 0 broken internal links (file + anchor ids) across all pages, 0 duplicate element ids, default + live-edit numbers for the four new tools against the Decimal oracle, real `.ics` safe-harbor download (4 events carrying the quarter amounts), all 51 state page calculators against the Decimal oracle, the $19 Pass card state (`data-pro-checkout="pending"`, no checkout link), and mobile 390×844 overflow checks. Report: `tests/validate_report.json`; screenshots in `screenshots/`.
+
+## 6. State individual income tax (added 2026-12-31)
+
+| Item | Value used | Source |
+|---|---|---|
+| Source table | State Individual Income Tax Rates and Brackets, 2026 — published **2026-02-17**, data as of **2026-01-01** | Tax Foundation https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/ |
+| Source spreadsheet | `2026-State-Individual-Income-Tax-Rates-Brackets.xlsx`, sheet `2026` | https://taxfoundation.org/wp-content/uploads/2026/02/2026-State-Individual-Income-Tax-Rates-Brackets.xlsx |
+| Jurisdictions | 51 (50 states + DC): 8 no income tax (AK, FL, NV, NH, SD, TN, TX, WY), 15 flat-rate, 26 graduated + DC, 1 capital-gains-only (WA) | same |
+| Tax year used for 2027 planning | **2026 statutory schedule** — as of 2026-12-31 no state had published a separate tax-year-2027 individual income tax schedule. States that index brackets for inflation will adjust the 2027 figures when their revenue departments publish them. | `data/states-2027.json` → `meta.note` |
+| Structure carried | single + married-filing-jointly brackets (rate % and threshold $), standard deduction (single/couple), personal exemption (single/couple/dependent), 49 source footnotes | `data/states-2027.json` (parsed by `scripts/parse_taxfoundation_states.py` from `data/raw/taxfoundation-2026-sheet.txt`) |
+
+- Examples of published figures used: California 10 brackets 1%–13.3% (top over $1,000,000, standard deduction $5,540 single); Texas/Florida/etc. none; Illinois flat 4.95% + $2,925 personal exemption; Alabama 2%/4%/5% over $0/$500/$3,000; North Dakota 1.95% over $48,475 and 2.5% over $244,825 (so $0 tax below $48,475); Washington capital gains only 7% over $278,000 / 9% over $1,000,000 (no earned-income tax).
+- **Modeled by us (approximation, stated on every state page):** state taxable income = net profit − half of the self-employment tax (federal AGI starting point) − the state standard deduction − the state personal exemption, where the state publishes dollar amounts. Then the state's published brackets are applied. The resulting state tax is divided by net profit and passed into the same engine as the flat "state rate" (capped at 13% by the engine — California's top marginal rate is 13.3%, so very high California incomes are slightly underestimated).
+- **Not modeled:** state credits and phase-outs, states that allow a federal tax deduction or use a different starting point, payer/local payroll taxes, local city/county income taxes (Tax Foundation footnote (a) lists average local rates for AL 0.07%, IN 0.35%, IA 0.08%, KY 0.93%, MD 2.40%, MI 0.16%, MO 0.18%, NY 1.60%, OH 1.20%, OR 0.18%, PA 0.99%; the note is shown on those state pages), state estimated-tax due dates, and any 2027 legislative changes after 2026-01-01.
+
+## 7. Freelance marketplace platform fees (added 2026-12-31)
+
+| Platform | Fee used | Notes | Source |
+|---|---|---|---|
+| Upwork | **0%–15% per contract** (10% shown as default; the user can type their own contract rate) | Variable freelancer service fee shown before proposal/offer, fixed once the contract starts; applies to all earnings including bonuses | https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee |
+| Fiverr | **20% of every completed order** (seller keeps 80%, extras and tips included) | No volume tiers; buyer pays a separate service fee at checkout that does not reduce the seller's 80% | https://help.fiverr.com/hc/en-us/articles/9234443621137-Your-earnings-page |
+
+Card/bank processors on the late-fee page = the same five schedules as section 4 (PayPal, Stripe card, Stripe ACH, Wise card, Wise bank transfer), sourced from `data/fees-2027.json` (a machine copy of `FEE_SCHEDULES` in `assets/calc.js`, checked for equality by `tests/calc_v2.test.js`).
+
+- **Derived by us:** gross-up invoice = (target + fixed) ÷ (1 − percent), rounded **up** to the cent; ACH gross-up adds the $5.00 cap when the uncapped percentage would exceed it; late fee = principal × monthly rate × (days − grace) ÷ 30 (simple) or principal × ((1 + rate)^months − 1) (monthly compound); the fee is then applied to the invoice total including the late fee. A 30-day month is used.
+- **Not included:** platform withdrawal fees, currency conversion, Connect/proposal costs, taxes withheld by marketplaces, and state-law caps on late fees (the page tells the reader to check their contract and state law).
+
+## 8. Quarterly estimated tax safe harbor (added 2026-12-31)
+
+| Item | Value used | Source |
+|---|---|---|
+| Current-year test | 90% of the tax shown on the 2027 return | IRS FAQ — Estimated tax for individuals (updated Sep 29, 2026) https://www.irs.gov/faqs/estimated-tax/individuals/individuals |
+| Prior-year test | 100% of the tax shown on the 2026 return; **110%** if 2026 AGI was more than $150,000 ($75,000 if married filing separately for 2027) | same; IRS Topic no. 306 (updated Sep 24, 2026) https://www.irs.gov/taxtopics/tc306 |
+| Required annual payment | smaller of the two (line 12c of Form 1040-ES) | Form 1040-ES https://www.irs.gov/pub/irs-pdf/f1040es.pdf |
+| De minimis | no estimated payments required if 2027 tax after withholding is under $1,000 | IRS Topic no. 306 |
+| Prior-year zero tax | no penalty if you had no 2026 tax liability and were a US citizen/resident for the full year | Form 1040-ES instructions |
+| Installments | four equal payments (each 25%); our engine rounds each quarter to the cent and the Q4 amount absorbs the rounding cent | Form 1040-ES; IRS Pub. 509 (2027) |
+| Due dates | Apr 15, 2027 · Jun 15, 2027 · Sep 15, 2027 · Jan 18, 2028 | section 3 above |
+| 2027 federal tax estimate | when no manual estimate is entered, 2027 federal income tax + self-employment tax from the main engine's 2027 figures (no state tax) | sections 1–2 |
+
+- **Not modeled:** the annualized income installment method (Form 2210 Schedule AI), farming/fishing 66⅔% rules, withholding timing, penalties and interest calculations, and state estimated-tax safe harbors (which vary by state).
+
+## 9. S-corp salary model (added 2026-12-31)
+
+- Sole proprietor side = the main engine (15.3% × 92.35% self-employment tax on net profit, half SE-tax deduction, 2027 brackets/standard deduction, flat state rate on net profit).
+- S-corp side: salary S is capped at the largest amount where S + employer payroll tax ≤ profit; employer tax = 6.2% Social Security up to $192,300 + 1.45% Medicare on S; employee tax = same + 0.9% additional Medicare above $200,000 single / $250,000 MFJ; distribution = profit − S − employer tax; federal income tax on (S + distribution − standard deduction) with 2027 brackets; state tax at the flat rate on (S + distribution); admin costs entered by the user (default $1,500) subtracted from the take-home; "reasonable compensation" ratio flags are a planning heuristic (no salary below 35% = low, under 50% = check, no distribution = all wages), not a legal standard.
+- **Not modeled:** QBI deduction, retirement plans, S-corp state taxes/fees beyond the admin input, the cost of the extra return by state, payroll tax credits, and prior-year wages counted toward the Social Security wage base.
+
+## 10. 1099 vs W-2 model (added 2026-12-31)
+
+- W-2 side: employee FICA 6.2% Social Security on salary up to $192,300 + 1.45% Medicare + 0.9% additional Medicare above $200,000 single / $250,000 MFJ; 2027 standard deduction and brackets; flat state rate on salary. Employer FICA (7.65%) is reported separately as the employer's cost, not deducted from the salary.
+- Equivalences ("W-2 salary that matches this 1099 contract", "1099 contract that matches this W-2 salary") are solved numerically (bisection, rounded up to the cent) so the take-home reaches the target.
+- **Not modeled:** benefits (health insurance, 401(k) match, paid leave), QBI deduction, credits, other household income, local taxes.

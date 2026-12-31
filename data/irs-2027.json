@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "US federal tax figures for tax year 2027",
+    "taxYear": 2027,
+    "verified": "2026-12-31",
+    "note": "Machine-readable copy of the federal 2027 figures used by assets/calc.js. Every figure comes from an IRS or SSA publication checked on December 31, 2026. Educational estimates only — not tax advice.",
+    "sources": [
+      { "id": "ir-2026-133", "label": "IRS IR-2026-133 — 2027 inflation adjustments", "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts", "date": "2026-11-05" },
+      { "id": "rp-26-35", "label": "IRS Rev. Proc. 2026-35 (2027 rate tables, standard deduction)", "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf", "date": "2026-11" },
+      { "id": "ssa-cola-2027", "label": "SSA 2027 COLA fact sheet ($192,300 wage base)", "url": "https://www.ssa.gov/cola/factsheets/2027.html", "date": "2026-10-14" },
+      { "id": "ssa-cbb", "label": "SSA Contribution and Benefit Base", "url": "https://www.ssa.gov/OACT/cola/cbb.html" },
+      { "id": "irs-tc560", "label": "IRS Topic no. 560 — Additional Medicare Tax", "url": "https://www.irs.gov/taxtopics/tc560" },
+      { "id": "irs-tc306", "label": "IRS Topic no. 306 — Penalty for underpayment of estimated tax", "url": "https://www.irs.gov/taxtopics/tc306" },
+      { "id": "irs-est-tax-faq", "label": "IRS FAQ — Estimated tax for individuals (90% / 100% / 110% safe harbor)", "url": "https://www.irs.gov/faqs/estimated-tax/individuals/individuals", "date": "2026-09-29" },
+      { "id": "irs-1040es", "label": "Form 1040-ES, Estimated Tax for Individuals", "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf" },
+      { "id": "irs-p509", "label": "IRS Publication 509 (2027) — Tax Calendars", "url": "https://www.irs.gov/pub/irs-pdf/p509.pdf", "date": "2026-11-24" }
+    ]
+  },
+  "taxYear": 2027,
+  "standardDeduction": { "single": 16600, "mfj": 33200, "hoh": 24925 },
+  "brackets": {
+    "single": [
+      { "from": 0, "upTo": 12800, "rate": 0.10, "base": 0 },
+      { "from": 12800, "upTo": 52025, "rate": 0.12, "base": 1280 },
+      { "from": 52025, "upTo": 109125, "rate": 0.22, "base": 5987 },
+      { "from": 109125, "upTo": 208325, "rate": 0.24, "base": 18549 },
+      { "from": 208325, "upTo": 264550, "rate": 0.32, "base": 42357 },
+      { "from": 264550, "upTo": 661375, "rate": 0.35, "base": 60349 },
+      { "from": 661375, "upTo": null, "rate": 0.37, "base": 199237.75 }
+    ],
+    "mfj": [
+      { "from": 0, "upTo": 25600, "rate": 0.10, "base": 0 },
+      { "from": 25600, "upTo": 104050, "rate": 0.12, "base": 2560 },
+      { "from": 104050, "upTo": 218250, "rate": 0.22, "base": 11974 },
+      { "from": 218250, "upTo": 416650, "rate": 0.24, "base": 37098 },
+      { "from": 416650, "upTo": 529100, "rate": 0.32, "base": 84714 },
+      { "from": 529100, "upTo": 793650, "rate": 0.35, "base": 120698 },
+      { "from": 793650, "upTo": null, "rate": 0.37, "base": 213290.50 }
+    ]
+  },
+  "socialSecurityWageBase": 192300,
+  "socialSecurityRate": 0.124,
+  "medicareRate": 0.029,
+  "additionalMedicareRate": 0.009,
+  "additionalMedicareThreshold": { "single": 200000, "mfj": 250000, "mfs": 125000 },
+  "employeeSocialSecurityRate": 0.062,
+  "employeeMedicareRate": 0.0145,
+  "employerSocialSecurityRate": 0.062,
+  "employerMedicareRate": 0.0145,
+  "seEarningsFactor": 0.9235,
+  "seMinimumNetEarnings": 400,
+  "estimatedTaxDeadlines": [
+    { "id": "Q1", "period": "Jan 1 – Mar 31, 2027", "iso": "2027-04-15", "pretty": "Thursday, April 15, 2027" },
+    { "id": "Q2", "period": "Apr 1 – May 31, 2027", "iso": "2027-06-15", "pretty": "Tuesday, June 15, 2027" },
+    { "id": "Q3", "period": "Jun 1 – Aug 31, 2027", "iso": "2027-09-15", "pretty": "Wednesday, September 15, 2027" },
+    { "id": "Q4", "period": "Sep 1 – Dec 31, 2027", "iso": "2028-01-18", "pretty": "Tuesday, January 18, 2028" }
+  ],
+  "safeHarbor": {
+    "currentYearPct": 0.90,
+    "priorYearPct": 1.00,
+    "priorYearHighIncomePct": 1.10,
+    "highIncomeAgiThreshold": { "single": 150000, "mfj": 150000, "mfs": 75000 },
+    "deMinimisTaxOwedAfterWithholding": 1000,
+    "note": "No underpayment penalty if payments (withholding + estimated tax) reach the smaller of 90% of the 2027 tax or 100% of the 2026 tax (110% if 2026 AGI was more than $150,000; $75,000 if married filing separately for 2027), paid in four equal installments by the due dates. This is the regular installment method; the annualized income installment method (Form 2210 Schedule AI) can lower a quarter's payment when income is uneven and is not modeled here.",
+    "sources": ["https://www.irs.gov/faqs/estimated-tax/individuals/individuals", "https://www.irs.gov/taxtopics/tc306", "https://www.irs.gov/pub/irs-pdf/f1040es.pdf"]
+  }
+}

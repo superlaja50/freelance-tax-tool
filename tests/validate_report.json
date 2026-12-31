@@ -1,0 +1,3792 @@
+{
+ "passed": 757,
+ "failed": 0,
+ "total": 757,
+ "results": [
+  {
+   "name": "sitemap has 57 URLs (home + tools hub + 4 tools + 51 states)",
+   "ok": true,
+   "detail": "57"
+  },
+  {
+   "name": "sitemap: 51 state pages",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap: 4 tool pages + hub",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: index.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: tools/index.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: tools/1099-vs-w2.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: tools/s-corp-salary.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: tools/late-fee-gross-up.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: tools/safe-harbor.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/alabama-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/alaska-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/arizona-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/arkansas-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/california-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/colorado-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/connecticut-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/delaware-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/district-of-columbia-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/florida-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/georgia-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/hawaii-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/idaho-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/illinois-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/indiana-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/iowa-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/kansas-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/kentucky-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/louisiana-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/maine-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/maryland-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/massachusetts-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/michigan-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/minnesota-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/mississippi-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/missouri-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/montana-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/nebraska-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/nevada-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/new-hampshire-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/new-jersey-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/new-mexico-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/new-york-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/north-carolina-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/north-dakota-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/ohio-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/oklahoma-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/oregon-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/pennsylvania-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/rhode-island-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/south-carolina-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/south-dakota-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/tennessee-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/texas-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/utah-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/vermont-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/virginia-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/washington-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/west-virginia-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/wisconsin-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: states/wyoming-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "static link audit: 0 broken internal links across all 57 pages",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "static audit: no insecure http links/assets in any page",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "static audit: no duplicate element ids in any page",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "static audit: external links are https only",
+   "ok": true,
+   "detail": "516 external links"
+  },
+  {
+   "name": "[index.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[index.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[index.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[index.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[index.html] title present",
+   "ok": true,
+   "detail": "2027 Freelancer Tax Calculator \u2014 US Self-Employment Tax & Set-Aside | Newwave Pick"
+  },
+  {
+   "name": "[index.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "163"
+  },
+  {
+   "name": "[index.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/"
+  },
+  {
+   "name": "[index.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[index.html] JSON-LD WebApplication + FAQPage",
+   "ok": true,
+   "detail": "['WebApplication', 'FAQPage']"
+  },
+  {
+   "name": "[index.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[tools/index.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[tools/index.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[tools/index.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[tools/index.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[tools/index.html] title present",
+   "ok": true,
+   "detail": "Free 2027 Freelancer Tax Calculators \u2014 1099 vs W-2, S-corp, Late Fee, Safe Harbor | Newwave Pick"
+  },
+  {
+   "name": "[tools/index.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[tools/index.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/tools/index.html"
+  },
+  {
+   "name": "[tools/index.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[tools/index.html] JSON-LD parses with @graph",
+   "ok": true,
+   "detail": "['CollectionPage', 'ItemList']"
+  },
+  {
+   "name": "[tools/index.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[tools/1099-vs-w2.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[tools/1099-vs-w2.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[tools/1099-vs-w2.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[tools/1099-vs-w2.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[tools/1099-vs-w2.html] title present",
+   "ok": true,
+   "detail": "1099 vs W-2 Calculator 2027 \u2014 Take-Home Pay Comparison | Newwave Pick"
+  },
+  {
+   "name": "[tools/1099-vs-w2.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "183"
+  },
+  {
+   "name": "[tools/1099-vs-w2.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/tools/1099-vs-w2.html"
+  },
+  {
+   "name": "[tools/1099-vs-w2.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[tools/1099-vs-w2.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[tools/1099-vs-w2.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[tools/s-corp-salary.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[tools/s-corp-salary.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[tools/s-corp-salary.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[tools/s-corp-salary.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[tools/s-corp-salary.html] title present",
+   "ok": true,
+   "detail": "S-Corp Salary Calculator 2027 \u2014 Payroll Tax vs Sole Proprietor | Newwave Pick"
+  },
+  {
+   "name": "[tools/s-corp-salary.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "213"
+  },
+  {
+   "name": "[tools/s-corp-salary.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/tools/s-corp-salary.html"
+  },
+  {
+   "name": "[tools/s-corp-salary.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[tools/s-corp-salary.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[tools/s-corp-salary.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[tools/late-fee-gross-up.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[tools/late-fee-gross-up.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[tools/late-fee-gross-up.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[tools/late-fee-gross-up.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[tools/late-fee-gross-up.html] title present",
+   "ok": true,
+   "detail": "Late Fee & Invoice Gross-Up Calculator 2027 \u2014 Paypal, Stripe, Wise, Upwork, Fiverr | Newwave Pick"
+  },
+  {
+   "name": "[tools/late-fee-gross-up.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "222"
+  },
+  {
+   "name": "[tools/late-fee-gross-up.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/tools/late-fee-gross-up.html"
+  },
+  {
+   "name": "[tools/late-fee-gross-up.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[tools/late-fee-gross-up.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[tools/late-fee-gross-up.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[tools/safe-harbor.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[tools/safe-harbor.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[tools/safe-harbor.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[tools/safe-harbor.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[tools/safe-harbor.html] title present",
+   "ok": true,
+   "detail": "Quarterly Estimated Tax Safe Harbor Calculator 2027 + .ics Calendar | Newwave Pick"
+  },
+  {
+   "name": "[tools/safe-harbor.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "248"
+  },
+  {
+   "name": "[tools/safe-harbor.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/tools/safe-harbor.html"
+  },
+  {
+   "name": "[tools/safe-harbor.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[tools/safe-harbor.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[tools/safe-harbor.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/alabama-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/alabama-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/alabama-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/alabama-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/alabama-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Alabama 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/alabama-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "166"
+  },
+  {
+   "name": "[states/alabama-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/alabama-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/alabama-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/alabama-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/alabama-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/alaska-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/alaska-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/alaska-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/alaska-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/alaska-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Alaska 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/alaska-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "154"
+  },
+  {
+   "name": "[states/alaska-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/alaska-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/alaska-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/alaska-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/alaska-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/arizona-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/arizona-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/arizona-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/arizona-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/arizona-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Arizona 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/arizona-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "164"
+  },
+  {
+   "name": "[states/arizona-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/arizona-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/arizona-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/arizona-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/arizona-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/arkansas-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/arkansas-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/arkansas-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/arkansas-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/arkansas-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Arkansas 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/arkansas-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "169"
+  },
+  {
+   "name": "[states/arkansas-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/arkansas-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/arkansas-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/arkansas-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/arkansas-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "California 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "173"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/california-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/california-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/colorado-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/colorado-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/colorado-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/colorado-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/colorado-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Colorado 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/colorado-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "165"
+  },
+  {
+   "name": "[states/colorado-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/colorado-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/colorado-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/colorado-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/colorado-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/connecticut-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/connecticut-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/connecticut-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/connecticut-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/connecticut-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Connecticut 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/connecticut-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "173"
+  },
+  {
+   "name": "[states/connecticut-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/connecticut-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/connecticut-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/connecticut-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/connecticut-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/delaware-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/delaware-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/delaware-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/delaware-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/delaware-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Delaware 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/delaware-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "171"
+  },
+  {
+   "name": "[states/delaware-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/delaware-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/delaware-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/delaware-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/delaware-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "District of Columbia 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "183"
+  },
+  {
+   "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/district-of-columbia-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/district-of-columbia-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/florida-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/florida-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/florida-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/florida-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/florida-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Florida 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/florida-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "155"
+  },
+  {
+   "name": "[states/florida-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/florida-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/florida-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/florida-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/florida-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/georgia-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/georgia-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/georgia-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/georgia-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/georgia-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Georgia 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/georgia-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "165"
+  },
+  {
+   "name": "[states/georgia-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/georgia-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/georgia-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/georgia-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/georgia-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/hawaii-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/hawaii-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/hawaii-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/hawaii-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/hawaii-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Hawaii 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/hawaii-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "169"
+  },
+  {
+   "name": "[states/hawaii-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/hawaii-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/hawaii-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/hawaii-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/hawaii-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/idaho-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/idaho-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/idaho-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/idaho-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/idaho-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Idaho 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/idaho-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "162"
+  },
+  {
+   "name": "[states/idaho-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/idaho-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/idaho-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/idaho-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/idaho-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/illinois-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/illinois-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/illinois-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/illinois-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/illinois-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Illinois 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/illinois-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "166"
+  },
+  {
+   "name": "[states/illinois-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/illinois-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/illinois-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/illinois-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/illinois-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/indiana-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/indiana-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/indiana-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/indiana-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/indiana-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Indiana 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/indiana-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "165"
+  },
+  {
+   "name": "[states/indiana-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/indiana-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/indiana-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/indiana-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/indiana-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/iowa-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/iowa-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/iowa-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/iowa-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/iowa-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Iowa 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/iowa-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "161"
+  },
+  {
+   "name": "[states/iowa-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/iowa-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/iowa-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/iowa-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/iowa-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/kansas-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/kansas-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/kansas-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/kansas-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/kansas-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Kansas 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/kansas-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "170"
+  },
+  {
+   "name": "[states/kansas-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/kansas-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/kansas-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/kansas-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/kansas-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/kentucky-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/kentucky-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/kentucky-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/kentucky-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/kentucky-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Kentucky 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/kentucky-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "165"
+  },
+  {
+   "name": "[states/kentucky-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/kentucky-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/kentucky-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/kentucky-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/kentucky-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/louisiana-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/louisiana-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/louisiana-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/louisiana-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/louisiana-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Louisiana 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/louisiana-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "164"
+  },
+  {
+   "name": "[states/louisiana-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/louisiana-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/louisiana-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/louisiana-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/louisiana-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/maine-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/maine-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/maine-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/maine-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/maine-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Maine 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/maine-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "169"
+  },
+  {
+   "name": "[states/maine-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/maine-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/maine-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/maine-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/maine-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/maryland-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/maryland-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/maryland-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/maryland-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/maryland-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Maryland 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/maryland-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "170"
+  },
+  {
+   "name": "[states/maryland-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/maryland-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/maryland-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/maryland-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/maryland-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/massachusetts-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/massachusetts-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/massachusetts-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/massachusetts-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/massachusetts-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Massachusetts 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/massachusetts-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "172"
+  },
+  {
+   "name": "[states/massachusetts-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/massachusetts-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/massachusetts-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/massachusetts-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/massachusetts-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/michigan-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/michigan-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/michigan-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/michigan-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/michigan-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Michigan 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/michigan-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "166"
+  },
+  {
+   "name": "[states/michigan-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/michigan-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/michigan-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/michigan-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/michigan-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/minnesota-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/minnesota-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/minnesota-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/minnesota-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/minnesota-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Minnesota 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/minnesota-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "174"
+  },
+  {
+   "name": "[states/minnesota-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/minnesota-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/minnesota-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/minnesota-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/minnesota-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/mississippi-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/mississippi-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/mississippi-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/mississippi-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/mississippi-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Mississippi 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/mississippi-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "166"
+  },
+  {
+   "name": "[states/mississippi-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/mississippi-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/mississippi-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/mississippi-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/mississippi-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/missouri-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/missouri-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/missouri-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/missouri-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/missouri-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Missouri 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/missouri-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "169"
+  },
+  {
+   "name": "[states/missouri-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/missouri-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/missouri-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/missouri-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/missouri-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/montana-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/montana-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/montana-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/montana-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/montana-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Montana 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/montana-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "171"
+  },
+  {
+   "name": "[states/montana-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/montana-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/montana-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/montana-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/montana-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/nebraska-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/nebraska-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/nebraska-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/nebraska-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/nebraska-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Nebraska 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/nebraska-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "173"
+  },
+  {
+   "name": "[states/nebraska-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/nebraska-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/nebraska-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/nebraska-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/nebraska-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/nevada-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/nevada-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/nevada-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/nevada-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/nevada-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Nevada 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/nevada-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "154"
+  },
+  {
+   "name": "[states/nevada-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/nevada-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/nevada-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/nevada-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/nevada-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/new-hampshire-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/new-hampshire-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/new-hampshire-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/new-hampshire-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/new-hampshire-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "New Hampshire 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/new-hampshire-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "161"
+  },
+  {
+   "name": "[states/new-hampshire-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/new-hampshire-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/new-hampshire-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/new-hampshire-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/new-hampshire-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/new-jersey-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/new-jersey-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/new-jersey-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/new-jersey-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/new-jersey-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "New Jersey 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/new-jersey-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "175"
+  },
+  {
+   "name": "[states/new-jersey-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/new-jersey-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/new-jersey-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/new-jersey-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/new-jersey-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/new-mexico-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/new-mexico-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/new-mexico-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/new-mexico-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/new-mexico-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "New Mexico 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/new-mexico-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "173"
+  },
+  {
+   "name": "[states/new-mexico-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/new-mexico-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/new-mexico-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/new-mexico-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/new-mexico-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/new-york-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/new-york-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/new-york-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/new-york-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/new-york-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "New York 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/new-york-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "172"
+  },
+  {
+   "name": "[states/new-york-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/new-york-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/new-york-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/new-york-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/new-york-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/north-carolina-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/north-carolina-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/north-carolina-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/north-carolina-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/north-carolina-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "North Carolina 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/north-carolina-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "172"
+  },
+  {
+   "name": "[states/north-carolina-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/north-carolina-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/north-carolina-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/north-carolina-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/north-carolina-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/north-dakota-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/north-dakota-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/north-dakota-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/north-dakota-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/north-dakota-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "North Dakota 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/north-dakota-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "176"
+  },
+  {
+   "name": "[states/north-dakota-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/north-dakota-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/north-dakota-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/north-dakota-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/north-dakota-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/ohio-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/ohio-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/ohio-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/ohio-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/ohio-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Ohio 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/ohio-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "162"
+  },
+  {
+   "name": "[states/ohio-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/ohio-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/ohio-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/ohio-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/ohio-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/oklahoma-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/oklahoma-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/oklahoma-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/oklahoma-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/oklahoma-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Oklahoma 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/oklahoma-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "171"
+  },
+  {
+   "name": "[states/oklahoma-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/oklahoma-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/oklahoma-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/oklahoma-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/oklahoma-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/oregon-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/oregon-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/oregon-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/oregon-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/oregon-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Oregon 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/oregon-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "170"
+  },
+  {
+   "name": "[states/oregon-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/oregon-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/oregon-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/oregon-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/oregon-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/pennsylvania-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/pennsylvania-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/pennsylvania-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/pennsylvania-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/pennsylvania-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Pennsylvania 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/pennsylvania-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "170"
+  },
+  {
+   "name": "[states/pennsylvania-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/pennsylvania-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/pennsylvania-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/pennsylvania-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/pennsylvania-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/rhode-island-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/rhode-island-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/rhode-island-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/rhode-island-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/rhode-island-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Rhode Island 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/rhode-island-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "177"
+  },
+  {
+   "name": "[states/rhode-island-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/rhode-island-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/rhode-island-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/rhode-island-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/rhode-island-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/south-carolina-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/south-carolina-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/south-carolina-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/south-carolina-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/south-carolina-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "South Carolina 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/south-carolina-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "173"
+  },
+  {
+   "name": "[states/south-carolina-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/south-carolina-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/south-carolina-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/south-carolina-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/south-carolina-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/south-dakota-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/south-dakota-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/south-dakota-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/south-dakota-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/south-dakota-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "South Dakota 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/south-dakota-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "160"
+  },
+  {
+   "name": "[states/south-dakota-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/south-dakota-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/south-dakota-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/south-dakota-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/south-dakota-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/tennessee-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/tennessee-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/tennessee-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/tennessee-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/tennessee-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Tennessee 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/tennessee-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "157"
+  },
+  {
+   "name": "[states/tennessee-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/tennessee-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/tennessee-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/tennessee-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/tennessee-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Texas 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "153"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/texas-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/texas-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/utah-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/utah-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/utah-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/utah-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/utah-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Utah 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/utah-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "161"
+  },
+  {
+   "name": "[states/utah-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/utah-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/utah-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/utah-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/utah-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/vermont-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/vermont-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/vermont-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/vermont-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/vermont-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Vermont 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/vermont-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "172"
+  },
+  {
+   "name": "[states/vermont-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/vermont-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/vermont-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/vermont-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/vermont-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/virginia-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/virginia-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/virginia-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/virginia-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/virginia-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Virginia 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/virginia-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "170"
+  },
+  {
+   "name": "[states/virginia-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/virginia-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/virginia-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/virginia-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/virginia-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/washington-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/washington-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/washington-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/washington-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/washington-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Washington 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/washington-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "173"
+  },
+  {
+   "name": "[states/washington-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/washington-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/washington-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/washington-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/washington-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/west-virginia-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/west-virginia-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/west-virginia-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/west-virginia-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/west-virginia-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "West Virginia 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/west-virginia-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "178"
+  },
+  {
+   "name": "[states/west-virginia-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/west-virginia-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/west-virginia-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/west-virginia-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/west-virginia-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/wisconsin-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/wisconsin-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/wisconsin-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/wisconsin-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/wisconsin-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Wisconsin 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/wisconsin-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "173"
+  },
+  {
+   "name": "[states/wisconsin-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/wisconsin-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/wisconsin-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/wisconsin-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/wisconsin-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "[states/wyoming-1099-tax-calculator-2027.html] HTTP 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "[states/wyoming-1099-tax-calculator-2027.html] console errors = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/wyoming-1099-tax-calculator-2027.html] failed responses = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/wyoming-1099-tax-calculator-2027.html] external requests = 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "[states/wyoming-1099-tax-calculator-2027.html] title present",
+   "ok": true,
+   "detail": "Wyoming 1099 Tax Calculator 2027 \u2014 Self-Employment & State Tax | Newwave Pick"
+  },
+  {
+   "name": "[states/wyoming-1099-tax-calculator-2027.html] meta description >= 50 chars",
+   "ok": true,
+   "detail": "155"
+  },
+  {
+   "name": "[states/wyoming-1099-tax-calculator-2027.html] canonical URL",
+   "ok": true,
+   "detail": "https://superlaja50.github.io/freelance-tax-tool/states/wyoming-1099-tax-calculator-2027.html"
+  },
+  {
+   "name": "[states/wyoming-1099-tax-calculator-2027.html] exactly one JSON-LD block",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "[states/wyoming-1099-tax-calculator-2027.html] JSON-LD SoftwareApplication + FAQPage",
+   "ok": true,
+   "detail": "['SoftwareApplication', 'FAQPage']"
+  },
+  {
+   "name": "[states/wyoming-1099-tax-calculator-2027.html] desktop horizontal overflow <= 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "index: Tax Season Pass section present with $19",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "index: pass card marked data-pro-checkout=pending",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "index: pending status text visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "index: no $19 checkout link in Pass card (only existing products/store/what's-in)",
+   "ok": true,
+   "detail": "['https://payhip.com/b/f4bN5', 'https://payhip.com/newwavepick']"
+  },
+  {
+   "name": "index: pass status control is a span, not a link or button",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "index: pass card says not on sale / nothing charged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "index: 2027 Tax Season Pass copy mentions $19 and one-time",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "index: copy mentions 30-day refund",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "index: tools grid links tools/1099-vs-w2.html",
+   "ok": true,
+   "detail": "['tools/1099-vs-w2.html', 'tools/s-corp-salary.html', 'tools/late-fee-gross-up.html', 'tools/safe-harbor.html']"
+  },
+  {
+   "name": "index: tools grid links tools/s-corp-salary.html",
+   "ok": true,
+   "detail": "['tools/1099-vs-w2.html', 'tools/s-corp-salary.html', 'tools/late-fee-gross-up.html', 'tools/safe-harbor.html']"
+  },
+  {
+   "name": "index: tools grid links tools/late-fee-gross-up.html",
+   "ok": true,
+   "detail": "['tools/1099-vs-w2.html', 'tools/s-corp-salary.html', 'tools/late-fee-gross-up.html', 'tools/safe-harbor.html']"
+  },
+  {
+   "name": "index: tools grid links tools/safe-harbor.html",
+   "ok": true,
+   "detail": "['tools/1099-vs-w2.html', 'tools/s-corp-salary.html', 'tools/late-fee-gross-up.html', 'tools/safe-harbor.html']"
+  },
+  {
+   "name": "index: state grid has 51 links",
+   "ok": true,
+   "detail": "51"
+  },
+  {
+   "name": "index: state grid links all 51 state pages",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "1099vW2 default #cmpBig $3,940.24",
+   "ok": true,
+   "detail": "$3,940.24"
+  },
+  {
+   "name": "1099vW2 default pill",
+   "ok": true,
+   "detail": "W-2 salary leaves $3,940.24 more"
+  },
+  {
+   "name": "1099vW2 default 1099 take-home",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "1099vW2 default W-2 take-home",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "1099vW2 default diff cell",
+   "ok": true,
+   "detail": "\u2212$3,940.24"
+  },
+  {
+   "name": "1099vW2 #eqW2 \u2248 $73,971",
+   "ok": true,
+   "detail": "$73,971"
+  },
+  {
+   "name": "1099vW2 #eqGross \u2248 $86,521",
+   "ok": true,
+   "detail": "$86,521"
+  },
+  {
+   "name": "1099vW2 table 1099 take-home row",
+   "ok": true,
+   "detail": "$57,450.26"
+  },
+  {
+   "name": "1099vW2 table W-2 total row",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "1099vW2 table SE tax row",
+   "ok": true,
+   "detail": "$11,303.64"
+  },
+  {
+   "name": "1099vW2 live 60k/5k vs 80k diff",
+   "ok": true,
+   "detail": "$20,797.47"
+  },
+  {
+   "name": "1099vW2 live pill",
+   "ok": true,
+   "detail": "W-2 salary leaves $20,797.47 more"
+  },
+  {
+   "name": "1099vW2 live 1099 take-home $40,593.03",
+   "ok": true,
+   "detail": "$40,593.03"
+  },
+  {
+   "name": "1099vW2 live mfj 1099 wins +$1,840.04",
+   "ok": true,
+   "detail": "1099 contract leaves $1,840.04 more"
+  },
+  {
+   "name": "1099vW2 live mfj 1099 take-home",
+   "ok": true,
+   "detail": "$86,686.04"
+  },
+  {
+   "name": "scorp default big +$6,685.81",
+   "ok": true,
+   "detail": "+$6,685.81"
+  },
+  {
+   "name": "scorp default sole tax $50,526.01",
+   "ok": true,
+   "detail": "$50,526.01"
+  },
+  {
+   "name": "scorp default scorp tax $42,340.20",
+   "ok": true,
+   "detail": "$42,340.20"
+  },
+  {
+   "name": "scorp default net savings",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "scorp table payroll tax",
+   "ok": true,
+   "detail": "$12,240.00"
+  },
+  {
+   "name": "scorp table distribution",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "scorp default note mentions savings",
+   "ok": true,
+   "detail": "An S-corp with a $80,000 salary lowers payroll tax by $8,186 a year compared with a sole proprietor on $150,000 of profi"
+  },
+  {
+   "name": "scorp low salary 40k -> +$11,918.41",
+   "ok": true,
+   "detail": "+$11,918.41"
+  },
+  {
+   "name": "scorp low salary raises reasonable-comp notice",
+   "ok": true,
+   "detail": "Reasonable-compensation check: this salary is 27% of profit. The IRS requires an S-corp owner to take a reasonable salary before distributions; a salary far bel"
+  },
+  {
+   "name": "scorp salary 200k clamped to $139,340.45",
+   "ok": true,
+   "detail": "\u2212$1,076.82"
+  },
+  {
+   "name": "scorp clamped notice",
+   "ok": true,
+   "detail": "Your salary was capped at $139,340.45. A salary at that level uses up the whole profit once the employer payroll tax on it is paid \u2014 there is nothing left to ta"
+  },
+  {
+   "name": "scorp clamped salary row",
+   "ok": true,
+   "detail": "$139,340.45"
+  },
+  {
+   "name": "lateFee default total invoice $1,052.22",
+   "ok": true,
+   "detail": "$1,052.22"
+  },
+  {
+   "name": "lateFee default pill PayPal",
+   "ok": true,
+   "detail": "PayPal \u00b7 Invoice / Checkout \u00b7 3.49% + $0.49"
+  },
+  {
+   "name": "lateFee default base invoice",
+   "ok": true,
+   "detail": "$1,036.67"
+  },
+  {
+   "name": "lateFee default late fee",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lateFee default fee on total",
+   "ok": true,
+   "detail": "\u2212$37.21"
+  },
+  {
+   "name": "lateFee default received",
+   "ok": true,
+   "detail": "$1,015.01"
+  },
+  {
+   "name": "lateFee default note mentions late fee kept",
+   "ok": true,
+   "detail": "Base invoice $1,036.67 + late fee $15.55 = $1,052.22 to send. After the PayPal f"
+  },
+  {
+   "name": "lateFee ladder has 30/60/90 rows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lateFee custom % field hidden for PayPal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lateFee Upwork 3000 -> $3,383.34",
+   "ok": true,
+   "detail": "$3,383.34"
+  },
+  {
+   "name": "lateFee Upwork custom % field visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lateFee Upwork custom 12% 60d compound -> $3,512.14",
+   "ok": true,
+   "detail": "$3,512.14"
+  },
+  {
+   "name": "lateFee compound total invoice",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lateFee ACH international shows unavailable notice",
+   "ok": true,
+   "detail": "Stripe \u00b7 ACH Direct Debit is not available for international clients. Choose ano"
+  },
+  {
+   "name": "lateFee ACH international big is dash",
+   "ok": true,
+   "detail": "\u2014"
+  },
+  {
+   "name": "lateFee ACH 2000 cap total $2,035.08",
+   "ok": true,
+   "detail": "$2,035.08"
+  },
+  {
+   "name": "lateFee ACH cap fee $5.00",
+   "ok": true,
+   "detail": "\u2212$5.00"
+  },
+  {
+   "name": "safeHarbor default $9,000.00",
+   "ok": true,
+   "detail": "$9,000.00"
+  },
+  {
+   "name": "safeHarbor default pill 100% prior-year",
+   "ok": true,
+   "detail": "Prior-year safe harbor: 100% of your 2026 tax"
+  },
+  {
+   "name": "safeHarbor default 90% stat $19,806.54",
+   "ok": true,
+   "detail": "$19,806.54"
+  },
+  {
+   "name": "safeHarbor default quarter $2,250.00",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "safeHarbor default profit estimate text",
+   "ok": true,
+   "detail": "Estimated 2027 federal tax (income + self-employment) on $90,000 of net profit: $22,007.27."
+  },
+  {
+   "name": "safeHarbor table required row",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "safeHarbor 4 schedule amounts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "safeHarbor AGI 180k -> $9,900.00",
+   "ok": true,
+   "detail": "$9,900.00"
+  },
+  {
+   "name": "safeHarbor AGI 180k pill 110%",
+   "ok": true,
+   "detail": "Prior-year safe harbor: 110% of your 2026 tax"
+  },
+  {
+   "name": "safeHarbor AGI 180k quarter $2,475.00",
+   "ok": true,
+   "detail": "$2,475.00"
+  },
+  {
+   "name": "safeHarbor AGI 180k notices 110%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "safeHarbor ics filename",
+   "ok": true,
+   "detail": "2027-safe-harbor-quarterly-payments.ics"
+  },
+  {
+   "name": "safeHarbor ics CRLF + 4 VEVENT + 4 alarms",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "safeHarbor ics 2027 dates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "safeHarbor ics carries $2,475.00 per quarter",
+   "ok": true,
+   "detail": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Newwave Pick//Freelancer Tax Tool 2027//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:2027 US Estimated Taxes (Freelancer)\r\nBEGIN:VEVENT\r\nUID:2027-q1-estimated-tax@newwavepick.github.io\r\nDTSTAMP:20261231T132557Z\r\nDTSTART;VALUE=DATE:20270415\r\nDTEND;VALUE"
+  },
+  {
+   "name": "safeHarbor ics lines <= 75 octets",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "safeHarbor current-year binding when prior tax is high",
+   "ok": true,
+   "detail": "('current-year', 4830.24, 5366.93)"
+  },
+  {
+   "name": "safeHarbor current-year pill text",
+   "ok": true,
+   "detail": "90% of your 2027 tax is the smaller number"
+  },
+  {
+   "name": "safeHarbor under $1,000 de minimis flagged",
+   "ok": true,
+   "detail": "(423.88, 'Your estimated 2027 federal tax is under $1,000, so you are not required to make')"
+  },
+  {
+   "name": "safeHarbor prior-year tax 0 -> $0.00",
+   "ok": true,
+   "detail": "No prior-year tax on file: no installment required"
+  },
+  {
+   "name": "state pages: all 51 default calculators match the Decimal oracle (8 figures each)",
+   "ok": true,
+   "detail": "51/51 ok"
+  },
+  {
+   "name": "state live edit california 120k/10k total",
+   "ok": true,
+   "detail": "('$34,353.02', '$34,353.02')"
+  },
+  {
+   "name": "state live edit california 120k/10k state tax",
+   "ok": true,
+   "detail": "('$5,430.69', '$5,430.69')"
+  },
+  {
+   "name": "state live edit california 120k/10k monthly",
+   "ok": true,
+   "detail": "('$2,862.75', '$2,862.75')"
+  },
+  {
+   "name": "state live edit texas 120k/10k total",
+   "ok": true,
+   "detail": "('$28,922.33', '$28,922.33')"
+  },
+  {
+   "name": "state live edit texas 120k/10k state tax",
+   "ok": true,
+   "detail": "('$0.00', '$0.00')"
+  },
+  {
+   "name": "state live edit texas 120k/10k monthly",
+   "ok": true,
+   "detail": "('$2,410.19', '$2,410.19')"
+  },
+  {
+   "name": "state live edit new-york 120k/10k total",
+   "ok": true,
+   "detail": "('$33,913.58', '$33,913.58')"
+  },
+  {
+   "name": "state live edit new-york 120k/10k state tax",
+   "ok": true,
+   "detail": "('$4,991.25', '$4,991.25')"
+  },
+  {
+   "name": "state live edit new-york 120k/10k monthly",
+   "ok": true,
+   "detail": "('$2,826.13', '$2,826.13')"
+  },
+  {
+   "name": "state live edit north-dakota 120k/10k total",
+   "ok": true,
+   "detail": "('$29,656.58', '$29,656.58')"
+  },
+  {
+   "name": "state live edit north-dakota 120k/10k state tax",
+   "ok": true,
+   "detail": "('$734.25', '$734.25')"
+  },
+  {
+   "name": "state live edit north-dakota 120k/10k monthly",
+   "ok": true,
+   "detail": "('$2,471.38', '$2,471.38')"
+  },
+  {
+   "name": "state live edit washington 120k/10k total",
+   "ok": true,
+   "detail": "('$28,922.33', '$28,922.33')"
+  },
+  {
+   "name": "state live edit washington 120k/10k state tax",
+   "ok": true,
+   "detail": "('$0.00', '$0.00')"
+  },
+  {
+   "name": "state live edit washington 120k/10k monthly",
+   "ok": true,
+   "detail": "('$2,410.19', '$2,410.19')"
+  },
+  {
+   "name": "state live edit district-of-columbia 120k/10k total",
+   "ok": true,
+   "detail": "('$34,643.27', '$34,643.27')"
+  },
+  {
+   "name": "state live edit district-of-columbia 120k/10k state tax",
+   "ok": true,
+   "detail": "('$5,720.94', '$5,720.94')"
+  },
+  {
+   "name": "state live edit district-of-columbia 120k/10k monthly",
+   "ok": true,
+   "detail": "('$2,886.94', '$2,886.94')"
+  },
+  {
+   "name": "state live edit illinois 120k/10k total",
+   "ok": true,
+   "detail": "('$33,837.87', '$33,837.87')"
+  },
+  {
+   "name": "state live edit illinois 120k/10k state tax",
+   "ok": true,
+   "detail": "('$4,915.54', '$4,915.54')"
+  },
+  {
+   "name": "state live edit illinois 120k/10k monthly",
+   "ok": true,
+   "detail": "('$2,819.82', '$2,819.82')"
+  },
+  {
+   "name": "state mfj toggle recalculates",
+   "ok": true,
+   "detail": "('$12,926.32', '$10,141.80')"
+  },
+  {
+   "name": "state mfj toggle back restores single total",
+   "ok": true,
+   "detail": "$12,926.32"
+  },
+  {
+   "name": "tools hub links all 4 tools",
+   "ok": true,
+   "detail": "['1099-vs-w2.html', 's-corp-salary.html', 'late-fee-gross-up.html', 'safe-harbor.html']"
+  },
+  {
+   "name": "mobile no horizontal overflow: index.html",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "mobile console errors = 0: index.html",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mobile no horizontal overflow: tools/index.html",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "mobile console errors = 0: tools/index.html",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mobile no horizontal overflow: tools/1099-vs-w2.html",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "mobile console errors = 0: tools/1099-vs-w2.html",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mobile no horizontal overflow: tools/s-corp-salary.html",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "mobile console errors = 0: tools/s-corp-salary.html",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mobile no horizontal overflow: tools/late-fee-gross-up.html",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "mobile console errors = 0: tools/late-fee-gross-up.html",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mobile no horizontal overflow: tools/safe-harbor.html",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "mobile console errors = 0: tools/safe-harbor.html",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mobile no horizontal overflow: states/california-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "mobile console errors = 0: states/california-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mobile no horizontal overflow: states/texas-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "mobile console errors = 0: states/texas-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mobile no horizontal overflow: states/alaska-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "mobile console errors = 0: states/alaska-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "mobile no horizontal overflow: states/new-york-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "mobile console errors = 0: states/new-york-1099-tax-calculator-2027.html",
+   "ok": true,
+   "detail": "[]"
+  }
+ ]
+}

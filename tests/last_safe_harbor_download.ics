@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Newwave Pick//Freelancer Tax Tool 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 US Estimated Taxes (Freelancer)
+BEGIN:VEVENT
+UID:2027-q1-estimated-tax@newwavepick.github.io
+DTSTAMP:20261231T132557Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Q1 2027 estimated tax due (Form 1040-ES)
+DESCRIPTION:Covers Jan 1 – Mar 31\, 2027. Estimated payment: $2\,475.00 o
+ f $9\,900.00 for 2027. From the Newwave Pick Freelancer Tax Calculator. Ed
+ ucational reminder\, not tax advice.
+URL:https://www.irs.gov/payments
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q1 2027 estimated tax due (Form 1040-ES)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-q2-estimated-tax@newwavepick.github.io
+DTSTAMP:20261231T132557Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Q2 2027 estimated tax due (Form 1040-ES)
+DESCRIPTION:Covers Apr 1 – May 31\, 2027. Estimated payment: $2\,475.00 o
+ f $9\,900.00 for 2027. From the Newwave Pick Freelancer Tax Calculator. Ed
+ ucational reminder\, not tax advice.
+URL:https://www.irs.gov/payments
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q2 2027 estimated tax due (Form 1040-ES)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-q3-estimated-tax@newwavepick.github.io
+DTSTAMP:20261231T132557Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Q3 2027 estimated tax due (Form 1040-ES)
+DESCRIPTION:Covers Jun 1 – Aug 31\, 2027. Estimated payment: $2\,475.00 o
+ f $9\,900.00 for 2027. From the Newwave Pick Freelancer Tax Calculator. Ed
+ ucational reminder\, not tax advice.
+URL:https://www.irs.gov/payments
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q3 2027 estimated tax due (Form 1040-ES)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-q4-estimated-tax@newwavepick.github.io
+DTSTAMP:20261231T132557Z
+DTSTART;VALUE=DATE:20280118
+DTEND;VALUE=DATE:20280119
+SUMMARY:Q4 2027 estimated tax due (Form 1040-ES)
+DESCRIPTION:Covers Sep 1 – Dec 31\, 2027. Estimated payment: $2\,475.00 o
+ f $9\,900.00 for 2027. From the Newwave Pick Freelancer Tax Calculator. Ed
+ ucational reminder\, not tax advice.
+URL:https://www.irs.gov/payments
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q4 2027 estimated tax due (Form 1040-ES)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
